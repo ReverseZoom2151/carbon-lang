@@ -1,0 +1,19 @@
+{
+  "merge_commit": "5c4d0904e8c388a2e6470d3862929a7e10a51f01",
+  "published_child_parent": "03da7eee2179e1206e4b80b72b8922174e6565b8",
+  "reviewed_object_fix_parent": "f0e8bf9140f391ee1093a625cd9c3fcb5e2fdce0",
+  "file_tests_passed": 1793,
+  "linked_controls_passed": 10,
+  "optimization_levels": [
+    "none",
+    "speed"
+  ],
+  "prek": "passed",
+  "child_only_changed_files": [
+    "toolchain/lower/constant.cpp",
+    "toolchain/lower/file_context.cpp",
+    "toolchain/lower/file_context.h",
+    "toolchain/lower/function_context.cpp",
+    "toolchain/lower/testdata/function/call/constant_aggregate_param.carbon"
+  ]
+}

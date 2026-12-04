@@ -29,10 +29,12 @@ The local fix is commit `8cd243e990b5a3760a22c8a9d722f1ebfe075789`. The source a
 
 ## Runnable compiler
 
-The [Linux x86-64 toolchain archive](D:/carbon-roadmap-builds/artifacts/carbon-cpp-host-dependencies-linux-x86_64-8cd243e99.tar) is the repository's `//toolchain/install:carbon_toolchain_tar` fastbuild package, saved on the D drive. It contains 380,579,840 bytes. SHA-256 verification matched the Bazel output before and after copying. The extracted `bin/carbon` passed the Ninja regression using the archived compiler. [SHA-256](archive-sha256.txt) · [Packaged compiler transcript](packaged-ninja.log)
+The Linux x86-64 toolchain used for these tests was built from `8cd243e99` with `bazelisk build -c fastbuild //toolchain/install:carbon_toolchain_tar`. It contains 380,579,840 bytes. SHA-256 verification matched the Bazel output before and after copying. The extracted `bin/carbon` passed the Ninja regression using the archived compiler. [SHA-256](archive-sha256.txt) · [Packaged compiler transcript](packaged-ninja.log)
+
+Set `TOOLCHAIN_TAR` to the archive produced by the install target.
 
 ```bash
-tar -xf /mnt/d/carbon-roadmap-builds/artifacts/carbon-cpp-host-dependencies-linux-x86_64-8cd243e99.tar
+tar -xf "$TOOLCHAIN_TAR"
 python3 verify.py "$PWD/carbon_toolchain-0.0.0-0.dev/bin/carbon"
 ```
 

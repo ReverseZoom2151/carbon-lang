@@ -5,8 +5,13 @@ Research and local checks from December 4, 2026. The runtime target is a repeata
 ## Compiler and interop follow-ups
 
 - Appending known constants directly saved a paired median of 2.24 ms on a kernel rebuild with the same linker. The optimized compiler produced the same kernel object, and the longer in-process check also got faster. [Measurements and patch](benchmark/latency/prelude/append/README.md) · [Cross-package checks](benchmark/latency/prelude/equivalence/README.md)
+- Initializing just the hash table occupancy metadata saved a paired median of 4.63 ms on the same rebuild. Each compiler change was measured separately against trunk. [Hash table measurements](benchmark/latency/prelude/map-init/README.md)
 - A change to a Carbon library now triggers the affected C++ caller in Ninja and GNU Make. The tests cover default arguments, record layout, and paths with spaces and a literal `#`. [Driver fix](driver/cpp-host-dependencies/README.md) · [GNU Make reproduction](driver/cpp-host-make/README.md)
 - On baseline x86-64, switching off Clang's SLP vectorizer cut two-pixel C++ kernel time by roughly a quarter. Moving the finishing loop into the Carbon caller also changed the generated instructions and timing. [Controlled experiments on two x86 targets](benchmark/latency/pixels/codegen/README.md)
+
+## Constant aggregate correctness
+
+The same constant can be copied into a local and passed by value across separately compiled libraries. Additional controls cover packed constant alignment. Investigation also found an existing Linux x86-64 error on trunk that places the second array element at byte 20 and reads it at byte 16 in an unoptimized build. [Aggregate controls](lowering/pr-8254/README.md) · [Array stride reproducer](lowering/array-stride/README.md)
 
 ## What the measurements narrow down
 
