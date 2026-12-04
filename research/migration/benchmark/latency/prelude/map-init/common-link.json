@@ -31,10 +31,7 @@
   },
   "rebuilds": [
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 111.927399,
         "mandelbrot.carbon.o": 83,
@@ -47,10 +44,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 113.871751,
         "mandelbrot.carbon.o": 85,
@@ -63,10 +57,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 117.641599,
         "mandelbrot.carbon.o": 89,
@@ -79,10 +70,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 116.714213,
         "mandelbrot.carbon.o": 88,
@@ -95,10 +83,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 111.313226,
         "mandelbrot.carbon.o": 81,
@@ -111,10 +96,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 109.530074,
         "mandelbrot.carbon.o": 81,
@@ -127,10 +109,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 127.33821,
         "mandelbrot.carbon.o": 99,
@@ -143,10 +122,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 118.03661,
         "mandelbrot.carbon.o": 87,
@@ -159,10 +135,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 118.874147,
         "mandelbrot.carbon.o": 91,
@@ -175,10 +148,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 124.442268,
         "mandelbrot.carbon.o": 95,
@@ -191,10 +161,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 116.365266,
         "mandelbrot.carbon.o": 87,
@@ -207,10 +174,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 115.335959,
         "mandelbrot.carbon.o": 87,
@@ -223,10 +187,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 112.912897,
         "mandelbrot.carbon.o": 82,
@@ -239,10 +200,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 116.085415,
         "mandelbrot.carbon.o": 88,
@@ -255,10 +213,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 112.563188,
         "mandelbrot.carbon.o": 82,
@@ -271,10 +226,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 120.18204,
         "mandelbrot.carbon.o": 92,
@@ -287,10 +239,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 116.430351,
         "mandelbrot.carbon.o": 87,
@@ -303,10 +252,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 122.871652,
         "mandelbrot.carbon.o": 90,
@@ -319,10 +265,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 116.46363,
         "mandelbrot.carbon.o": 86,
@@ -335,10 +278,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 122.68762,
         "mandelbrot.carbon.o": 94,
@@ -351,10 +291,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 114.913077,
         "mandelbrot.carbon.o": 89,
@@ -367,10 +304,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 116.160522,
         "mandelbrot.carbon.o": 88,
@@ -383,10 +317,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 117.881795,
         "mandelbrot.carbon.o": 89,
@@ -399,10 +330,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 115.054589,
         "mandelbrot.carbon.o": 88,
@@ -415,10 +343,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 115.485488,
         "mandelbrot.carbon.o": 87,
@@ -431,10 +356,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 115.755342,
         "mandelbrot.carbon.o": 85,
@@ -447,10 +369,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 112.061107,
         "mandelbrot.carbon.o": 82,
@@ -463,10 +382,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 109.406836,
         "mandelbrot.carbon.o": 81,
@@ -479,10 +395,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 112.177423,
         "mandelbrot.carbon.o": 83,
@@ -495,10 +408,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 115.56393,
         "mandelbrot.carbon.o": 88,
@@ -511,10 +421,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 111.446986,
         "mandelbrot.carbon.o": 81,
@@ -527,10 +434,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 105.343369,
         "mandelbrot.carbon.o": 76,
@@ -543,10 +447,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 108.082898,
         "mandelbrot.carbon.o": 82,
@@ -559,10 +460,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 114.706816,
         "mandelbrot.carbon.o": 86,
@@ -575,10 +473,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 115.487597,
         "mandelbrot.carbon.o": 77,
@@ -591,10 +486,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 110.389762,
         "mandelbrot.carbon.o": 84,
@@ -607,10 +499,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 109.779281,
         "mandelbrot.carbon.o": 84,
@@ -623,10 +512,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 106.49137,
         "mandelbrot.carbon.o": 77,
@@ -639,10 +525,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 108.533025,
         "mandelbrot.carbon.o": 82,
@@ -655,10 +538,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 105.390066,
         "mandelbrot.carbon.o": 77,
@@ -671,10 +551,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 114.019311,
         "mandelbrot.carbon.o": 85,
@@ -687,10 +564,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 114.711188,
         "mandelbrot.carbon.o": 87,
@@ -703,10 +577,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 114.458259,
         "mandelbrot.carbon.o": 86,
@@ -719,10 +590,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 108.899824,
         "mandelbrot.carbon.o": 80,
@@ -735,10 +603,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 114.855639,
         "mandelbrot.carbon.o": 89,
@@ -751,10 +616,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 115.193976,
         "mandelbrot.carbon.o": 86,
@@ -767,10 +629,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 111.576871,
         "mandelbrot.carbon.o": 85,
@@ -783,10 +642,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 109.338952,
         "mandelbrot.carbon.o": 83,
@@ -799,10 +655,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 105.471036,
         "mandelbrot.carbon.o": 77,
@@ -815,10 +668,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 105.838986,
         "mandelbrot.carbon.o": 77,
@@ -831,10 +681,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 109.414442,
         "mandelbrot.carbon.o": 81,
@@ -847,10 +694,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 109.54462,
         "mandelbrot.carbon.o": 81,
@@ -863,10 +707,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 108.124319,
         "mandelbrot.carbon.o": 80,
@@ -879,10 +720,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 111.804028,
         "mandelbrot.carbon.o": 84,
@@ -895,10 +733,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 109.00369,
         "mandelbrot.carbon.o": 80,
@@ -911,10 +746,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 112.0763,
         "mandelbrot.carbon.o": 85,
@@ -927,10 +759,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 112.774923,
         "mandelbrot.carbon.o": 85,
@@ -943,10 +772,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 110.148448,
         "mandelbrot.carbon.o": 83,
@@ -959,10 +785,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 114.371438,
         "mandelbrot.carbon.o": 88,
@@ -975,10 +798,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 118.062741,
         "mandelbrot.carbon.o": 88,
@@ -991,10 +811,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 109.38374,
         "mandelbrot.carbon.o": 82,
@@ -1007,10 +824,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 109.413406,
         "mandelbrot.carbon.o": 83,
@@ -1023,10 +837,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 105.502874,
         "mandelbrot.carbon.o": 78,
@@ -1039,10 +850,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 109.975163,
         "mandelbrot.carbon.o": 80,
@@ -1057,10 +865,7 @@
   ],
   "prelude": [
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1115,10 +920,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1173,10 +975,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1231,10 +1030,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1289,10 +1085,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1347,10 +1140,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1405,10 +1195,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1463,10 +1250,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1521,10 +1305,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1579,10 +1360,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1637,10 +1415,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1695,10 +1470,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1753,10 +1525,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1811,10 +1580,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1869,10 +1635,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1927,10 +1690,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -1985,10 +1745,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -2043,10 +1800,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -2101,10 +1855,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -2159,10 +1910,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "BM_PreludeCompile/Nothing": {
           "iterations": 3,
@@ -2232,17 +1980,11 @@
   "correctness": {
     "baseline": {
       "object_sha256": "74d38b9543831f704257170c1273ddf26d8042d9453c0933f5cdf371443cfdf0",
-      "ctest": [
-        "known_checksums_tile",
-        "known_checksums_row"
-      ]
+      "ctest": ["known_checksums_tile", "known_checksums_row"]
     },
     "candidate": {
       "object_sha256": "74d38b9543831f704257170c1273ddf26d8042d9453c0933f5cdf371443cfdf0",
-      "ctest": [
-        "known_checksums_tile",
-        "known_checksums_row"
-      ]
+      "ctest": ["known_checksums_tile", "known_checksums_row"]
     }
   },
   "common_linker": {

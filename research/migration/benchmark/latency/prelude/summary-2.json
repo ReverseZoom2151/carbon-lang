@@ -16,8 +16,7 @@
       "candidate_ms": 166.0389845,
       "paired_delta_ms": 1.5719485000000049,
       "bootstrap_95_percent_interval_ms": [
-        -0.6938085000000029,
-        2.39175800000001
+        -0.6938085000000029, 2.39175800000001
       ],
       "improved_pairs": 20,
       "tied_pairs": 0
@@ -27,10 +26,7 @@
       "baseline_ms": 115.5,
       "candidate_ms": 115.0,
       "paired_delta_ms": 0.0,
-      "bootstrap_95_percent_interval_ms": [
-        -1.0,
-        1.0
-      ],
+      "bootstrap_95_percent_interval_ms": [-1.0, 1.0],
       "improved_pairs": 21,
       "tied_pairs": 8
     },
@@ -39,10 +35,7 @@
       "baseline_ms": 47.0,
       "candidate_ms": 48.5,
       "paired_delta_ms": 1.0,
-      "bootstrap_95_percent_interval_ms": [
-        0.0,
-        1.5
-      ],
+      "bootstrap_95_percent_interval_ms": [0.0, 1.5],
       "improved_pairs": 9,
       "tied_pairs": 10
     }
@@ -54,8 +47,7 @@
       "candidate_ms": 52.88876666666667,
       "paired_delta_ms": 0.7186999999999983,
       "bootstrap_95_percent_interval_ms": [
-        -0.5463000000000022,
-        1.9256000000000029
+        -0.5463000000000022, 1.9256000000000029
       ],
       "improved_pairs": 7,
       "tied_pairs": 0
@@ -66,8 +58,7 @@
       "candidate_ms": 53.40785000000001,
       "paired_delta_ms": 0.7202166666666585,
       "bootstrap_95_percent_interval_ms": [
-        -1.2886999999999915,
-        1.500466666666668
+        -1.2886999999999915, 1.500466666666668
       ],
       "improved_pairs": 7,
       "tied_pairs": 0
@@ -78,8 +69,7 @@
       "candidate_ms": 55.63638333333334,
       "paired_delta_ms": 1.1760499999999858,
       "bootstrap_95_percent_interval_ms": [
-        -0.28486666666667304,
-        1.9366000000000057
+        -0.28486666666667304, 1.9366000000000057
       ],
       "improved_pairs": 6,
       "tied_pairs": 0
@@ -90,8 +80,7 @@
       "candidate_ms": 56.19128333333333,
       "paired_delta_ms": 0.7519166666666486,
       "bootstrap_95_percent_interval_ms": [
-        -0.5236000000000303,
-        1.6497666666666717
+        -0.5236000000000303, 1.6497666666666717
       ],
       "improved_pairs": 5,
       "tied_pairs": 0

@@ -1,18 +1,25 @@
 #!/usr/bin/env python3
 """Verify that changing a Carbon default argument rebuilds a C++ caller."""
 
+__copyright__ = """
+Part of the Carbon Language project, under the Apache License v2.0 with LLVM
+Exceptions. See /LICENSE for license information.
+SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+"""
+
+
 import argparse
 import os
-from pathlib import Path
 import subprocess
 import tempfile
-
+from pathlib import Path
 
 NINJA = """\
 rule carbon
   command = "$$CARBON" compile --no-include-carbon-core --output=$out $in
 rule caller
-  command = "$$CARBON" clang --carbon-input=math.carbon -- -MD -MF $out.d -c $in -o $out
+  command = "$$CARBON" clang --carbon-input=math.carbon -- $
+            -MD -MF $out.d -c $in -o $out
   depfile = $out.d
   deps = gcc
 rule link
@@ -42,8 +49,12 @@ def verify(directory: Path, compiler: Path, expect_stale: bool) -> None:
 
     def ninja(*args: str) -> str:
         result = subprocess.run(
-            ["ninja", *args], cwd=directory, env=env, text=True,
-            stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+            ["ninja", *args],
+            cwd=directory,
+            env=env,
+            text=True,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
         )
         print(result.stdout, end="")
         result.check_returncode()

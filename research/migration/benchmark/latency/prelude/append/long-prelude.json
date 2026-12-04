@@ -2,10 +2,7 @@
   "cpu": 24,
   "samples": [
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 53826718.75000001,
@@ -20,10 +17,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 52006256.25,
@@ -38,10 +32,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 52499612.50000001,
@@ -56,10 +47,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 54987687.50000001,
@@ -74,10 +62,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 53718475.00000001,
@@ -92,10 +77,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 52805800.0,
@@ -110,10 +92,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 52500118.75,
@@ -128,10 +107,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 51379287.5,
@@ -146,10 +122,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 49254587.5,
@@ -164,10 +137,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 52192462.5,
@@ -182,10 +152,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 52788256.25000001,
@@ -200,10 +167,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 51687293.75,
@@ -218,10 +182,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 52122681.25000001,
@@ -236,10 +197,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 52387462.5,
@@ -254,10 +212,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 52092525.0,
@@ -272,10 +227,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 51944843.75000001,
@@ -290,10 +242,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 52607562.5,
@@ -308,10 +257,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 51063537.50000001,
@@ -326,10 +272,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 53045693.75000001,
@@ -344,10 +287,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 51601912.50000001,
@@ -362,10 +302,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 51139337.5,
@@ -380,10 +317,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 53477187.5,
@@ -398,10 +332,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 50561968.75000001,
@@ -416,10 +347,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 51409075.0,
@@ -434,10 +362,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "iterations": 16,
         "cpu_time": 52458718.75,
@@ -452,10 +377,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 53843931.25000001,
@@ -470,10 +392,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 49560987.5,
@@ -488,10 +407,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 49071725.0,
@@ -506,10 +422,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 49082800.0,
@@ -524,10 +437,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 51475687.50000001,
@@ -542,10 +452,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 52490643.74999999,
@@ -560,10 +467,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "iterations": 16,
         "cpu_time": 52286087.5,
@@ -584,8 +488,7 @@
     "candidate_ms": 51.703040625,
     "paired_delta_ms": -0.40791875000000033,
     "bootstrap_95_percent_interval_ms": [
-      -0.963275000000003,
-      -0.007018750000000296
+      -0.963275000000003, -0.007018750000000296
     ],
     "improved_pairs": 22,
     "tied_pairs": 0
@@ -596,8 +499,7 @@
     "candidate_ms": 49.789211750010054,
     "paired_delta_ms": -0.571204906293584,
     "bootstrap_95_percent_interval_ms": [
-      -0.8710270312235515,
-      -0.20329931248852517
+      -0.8710270312235515, -0.20329931248852517
     ],
     "improved_pairs": 22,
     "tied_pairs": 0

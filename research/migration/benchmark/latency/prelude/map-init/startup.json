@@ -6,10 +6,7 @@
   },
   "samples": [
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.189469,
         "child_cpu_ms": 6.1049999999999995,
@@ -22,10 +19,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.582271,
         "child_cpu_ms": 6.581999999999999,
@@ -38,10 +32,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 9.584426,
         "child_cpu_ms": 6.572,
@@ -54,10 +45,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.573873,
         "child_cpu_ms": 7.515000000000001,
@@ -70,10 +58,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.254799,
         "child_cpu_ms": 7.189999999999995,
@@ -86,10 +71,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.113568,
         "child_cpu_ms": 7.200000000000012,
@@ -102,10 +84,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.18249,
         "child_cpu_ms": 6.142000000000008,
@@ -118,10 +97,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 9.662166,
         "child_cpu_ms": 6.722999999999993,
@@ -134,10 +110,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.538052,
         "child_cpu_ms": 7.606999999999996,
@@ -150,10 +123,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.454953,
         "child_cpu_ms": 7.508000000000001,
@@ -166,10 +136,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 8.848501,
         "child_cpu_ms": 5.815,
@@ -182,10 +149,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 8.820904,
         "child_cpu_ms": 5.833999999999992,
@@ -198,10 +162,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 9.614703,
         "child_cpu_ms": 6.601999999999997,
@@ -214,10 +175,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 8.880455,
         "child_cpu_ms": 5.847999999999992,
@@ -230,10 +188,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.85112,
         "child_cpu_ms": 6.8379999999999965,
@@ -246,10 +201,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.163259,
         "child_cpu_ms": 6.145999999999999,
@@ -262,10 +214,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 9.755067,
         "child_cpu_ms": 6.776000000000004,
@@ -278,10 +227,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.258793,
         "child_cpu_ms": 6.2340000000000035,
@@ -294,10 +240,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.229145,
         "child_cpu_ms": 6.228999999999998,
@@ -310,10 +253,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 9.821646,
         "child_cpu_ms": 6.8370000000000095,
@@ -326,10 +266,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.487915,
         "child_cpu_ms": 6.4490000000000105,
@@ -342,10 +279,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.420281,
         "child_cpu_ms": 7.476000000000011,
@@ -358,10 +292,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.647953,
         "child_cpu_ms": 8.670999999999985,
@@ -374,10 +305,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.891676,
         "child_cpu_ms": 7.924999999999987,
@@ -390,10 +318,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.333671,
         "child_cpu_ms": 6.278000000000006,
@@ -406,10 +331,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.246623,
         "child_cpu_ms": 7.259000000000015,
@@ -422,10 +344,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 8.8557,
         "child_cpu_ms": 5.853999999999998,
@@ -438,10 +357,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 9.538476,
         "child_cpu_ms": 6.5530000000000035,
@@ -454,10 +370,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 9.43737,
         "child_cpu_ms": 6.457999999999991,
@@ -470,10 +383,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 8.678537,
         "child_cpu_ms": 5.655000000000021,
@@ -486,10 +396,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 9.296625,
         "child_cpu_ms": 6.311000000000011,
@@ -502,10 +409,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 8.574857,
         "child_cpu_ms": 5.641000000000007,
@@ -518,10 +422,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 9.5364,
         "child_cpu_ms": 6.581000000000003,
@@ -534,10 +435,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.340486,
         "child_cpu_ms": 6.330000000000002,
@@ -550,10 +448,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.447856,
         "child_cpu_ms": 8.47500000000001,
@@ -566,10 +461,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.635587,
         "child_cpu_ms": 6.5530000000000035,
@@ -582,10 +474,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.573275,
         "child_cpu_ms": 6.527999999999978,
@@ -598,10 +487,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.980662,
         "child_cpu_ms": 6.930000000000048,
@@ -614,10 +500,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.929926,
         "child_cpu_ms": 6.857000000000002,
@@ -630,10 +513,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.584626,
         "child_cpu_ms": 6.538000000000016,
@@ -646,10 +526,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.716843,
         "child_cpu_ms": 6.641000000000008,
@@ -662,10 +539,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 10.30089,
         "child_cpu_ms": 7.241999999999998,
@@ -678,10 +552,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 10.167926,
         "child_cpu_ms": 7.096999999999964,
@@ -694,10 +565,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 10.636061,
         "child_cpu_ms": 7.525000000000004,
@@ -710,10 +578,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 12.026657,
         "child_cpu_ms": 9.097000000000023,
@@ -726,10 +591,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 12.306263,
         "child_cpu_ms": 9.308000000000039,
@@ -742,10 +604,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 10.447644,
         "child_cpu_ms": 7.356000000000029,
@@ -758,10 +617,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 10.29475,
         "child_cpu_ms": 7.235999999999965,
@@ -774,10 +630,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.779522,
         "child_cpu_ms": 7.780999999999983,
@@ -790,10 +643,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.563741,
         "child_cpu_ms": 8.62099999999999,
@@ -806,10 +656,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.789586,
         "child_cpu_ms": 6.730000000000014,
@@ -822,10 +669,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.74719,
         "child_cpu_ms": 6.6789999999999905,
@@ -838,10 +682,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.051586,
         "child_cpu_ms": 8.100999999999969,
@@ -854,10 +695,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.608043,
         "child_cpu_ms": 8.630000000000027,
@@ -870,10 +708,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.667726,
         "child_cpu_ms": 6.635999999999975,
@@ -886,10 +721,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 10.090263,
         "child_cpu_ms": 6.9670000000000005,
@@ -902,10 +734,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.251395,
         "child_cpu_ms": 8.255999999999986,
@@ -918,10 +747,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 12.09553,
         "child_cpu_ms": 9.153999999999996,
@@ -934,10 +760,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.776513,
         "child_cpu_ms": 8.840999999999987,
@@ -950,10 +773,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 10.000084,
         "child_cpu_ms": 7.038999999999962,
@@ -966,10 +786,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.404347,
         "child_cpu_ms": 8.446000000000009,
@@ -982,10 +799,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.74789,
         "child_cpu_ms": 6.722000000000006,
@@ -998,10 +812,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.420846,
         "child_cpu_ms": 7.40200000000002,
@@ -1014,10 +825,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.477606,
         "child_cpu_ms": 6.406000000000023,
@@ -1030,10 +838,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 9.61415,
         "child_cpu_ms": 6.599999999999939,
@@ -1046,10 +851,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.621768,
         "child_cpu_ms": 8.670000000000066,
@@ -1062,10 +864,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.381317,
         "child_cpu_ms": 8.412000000000031,
@@ -1078,10 +877,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.91574,
         "child_cpu_ms": 6.865999999999928,
@@ -1094,10 +890,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.17183,
         "child_cpu_ms": 8.126999999999995,
@@ -1110,10 +903,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.237293,
         "child_cpu_ms": 6.187999999999971,
@@ -1126,10 +916,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.285487,
         "child_cpu_ms": 6.281999999999954,
@@ -1142,10 +929,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.79714,
         "child_cpu_ms": 6.717000000000029,
@@ -1158,10 +942,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 8.944604,
         "child_cpu_ms": 5.848999999999993,
@@ -1174,10 +955,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.203695,
         "child_cpu_ms": 8.206999999999965,
@@ -1190,10 +968,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.764773,
         "child_cpu_ms": 8.854999999999947,
@@ -1206,10 +981,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.661829,
         "child_cpu_ms": 6.645000000000012,
@@ -1222,10 +994,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.058185,
         "child_cpu_ms": 7.048999999999972,
@@ -1238,10 +1007,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.116421,
         "child_cpu_ms": 8.126999999999995,
@@ -1254,10 +1020,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 12.166014,
         "child_cpu_ms": 9.167999999999953,
@@ -1270,10 +1033,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.608566,
         "child_cpu_ms": 8.465000000000057,
@@ -1286,10 +1046,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.543538,
         "child_cpu_ms": 8.56100000000004,
@@ -1302,10 +1059,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.720856,
         "child_cpu_ms": 8.739000000000052,
@@ -1318,10 +1072,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.68635,
         "child_cpu_ms": 8.642999999999956,
@@ -1334,10 +1085,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 10.011846,
         "child_cpu_ms": 6.959999999999966,
@@ -1350,10 +1098,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.720169,
         "child_cpu_ms": 7.703000000000015,
@@ -1366,10 +1111,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.992537,
         "child_cpu_ms": 6.956999999999991,
@@ -1382,10 +1124,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.560083,
         "child_cpu_ms": 6.4950000000000285,
@@ -1398,10 +1137,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.705108,
         "child_cpu_ms": 6.732999999999989,
@@ -1414,10 +1150,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.019269,
         "child_cpu_ms": 7.971000000000061,
@@ -1430,10 +1163,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.95962,
         "child_cpu_ms": 8.983999999999991,
@@ -1446,10 +1176,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.546653,
         "child_cpu_ms": 6.491999999999942,
@@ -1462,10 +1189,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.001015,
         "child_cpu_ms": 8.01099999999999,
@@ -1478,10 +1202,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.3318,
         "child_cpu_ms": 6.2709999999999155,
@@ -1494,10 +1215,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 10.070936,
         "child_cpu_ms": 7.025999999999977,
@@ -1510,10 +1228,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.910576,
         "child_cpu_ms": 7.886999999999977,
@@ -1526,10 +1241,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.70447,
         "child_cpu_ms": 8.788999999999936,
@@ -1542,10 +1254,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.919424,
         "child_cpu_ms": 8.989000000000026,
@@ -1558,10 +1267,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.411347,
         "child_cpu_ms": 8.477999999999986,
@@ -1574,10 +1280,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 18.739567,
         "child_cpu_ms": 9.268999999999972,
@@ -1590,10 +1293,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.708833,
         "child_cpu_ms": 6.666000000000061,
@@ -1606,10 +1306,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.430652,
         "child_cpu_ms": 6.4149999999999485,
@@ -1622,10 +1319,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.701579,
         "child_cpu_ms": 8.778999999999982,
@@ -1638,10 +1332,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.400526,
         "child_cpu_ms": 6.3670000000000115,
@@ -1654,10 +1345,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.543282,
         "child_cpu_ms": 6.508999999999987,
@@ -1670,10 +1358,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.702566,
         "child_cpu_ms": 7.72000000000006,
@@ -1686,10 +1371,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.353668,
         "child_cpu_ms": 6.328,
@@ -1702,10 +1384,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.304729,
         "child_cpu_ms": 7.271999999999945,
@@ -1718,10 +1397,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.038489,
         "child_cpu_ms": 5.997999999999948,
@@ -1734,10 +1410,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.313163,
         "child_cpu_ms": 7.28899999999999,
@@ -1750,10 +1423,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.078144,
         "child_cpu_ms": 5.996000000000001,
@@ -1766,10 +1436,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 9.672092,
         "child_cpu_ms": 6.637000000000004,
@@ -1782,10 +1449,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.75843,
         "child_cpu_ms": 8.877000000000024,
@@ -1798,10 +1462,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 10.037307,
         "child_cpu_ms": 6.973000000000007,
@@ -1814,10 +1475,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 11.356007,
         "child_cpu_ms": 8.323999999999998,
@@ -1830,10 +1488,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 12.346398,
         "child_cpu_ms": 9.333000000000036,
@@ -1846,10 +1501,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 10.083008,
         "child_cpu_ms": 7.0350000000000135,
@@ -1862,10 +1514,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 10.430986,
         "child_cpu_ms": 7.377999999999996,
@@ -1878,10 +1527,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 12.114867,
         "child_cpu_ms": 9.120000000000017,
@@ -1894,10 +1540,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.57581,
         "child_cpu_ms": 6.56000000000001,
@@ -1910,10 +1553,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.26057,
         "child_cpu_ms": 7.264999999999966,
@@ -1926,10 +1566,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.35844,
         "child_cpu_ms": 6.309000000000009,
@@ -1942,10 +1579,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 10.759526,
         "child_cpu_ms": 7.754000000000039,
@@ -1958,10 +1592,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 10.197391,
         "child_cpu_ms": 6.9789999999999575,
@@ -1974,10 +1605,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 9.424095,
         "child_cpu_ms": 6.4469999999999805,
@@ -1990,10 +1618,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.540703,
         "child_cpu_ms": 6.485000000000074,
@@ -2006,10 +1631,7 @@
       }
     },
     {
-      "order": [
-        "baseline",
-        "candidate"
-      ],
+      "order": ["baseline", "candidate"],
       "baseline": {
         "wall_ms": 12.642104,
         "child_cpu_ms": 9.530999999999956,
@@ -2022,10 +1644,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.401341,
         "child_cpu_ms": 6.3309999999999755,
@@ -2038,10 +1657,7 @@
       }
     },
     {
-      "order": [
-        "candidate",
-        "baseline"
-      ],
+      "order": ["candidate", "baseline"],
       "candidate": {
         "wall_ms": 9.458566,
         "child_cpu_ms": 6.410000000000027,
@@ -2060,10 +1676,7 @@
       "baseline_ms": 11.380799,
       "candidate_ms": 9.636726,
       "paired_delta_ms": -1.625293,
-      "bootstrap_95_percent_interval_ms": [
-        -1.8015739999999987,
-        -1.5301735
-      ],
+      "bootstrap_95_percent_interval_ms": [-1.8015739999999987, -1.5301735],
       "improved_pairs": 126,
       "tied_pairs": 0
     },
@@ -2073,8 +1686,7 @@
       "candidate_ms": 6.591999999999986,
       "paired_delta_ms": -1.6999999999999793,
       "bootstrap_95_percent_interval_ms": [
-        -1.8630000000000035,
-        -1.6045000000000087
+        -1.8630000000000035, -1.6045000000000087
       ],
       "improved_pairs": 127,
       "tied_pairs": 0

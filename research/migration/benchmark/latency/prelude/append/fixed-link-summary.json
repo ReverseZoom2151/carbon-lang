@@ -7,8 +7,7 @@
       "candidate_ms": 127.0742755,
       "paired_delta_ms": -2.2410389999999865,
       "bootstrap_95_percent_interval_ms": [
-        -2.8736715000000004,
-        -1.1947210000000013
+        -2.8736715000000004, -1.1947210000000013
       ],
       "improved_pairs": 50,
       "tied_pairs": 0
@@ -18,10 +17,7 @@
       "baseline_ms": 97.5,
       "candidate_ms": 95.0,
       "paired_delta_ms": -2.0,
-      "bootstrap_95_percent_interval_ms": [
-        -3.0,
-        -1.5
-      ],
+      "bootstrap_95_percent_interval_ms": [-3.0, -1.5],
       "improved_pairs": 50,
       "tied_pairs": 6
     },
@@ -30,10 +26,7 @@
       "baseline_ms": 30.0,
       "candidate_ms": 30.0,
       "paired_delta_ms": 0.0,
-      "bootstrap_95_percent_interval_ms": [
-        0.0,
-        1.0
-      ],
+      "bootstrap_95_percent_interval_ms": [0.0, 1.0],
       "improved_pairs": 14,
       "tied_pairs": 23
     }

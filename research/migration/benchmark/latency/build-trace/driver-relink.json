@@ -33,11 +33,7 @@
       "sum_action_ms": 96,
       "any_action_active_ms": 96,
       "dependency_path_ms": 96,
-      "dependency_path": [
-        "C++ suite.cpp",
-        "Archive driver",
-        "Link Carbon"
-      ],
+      "dependency_path": ["C++ suite.cpp", "Archive driver", "Link Carbon"],
       "scheduling_and_gaps_ms": 0
     }
   },
@@ -65,11 +61,7 @@
       "sum_action_ms": 96,
       "any_action_active_ms": 96,
       "dependency_path_ms": 96,
-      "dependency_path": [
-        "C++ suite.cpp",
-        "Archive driver",
-        "Link Carbon"
-      ],
+      "dependency_path": ["C++ suite.cpp", "Archive driver", "Link Carbon"],
       "scheduling_and_gaps_ms": 0
     }
   },

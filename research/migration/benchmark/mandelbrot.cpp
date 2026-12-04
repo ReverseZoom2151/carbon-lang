@@ -1,7 +1,11 @@
+// Part of the Carbon Language project, under the Apache License v2.0 with LLVM
+// Exceptions. See /LICENSE for license information.
+// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+
 #include <cstdint>
 
-std::int64_t MandelbrotRows(int width, int height, int cap, int first_row,
-                            int end_row) {
+auto MandelbrotRows(int width, int height, int cap, int first_row, int end_row)
+    -> std::int64_t {
   constexpr int scale = 4096;
   std::int64_t checksum = 0;
   for (int row = first_row; row < end_row; ++row) {

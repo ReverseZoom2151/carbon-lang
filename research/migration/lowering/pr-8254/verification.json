@@ -4,10 +4,7 @@
   "reviewed_object_fix_parent": "f0e8bf9140f391ee1093a625cd9c3fcb5e2fdce0",
   "file_tests_passed": 1793,
   "linked_controls_passed": 10,
-  "optimization_levels": [
-    "none",
-    "speed"
-  ],
+  "optimization_levels": ["none", "speed"],
   "prek": "passed",
   "child_only_changed_files": [
     "toolchain/lower/constant.cpp",

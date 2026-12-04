@@ -1,3 +1,7 @@
+// Part of the Carbon Language project, under the Apache License v2.0 with LLVM
+// Exceptions. See /LICENSE for license information.
+// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+
 fn Sum(p: (i32, i32)) -> i32 { return p.0 + p.1; }
 fn Run() -> i32 {
   var a: (i32, i32) = (2, 7);

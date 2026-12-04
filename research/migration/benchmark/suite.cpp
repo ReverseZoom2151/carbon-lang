@@ -1,5 +1,10 @@
+// Part of the Carbon Language project, under the Apache License v2.0 with LLVM
+// Exceptions. See /LICENSE for license information.
+// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+
 #include "suite.hpp"
 
+#include <cinttypes>
 #include <cstddef>
 #include <cstdint>
 #include <cstdio>
@@ -7,9 +12,11 @@
 #include <cstring>
 #include <ctime>
 
-int RunSuite(RowRangeKernel kernel) {
+auto RunSuite(RowRangeKernel kernel) -> int {
   const char* mode = std::getenv("BENCH_CALLBACK_MODE");
-  if (!mode) mode = "tile";
+  if (!mode) {
+    mode = "tile";
+  }
   const bool per_row = std::strcmp(mode, "row") == 0;
   if (!per_row && std::strcmp(mode, "tile") != 0) {
     std::fprintf(stderr, "Unknown callback mode: %s\n", mode);
@@ -49,15 +56,16 @@ int RunSuite(RowRangeKernel kernel) {
     std::perror("clock_gettime");
     return 1;
   }
-  const long long elapsed_ns =
-      (end.tv_sec - start.tv_sec) * 1000000000LL + (end.tv_nsec - start.tv_nsec);
+  const std::int64_t elapsed_ns =
+      (end.tv_sec - start.tv_sec) * INT64_C(1000000000) +
+      (end.tv_nsec - start.tv_nsec);
 
   for (std::size_t i = 0; i < sizeof workloads / sizeof workloads[0]; ++i) {
     const auto& workload = workloads[i];
     std::printf("%dx%d cap=%d checksum=%d\n", workload.width, workload.height,
                 workload.cap, checksums[i]);
   }
-  std::fprintf(stderr, "kernel_elapsed_ns=%lld callbacks=%d mode=%s\n",
+  std::fprintf(stderr, "kernel_elapsed_ns=%" PRId64 " callbacks=%d mode=%s\n",
                elapsed_ns, callbacks, mode);
   return 0;
 }

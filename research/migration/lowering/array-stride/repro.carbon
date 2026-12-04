@@ -1,3 +1,7 @@
+// Part of the Carbon Language project, under the Apache License v2.0 with LLVM
+// Exceptions. See /LICENSE for license information.
+// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+
 fn Run() -> i32 {
   var t: array({.wide: i64, .short: i32}, 2) =
       ({.wide = 3, .short = 5}, {.wide = 7, .short = 11});
