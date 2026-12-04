@@ -1,0 +1,100 @@
+{
+  "callgrind": {
+    "baseline": {
+      "instructions": 407652612,
+      "import_calls_from_candidate_lookup": 4547
+    },
+    "candidate": {
+      "instructions": 402719661,
+      "import_calls_from_candidate_lookup": 4547
+    }
+  },
+  "rebuild": {
+    "wall_ms": {
+      "pairs": 64,
+      "baseline_ms": 137.1676215,
+      "candidate_ms": 131.761412,
+      "paired_delta_ms": -5.378964500000009,
+      "bootstrap_95_percent_interval_ms": [
+        -6.217906999999997,
+        -4.383602500000002
+      ],
+      "improved_pairs": 53,
+      "tied_pairs": 0
+    },
+    "mandelbrot.carbon.o": {
+      "pairs": 64,
+      "baseline_ms": 101.0,
+      "candidate_ms": 98.0,
+      "paired_delta_ms": -4.0,
+      "bootstrap_95_percent_interval_ms": [
+        -4.0,
+        -3.0
+      ],
+      "improved_pairs": 51,
+      "tied_pairs": 2
+    },
+    "mandelbrot_bench": {
+      "pairs": 64,
+      "baseline_ms": 31.5,
+      "candidate_ms": 30.0,
+      "paired_delta_ms": -2.0,
+      "bootstrap_95_percent_interval_ms": [
+        -2.0,
+        -1.0
+      ],
+      "improved_pairs": 44,
+      "tied_pairs": 6
+    }
+  },
+  "prelude_cpu": {
+    "BM_PreludeCompile/Nothing": {
+      "pairs": 24,
+      "baseline_ms": 53.5196,
+      "candidate_ms": 52.8143,
+      "paired_delta_ms": -0.7189833333333375,
+      "bootstrap_95_percent_interval_ms": [
+        -1.4002333333333326,
+        0.16576666666666995
+      ],
+      "improved_pairs": 14,
+      "tied_pairs": 0
+    },
+    "BM_PreludeCompile/SingleType": {
+      "pairs": 24,
+      "baseline_ms": 53.9923,
+      "candidate_ms": 53.15628333333334,
+      "paired_delta_ms": -0.7695166666666751,
+      "bootstrap_95_percent_interval_ms": [
+        -1.2813666666666492,
+        -0.08774999999999267
+      ],
+      "improved_pairs": 17,
+      "tied_pairs": 0
+    },
+    "BM_PreludeCompile/ManyTypesManyImpls": {
+      "pairs": 24,
+      "baseline_ms": 56.33455,
+      "candidate_ms": 55.480199999999996,
+      "paired_delta_ms": -0.45966666666664935,
+      "bootstrap_95_percent_interval_ms": [
+        -1.2006333333333465,
+        0.037399999999962574
+      ],
+      "improved_pairs": 16,
+      "tied_pairs": 0
+    },
+    "BM_PreludeCompile/NonTrivialAmount": {
+      "pairs": 24,
+      "baseline_ms": 55.87203333333335,
+      "candidate_ms": 54.96900000000001,
+      "paired_delta_ms": -0.7638666666666474,
+      "bootstrap_95_percent_interval_ms": [
+        -1.4953666666666052,
+        -0.2647333333332824
+      ],
+      "improved_pairs": 18,
+      "tied_pairs": 0
+    }
+  }
+}

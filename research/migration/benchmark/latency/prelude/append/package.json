@@ -1,0 +1,9 @@
+{
+  "filename": "carbon-constant-append-linux-x86_64-9bfd3ed2f.tar",
+  "size_bytes": 204318720,
+  "sha256": "359dc22e2936eacdd1fbe4443723c9da234d685ba175d680bcd7a154dc9a26df",
+  "extracted_compiler_sha256": "76c08d8083d8f84706bea2a10030d592c02c20eb2f3e255b5351f488652ba429",
+  "timed_compiler_sha256": "76c08d8083d8f84706bea2a10030d592c02c20eb2f3e255b5351f488652ba429",
+  "baseline_kernel_object_sha256": "9aae06b6b88857b91787bf96e59e6fefcc85e1b5149859adf51ca6a0504ac759",
+  "packaged_kernel_object_sha256": "9aae06b6b88857b91787bf96e59e6fefcc85e1b5149859adf51ca6a0504ac759"
+}

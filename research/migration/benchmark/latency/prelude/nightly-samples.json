@@ -1,0 +1,1024 @@
+{
+  "empty_self": [
+    {
+      "percent": 2.64,
+      "symbol": "std::__1::pair<Carbon::RawHashtable::StorageEntry<Carbon::SemIR::Inst, Carbon::SemIR::ConstantId>*, bool> Carbon::RawHashtable::BaseImpl<Carbon::SemIR::Inst, Carbon::SemIR::ConstantId, Carbon::DefaultKeyContext>::InsertImpl<Carbon::SemIR::Inst>(Carbon::SemIR::Inst, Carbon::DefaultKeyContext)"
+    },
+    {
+      "percent": 2.61,
+      "symbol": "Carbon::Check::TryResolveInstCanonical(Carbon::Check::(anonymous namespace)::ImportRefResolver&, Carbon::SemIR::InstId, Carbon::SemIR::ConstantId)"
+    },
+    {
+      "percent": 2.55,
+      "symbol": "Carbon::SemIR::GetConstantInSpecific(Carbon::SemIR::File const&, Carbon::SemIR::SpecificId, Carbon::SemIR::File const&, Carbon::SemIR::ConstantId)"
+    },
+    {
+      "percent": 2.52,
+      "symbol": "Carbon::Check::(anonymous namespace)::RebuildGenericConstantInEvalBlockCallbacks::Subst(Carbon::SemIR::InstId&)"
+    },
+    {
+      "percent": 2.43,
+      "symbol": "Carbon::Check::(anonymous namespace)::ImportRefResolver::Resolve(Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 2.07,
+      "symbol": "Carbon::SemIR::CheckTypeOfConstantIsTypeType(Carbon::SemIR::File&, Carbon::SemIR::ConstantId)"
+    },
+    {
+      "percent": 1.85,
+      "symbol": "std::__1::pair<Carbon::RawHashtable::StorageEntry<Carbon::SemIR::InstBlockId, void>*, bool> Carbon::RawHashtable::BaseImpl<Carbon::SemIR::InstBlockId, void, Carbon::BlockValueStore<Carbon::SemIR::InstBlockId, Carbon::SemIR::InstId, Carbon::Tag<Carbon::SemIR::CheckIRId> >::KeyContext>::InsertImpl<llvm::ArrayRef<Carbon::SemIR::InstId> >(llvm::ArrayRef<Carbon::SemIR::InstId>, Carbon::BlockValueStore<Carbon::SemIR::InstBlockId, Carbon::SemIR::InstId, Carbon::Tag<Carbon::SemIR::CheckIRId> >::KeyContext)"
+    },
+    {
+      "percent": 1.82,
+      "symbol": "Carbon::Check::SubstInst(Carbon::Check::Context&, Carbon::SemIR::InstId, Carbon::Check::SubstInstCallbacks&)"
+    },
+    {
+      "percent": 1.73,
+      "symbol": "Carbon::SemIR::GetExprCategoryImpl(Carbon::SemIR::File const*, Carbon::SemIR::InstId, Carbon::SemIR::File const*, Carbon::SemIR::SpecificId)"
+    },
+    {
+      "percent": 1.58,
+      "symbol": "std::__1::pair<Carbon::RawHashtable::StorageEntry<Carbon::SemIR::SpecificId, void>*, bool> Carbon::RawHashtable::BaseImpl<Carbon::SemIR::SpecificId, void, Carbon::SemIR::SpecificStore::KeyContext>::InsertImpl<Carbon::SemIR::SpecificStore::KeyContext::Key>(Carbon::SemIR::SpecificStore::KeyContext::Key, Carbon::SemIR::SpecificStore::KeyContext)"
+    },
+    {
+      "percent": 1.55,
+      "symbol": "Carbon::SemIR::TypeStore::GetAsInst(Carbon::SemIR::TypeId) const"
+    },
+    {
+      "percent": 1.28,
+      "symbol": "Carbon::Check::GetLocalConstantId(Carbon::Check::(anonymous namespace)::ImportRefResolver&, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 1.15,
+      "symbol": "Carbon::SemIR::TypeStore::GetUnattachedType(Carbon::SemIR::TypeId) const"
+    },
+    {
+      "percent": 1.15,
+      "symbol": "_dl_relocate_object"
+    },
+    {
+      "percent": 1.15,
+      "symbol": "std::__1::pair<Carbon::RawHashtable::StorageEntry<Carbon::SemIR::EntityNameId, void>*, bool> Carbon::RawHashtable::BaseImpl<Carbon::SemIR::EntityNameId, void, Carbon::SemIR::EntityNameStore::KeyContext>::InsertImpl<Carbon::SemIR::EntityNameId>(Carbon::SemIR::EntityNameId, Carbon::SemIR::EntityNameStore::KeyContext)"
+    },
+    {
+      "percent": 1.12,
+      "symbol": "Carbon::Check::PopOperand(Carbon::Check::Context&, Carbon::Check::(anonymous namespace)::Worklist&, Carbon::SemIR::IdAndKind, Carbon::Check::SubstInstCallbacks&)"
+    },
+    {
+      "percent": 1.09,
+      "symbol": "Carbon::Check::TryEvalBlockForSpecific(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::SpecificId, Carbon::SemIR::GenericInstIndex::Region)"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "Carbon::Check::CollectCandidateImplsForQuery(Carbon::Check::Context&, bool, Carbon::SemIR::ConstantId, Carbon::Check::TypeStructure const&, Carbon::SemIR::SpecificInterface&)"
+    },
+    {
+      "percent": 0.85,
+      "symbol": "Carbon::Check::(anonymous namespace)::MatchContext::Match(std::__1::variant<Carbon::Check::(anonymous namespace)::CallerState*, Carbon::Check::(anonymous namespace)::CalleeState*, Carbon::Check::(anonymous namespace)::LocalState*, Carbon::Check::(anonymous namespace)::ThunkState*>, Carbon::Check::(anonymous namespace)::MatchContext::WorkItem)"
+    },
+    {
+      "percent": 0.82,
+      "symbol": "Carbon::SemIR::DeclaredFacetType::DeclaredFacetType(Carbon::SemIR::DeclaredFacetType const&)"
+    },
+    {
+      "percent": 0.82,
+      "symbol": "_ZZN6Carbon7MapBaseINS_5SemIR6InstIdES2_NS_17DefaultKeyContextEE6InsertIS2_ZNS_5Check12_GLOBAL__N_142RebuildGenericConstantInEvalBlockCallbacks7RebuildES2_NS1_4InstEEUlvE_EENS4_14InsertKVResultET_T0_S3_Qaantsr3stdE7same_asINS_12RawHashtable8BaseImplISC_SD_T1_E6ValueTETL0_0_Esr3stdE14convertible_toIDTclclsr3stdE7declvalISJ_EEEESI_EENKUlS2_PvSL_E_clES2_SL_SL_"
+    },
+    {
+      "percent": 0.79,
+      "symbol": "Carbon::Check::(anonymous namespace)::TypeCompleter::Complete(Carbon::SemIR::TypeId)"
+    },
+    {
+      "percent": 0.79,
+      "symbol": "Carbon::SemIR::ConstantId Carbon::Check::TryEvalTypedInst<Carbon::SemIR::SymbolicBinding>(Carbon::Check::(anonymous namespace)::EvalContext&, Carbon::SemIR::InstId, Carbon::SemIR::Inst)"
+    },
+    {
+      "percent": 0.79,
+      "symbol": "__memmove_avx_unaligned_erms"
+    },
+    {
+      "percent": 0.76,
+      "symbol": "Carbon::Check::MakeConstantResult(Carbon::Check::Context&, Carbon::SemIR::Inst, Carbon::Check::(anonymous namespace)::Phase)"
+    },
+    {
+      "percent": 0.76,
+      "symbol": "Carbon::Check::PushOperand(Carbon::Check::Context&, Carbon::Check::(anonymous namespace)::Worklist&, Carbon::SemIR::IdAndKind)"
+    },
+    {
+      "percent": 0.73,
+      "symbol": "Carbon::SemIR::GetCallee(Carbon::SemIR::File const&, Carbon::SemIR::InstId, Carbon::SemIR::SpecificId)"
+    },
+    {
+      "percent": 0.7,
+      "symbol": "Carbon::SemIR::TypeStore::GetAsTypeInstId(Carbon::SemIR::InstId) const"
+    },
+    {
+      "percent": 0.67,
+      "symbol": "Carbon::Check::CheckUnit::ProcessNodeIds()"
+    },
+    {
+      "percent": 0.64,
+      "symbol": "Carbon::Check::AddGenericConstantInstToEvalBlock(Carbon::Check::Context&, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 0.64,
+      "symbol": "Carbon::SemIR::GetInstWithConstantValue(Carbon::SemIR::File const&, Carbon::SemIR::ConstantId)"
+    },
+    {
+      "percent": 0.64,
+      "symbol": "__memset_avx2_unaligned_erms"
+    },
+    {
+      "percent": 0.61,
+      "symbol": "Carbon::Check::FinishInst(Carbon::Check::Context&, Carbon::SemIR::InstId, Carbon::SemIR::Inst)"
+    },
+    {
+      "percent": 0.61,
+      "symbol": "Carbon::RawHashtable::BaseImpl<Carbon::SemIR::Inst, Carbon::SemIR::ConstantId, Carbon::DefaultKeyContext>::GrowToNextAllocSize(Carbon::DefaultKeyContext)"
+    },
+    {
+      "percent": 0.61,
+      "symbol": "_ZN6Carbon10ValueStoreINS_5SemIR6InstIdENS1_10ConstantIdENS_3TagINS1_9CheckIRIdEEEE6ResizeEiRKS3_Qsr3stdE23is_copy_constructible_vIT0_E"
+    }
+  ],
+  "empty_inclusive": [
+    {
+      "percent": 93.13,
+      "symbol": "0xffffffffffffffff"
+    },
+    {
+      "percent": 92.07,
+      "symbol": "Carbon::Check::CheckParseTrees(llvm::MutableArrayRef<Carbon::Check::Unit>, Carbon::FixedSizeValueStore<Carbon::SemIR::CheckIRId, llvm::function_ref<Carbon::Parse::TreeAndSubtrees const& ()>, Carbon::Untagged> const&, Carbon::FixedSizeValueStore<Carbon::SemIR::CheckIRId, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, Carbon::Untagged> const&, Carbon::FixedSizeValueStore<Carbon::SemIR::CheckIRId, llvm::function_ref<Carbon::SemIR::InstNamer& ()>, Carbon::Untagged> const&, llvm::IntrusiveRefCntPtr<llvm::vfs::FileSystem>, Carbon::Check::CheckParseTreesOptions const&, std::__1::shared_ptr<clang::CompilerInvocation>)"
+    },
+    {
+      "percent": 91.89,
+      "symbol": "Carbon::Check::CheckUnit::Run()"
+    },
+    {
+      "percent": 88.76,
+      "symbol": "Carbon::CompileSubcommand::Run(Carbon::DriverEnv&)"
+    },
+    {
+      "percent": 88.08,
+      "symbol": "Carbon::CompileDriver::Compile(Carbon::DriverEnv&)"
+    },
+    {
+      "percent": 87.7,
+      "symbol": "Carbon::Check::CheckUnit::ProcessNodeIds()"
+    },
+    {
+      "percent": 81.59,
+      "symbol": "Carbon::Driver::RunCommand(llvm::ArrayRef<llvm::StringRef>)"
+    },
+    {
+      "percent": 49.56,
+      "symbol": "main"
+    },
+    {
+      "percent": 28.03,
+      "symbol": "Carbon::Check::TryEvalInstUnsafe(Carbon::Check::Context&, Carbon::SemIR::InstId, Carbon::SemIR::Inst)"
+    },
+    {
+      "percent": 25.91,
+      "symbol": "Carbon::Check::(anonymous namespace)::ImportRefResolver::Resolve(Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 24.66,
+      "symbol": "Carbon::Check::LookupImplWitness(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::ConstantId, Carbon::SemIR::ConstantId, bool)"
+    },
+    {
+      "percent": 22.97,
+      "symbol": "Carbon::Check::Convert(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::Check::ConversionTarget)"
+    },
+    {
+      "percent": 21.66,
+      "symbol": "Carbon::SemIR::ConstantId Carbon::Check::TryEvalTypedInst<Carbon::SemIR::LookupImplWitness>(Carbon::Check::(anonymous namespace)::EvalContext&, Carbon::SemIR::InstId, Carbon::SemIR::Inst)"
+    },
+    {
+      "percent": 21.47,
+      "symbol": "Carbon::Check::EvalLookupSingleFinalWitness(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::LookupImplWitness, Carbon::SemIR::InstId, Carbon::Check::EvalImplLookupMode)"
+    },
+    {
+      "percent": 21.22,
+      "symbol": "Carbon::Check::EvalConstantInst(Carbon::Check::Context&, Carbon::SemIR::InstId, Carbon::SemIR::LookupImplWitness)"
+    },
+    {
+      "percent": 20.54,
+      "symbol": "Carbon::Check::PerformCompoundMemberAccess(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::SemIR::InstId, bool, llvm::function_ref<Carbon::Diagnostics::Emitter<Carbon::Check::LocIdForDiagnostics>::Builder ()>)"
+    },
+    {
+      "percent": 20.47,
+      "symbol": "Carbon::Check::PerformCompoundMemberAccessAction(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::SemIR::InstId, bool, llvm::function_ref<Carbon::Diagnostics::Emitter<Carbon::Check::LocIdForDiagnostics>::Builder ()>)"
+    },
+    {
+      "percent": 19.6,
+      "symbol": "Carbon::Check::TryResolveInstCanonical(Carbon::Check::(anonymous namespace)::ImportRefResolver&, Carbon::SemIR::InstId, Carbon::SemIR::ConstantId)"
+    },
+    {
+      "percent": 19.41,
+      "symbol": "Carbon::Check::PerformImplLookup(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::ConstantId, Carbon::SemIR::AssociatedEntityType, Carbon::SemIR::InstId, bool, llvm::function_ref<Carbon::Diagnostics::Emitter<Carbon::Check::LocIdForDiagnostics>::Builder ()>)"
+    },
+    {
+      "percent": 19.16,
+      "symbol": "Carbon::Check::EvalOrAddInst(Carbon::Check::Context&, Carbon::SemIR::LocIdAndInst)"
+    },
+    {
+      "percent": 19.1,
+      "symbol": "Carbon::Check::CollectCandidateImplsForQuery(Carbon::Check::Context&, bool, Carbon::SemIR::ConstantId, Carbon::Check::TypeStructure const&, Carbon::SemIR::SpecificInterface&)"
+    },
+    {
+      "percent": 18.35,
+      "symbol": "Carbon::Check::SubstInst(Carbon::Check::Context&, Carbon::SemIR::InstId, Carbon::Check::SubstInstCallbacks&)"
+    },
+    {
+      "percent": 16.67,
+      "symbol": "Carbon::Check::ImportImpl(Carbon::Check::Context&, Carbon::SemIR::ImportIRId, Carbon::SemIR::ImplId)"
+    },
+    {
+      "percent": 16.6,
+      "symbol": "Carbon::Check::BuildUnaryOperator(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::Check::Operator, Carbon::SemIR::InstId, bool, llvm::function_ref<Carbon::Diagnostics::Emitter<Carbon::Check::LocIdForDiagnostics>::Builder ()>)"
+    },
+    {
+      "percent": 15.86,
+      "symbol": "Carbon::Check::FinishInst(Carbon::Check::Context&, Carbon::SemIR::InstId, Carbon::SemIR::Inst)"
+    },
+    {
+      "percent": 14.79,
+      "symbol": "Carbon::Check::AddInst(Carbon::Check::Context&, Carbon::SemIR::LocIdAndInst)"
+    },
+    {
+      "percent": 14.73,
+      "symbol": "Carbon::Check::PerformCallHelper(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, llvm::ArrayRef<Carbon::SemIR::InstId>, bool)"
+    },
+    {
+      "percent": 14.36,
+      "symbol": "Carbon::Check::AddInstInNoBlock(Carbon::Check::Context&, Carbon::SemIR::LocIdAndInst)"
+    },
+    {
+      "percent": 12.73,
+      "symbol": "Carbon::Check::(anonymous namespace)::MatchContext::Match(std::__1::variant<Carbon::Check::(anonymous namespace)::CallerState*, Carbon::Check::(anonymous namespace)::CalleeState*, Carbon::Check::(anonymous namespace)::LocalState*, Carbon::Check::(anonymous namespace)::ThunkState*>, Carbon::Check::(anonymous namespace)::MatchContext::WorkItem)"
+    },
+    {
+      "percent": 11.99,
+      "symbol": "Carbon::Check::TryEvalBlockForSpecific(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::SpecificId, Carbon::SemIR::GenericInstIndex::Region)"
+    },
+    {
+      "percent": 11.86,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::IdentifierNameExpr>)"
+    },
+    {
+      "percent": 11.42,
+      "symbol": "Carbon::Check::LoadImportRef(Carbon::Check::Context&, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 11.3,
+      "symbol": "Carbon::Check::PerformUserDefinedConversion(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::Check::ConversionTarget)"
+    },
+    {
+      "percent": 11.17,
+      "symbol": "Carbon::Check::LookupNameInExactScope(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::NameId, Carbon::SemIR::NameScopeId, Carbon::SemIR::NameScope&, bool)"
+    },
+    {
+      "percent": 10.74,
+      "symbol": "Carbon::Check::NodeIdTraversal::Next()"
+    },
+    {
+      "percent": 10.67,
+      "symbol": "Carbon::Check::LookupUnqualifiedName(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::NameId, bool)"
+    },
+    {
+      "percent": 10.55,
+      "symbol": "Carbon::Check::PerformCallToFunction(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::SemIR::CalleeFunction const&, llvm::ArrayRef<Carbon::SemIR::InstId>, bool)"
+    },
+    {
+      "percent": 10.05,
+      "symbol": "Carbon::Check::LookupQualifiedName(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::NameId, llvm::ArrayRef<Carbon::Check::LookupScope>, bool, std::__1::optional<Carbon::Check::AccessInfo>)"
+    },
+    {
+      "percent": 9.11,
+      "symbol": "Carbon::Check::BuildThunkDefinition(Carbon::Check::Context&, Carbon::Check::DeferredDefinitionWorklist::DefineThunk&&)"
+    },
+    {
+      "percent": 9.11,
+      "symbol": "Carbon::Check::BuildThunkDefinition(Carbon::Check::Context&, Carbon::SemIR::FunctionId, Carbon::SemIR::FunctionId, Carbon::SemIR::InstId, Carbon::SemIR::InstId, Carbon::SemIR::TypeId)"
+    },
+    {
+      "percent": 8.68,
+      "symbol": "Carbon::Check::BuildBinaryOperator(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::Check::Operator, Carbon::SemIR::InstId, Carbon::SemIR::InstId, bool, llvm::function_ref<Carbon::Diagnostics::Emitter<Carbon::Check::LocIdForDiagnostics>::Builder ()>)"
+    },
+    {
+      "percent": 8.36,
+      "symbol": "Carbon::Check::AddGenericConstantInstToEvalBlock(Carbon::Check::Context&, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 8.3,
+      "symbol": "Carbon::Check::CallerPatternMatch(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::SpecificId, Carbon::SemIR::InstId, Carbon::SemIR::InstBlockId, Carbon::SemIR::InstId, Carbon::SemIR::InstId, llvm::ArrayRef<Carbon::SemIR::InstId>, Carbon::SemIR::InstId, bool)"
+    },
+    {
+      "percent": 8.3,
+      "symbol": "Carbon::Check::ConvertCallArgs(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, llvm::ArrayRef<Carbon::SemIR::InstId>, Carbon::SemIR::InstId, Carbon::SemIR::Function const&, Carbon::SemIR::SpecificId, bool)"
+    },
+    {
+      "percent": 8.24,
+      "symbol": "Carbon::Check::BuildThunkCall(Carbon::Check::Context&, Carbon::SemIR::FunctionId, Carbon::SemIR::InstId, llvm::ArrayRef<Carbon::SemIR::InstId>, llvm::ArrayRef<Carbon::SemIR::InstId>, Carbon::SemIR::TypeId)"
+    },
+    {
+      "percent": 8.11,
+      "symbol": "Carbon::Check::AttachDependentInstToCurrentGeneric(Carbon::Check::Context&, Carbon::Check::DependentInst)"
+    },
+    {
+      "percent": 7.93,
+      "symbol": "Carbon::Check::PerformBuiltinConversion(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::Check::ConversionTarget)"
+    },
+    {
+      "percent": 7.87,
+      "symbol": "Carbon::Check::HandleBinaryOperator(Carbon::Check::Context&, Carbon::Parse::NodeIdInCategory<(Carbon::Parse::Internal::NodeCategoryData::RawEnum)2>, Carbon::Check::CoreIdentifier, Carbon::Check::CoreIdentifier)"
+    },
+    {
+      "percent": 7.8,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::ImplDefinitionStart>)"
+    },
+    {
+      "percent": 7.8,
+      "symbol": "Carbon::Check::PerformThunkCall(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::FunctionId, llvm::ArrayRef<Carbon::SemIR::InstId>, llvm::ArrayRef<Carbon::SemIR::InstId>, Carbon::SemIR::InstId, Carbon::SemIR::TypeId)"
+    },
+    {
+      "percent": 6.87,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::ImplDefinition>)"
+    },
+    {
+      "percent": 6.74,
+      "symbol": "Carbon::Check::BuildImplDecl(Carbon::Check::Context&, Carbon::Parse::NodeIdOneOf<Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::ImplDecl>, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::ImplDefinitionStart> >, bool)"
+    },
+    {
+      "percent": 6.37,
+      "symbol": "Carbon::SemIR::InstId Carbon::Check::HandleAction<Carbon::SemIR::AccessMemberAction, Carbon::SemIR::LocId>(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::TypeInstId, Carbon::SemIR::AccessMemberAction)"
+    },
+    {
+      "percent": 6.24,
+      "symbol": "Carbon::Check::FinishImplWitness(Carbon::Check::Context&, Carbon::SemIR::Impl const&)"
+    },
+    {
+      "percent": 6.24,
+      "symbol": "Carbon::Check::PerformActionHelper(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::SemIR::NameId, bool)"
+    },
+    {
+      "percent": 6.05,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::CallExpr>)"
+    },
+    {
+      "percent": 5.99,
+      "symbol": "Carbon::Check::(anonymous namespace)::DeductionContext::Deduce()"
+    },
+    {
+      "percent": 5.93,
+      "symbol": "Carbon::Check::AddImportedConstant(Carbon::Check::Context&, Carbon::SemIR::Inst)"
+    },
+    {
+      "percent": 5.81,
+      "symbol": "Carbon::Check::ResolveSpecificDefinition(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::SpecificId)"
+    },
+    {
+      "percent": 5.37,
+      "symbol": "Carbon::Check::GetConstantValue(Carbon::Check::(anonymous namespace)::EvalContext&, Carbon::SemIR::SpecificId, Carbon::Check::(anonymous namespace)::Phase*)"
+    },
+    {
+      "percent": 5.12,
+      "symbol": "Carbon::Check::DeduceImplArguments(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::ImplId, Carbon::SemIR::ConstantId, Carbon::SemIR::SpecificId)"
+    },
+    {
+      "percent": 5.12,
+      "symbol": "Carbon::Check::InitializeExisting(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::SemIR::InstId, bool)"
+    },
+    {
+      "percent": 4.99,
+      "symbol": "Carbon::Check::IdentifyFacetType(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::ConstantId, Carbon::SemIR::ConstantId, bool, std::__1::optional<std::__1::variant<Carbon::SemIR::ClassId, Carbon::SemIR::InterfaceId, Carbon::SemIR::NamedConstraintId> >*)"
+    },
+    {
+      "percent": 4.93,
+      "symbol": "Carbon::Check::ResolveLocalEvalBlock(Carbon::Check::(anonymous namespace)::ImportContext&, Carbon::SemIR::InstBlockId, llvm::ArrayRef<Carbon::SemIR::InstId>, Carbon::SemIR::GenericId, Carbon::SemIR::GenericInstIndex::Region)"
+    },
+    {
+      "percent": 4.81,
+      "symbol": "Carbon::Check::PopOperand(Carbon::Check::Context&, Carbon::Check::(anonymous namespace)::Worklist&, Carbon::SemIR::IdAndKind, Carbon::Check::SubstInstCallbacks&)"
+    },
+    {
+      "percent": 4.74,
+      "symbol": "Carbon::Check::BuildFunctionDecl(Carbon::Check::Context&, Carbon::Parse::NodeIdOneOf<Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::FunctionDecl>, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::FunctionDefinitionStart>, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::FunctionTerseDefinitionStart>, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::BuiltinFunctionDefinitionStart>, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::LambdaDefinitionStart>, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::LambdaTerseDefinitionStart> >, bool)"
+    },
+    {
+      "percent": 4.62,
+      "symbol": "Carbon::Check::MakeSpecificWithInnerSelf(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::GenericId, Carbon::SemIR::GenericId, Carbon::SemIR::SpecificId, Carbon::SemIR::ConstantId)"
+    },
+    {
+      "percent": 4.49,
+      "symbol": "Carbon::Check::RebuildGenericEvalBlock(Carbon::Check::Context&, Carbon::SemIR::GenericId, Carbon::SemIR::GenericInstIndex::Region, llvm::ArrayRef<Carbon::SemIR::InstId>)"
+    },
+    {
+      "percent": 4.49,
+      "symbol": "Carbon::Check::TryGetSpecificWitnessIdForImpl(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::ConstantId, Carbon::SemIR::SpecificInterface const&, Carbon::SemIR::ImplId, Carbon::SemIR::Impl const&)"
+    },
+    {
+      "percent": 4.43,
+      "symbol": "_start"
+    },
+    {
+      "percent": 4.18,
+      "symbol": "Carbon::Check::ConvertToValueOfType(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::SemIR::TypeId, bool)"
+    },
+    {
+      "percent": 4.12,
+      "symbol": "Carbon::Check::TryConvertToValueOfType(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::SemIR::TypeId)"
+    },
+    {
+      "percent": 4.06,
+      "symbol": "Carbon::Check::LookupMemberNameInScope(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::SemIR::NameId, Carbon::SemIR::ConstantId, llvm::ArrayRef<Carbon::Check::LookupScope>, bool, bool)"
+    },
+    {
+      "percent": 4.0,
+      "symbol": "Carbon::Check::RequireIdentifiedFacetType(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::ConstantId, Carbon::SemIR::TypeId, llvm::function_ref<Carbon::Diagnostics::Emitter<Carbon::Check::LocIdForDiagnostics>::Builder ()>)"
+    },
+    {
+      "percent": 3.93,
+      "symbol": "Carbon::CanonicalValueStore<Carbon::SemIR::DeclaredFacetTypeId, Carbon::SemIR::DeclaredFacetType, Carbon::Tag<Carbon::SemIR::CheckIRId>, Carbon::SemIR::DeclaredFacetType>::Add(Carbon::SemIR::DeclaredFacetType)"
+    },
+    {
+      "percent": 3.87,
+      "symbol": "Carbon::Check::DeduceGenericCallArguments(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::GenericId, Carbon::SemIR::SpecificId, Carbon::SemIR::InstBlockId, Carbon::SemIR::InstBlockId, Carbon::SemIR::InstId, llvm::ArrayRef<Carbon::SemIR::InstId>)"
+    },
+    {
+      "percent": 3.87,
+      "symbol": "Carbon::Check::ResolveCalleeInCall(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::EntityWithParamsBase const&, Carbon::Check::(anonymous namespace)::EntityKind, Carbon::SemIR::SpecificId, Carbon::SemIR::InstId, llvm::ArrayRef<Carbon::SemIR::InstId>, int)"
+    },
+    {
+      "percent": 3.87,
+      "symbol": "Carbon::SemIR::ConstantStore::GetOrAdd(Carbon::SemIR::Inst, Carbon::SemIR::ConstantDependence)"
+    },
+    {
+      "percent": 3.81,
+      "symbol": "Carbon::Check::BuildReturnWithExpr(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 3.81,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::DesignatorExpr>)"
+    },
+    {
+      "percent": 3.75,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::ReturnStatement>)"
+    },
+    {
+      "percent": 3.68,
+      "symbol": "Carbon::Check::CheckUnit::FinishRun()"
+    },
+    {
+      "percent": 3.56,
+      "symbol": "Carbon::Check::(anonymous namespace)::ResolveResult::FinishGenericOrDone(Carbon::Check::(anonymous namespace)::ImportRefResolver&, Carbon::SemIR::ConstantId, Carbon::SemIR::InstId, Carbon::SemIR::GenericId, Carbon::SemIR::GenericId, Carbon::Check::(anonymous namespace)::GenericData)"
+    },
+    {
+      "percent": 3.5,
+      "symbol": "Carbon::Check::ConvertReturnExpr(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::Function const&, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 3.43,
+      "symbol": "Carbon::Check::BuildThunk(Carbon::Check::Context&, Carbon::SemIR::FunctionId, Carbon::SemIR::SpecificId, Carbon::SemIR::TypeId, Carbon::SemIR::InstId, bool)"
+    },
+    {
+      "percent": 3.25,
+      "symbol": "Carbon::Check::GetOperatorOpFunction(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::Check::Operator)"
+    },
+    {
+      "percent": 3.25,
+      "symbol": "Carbon::Check::HandleAnyBindingPattern(Carbon::Check::Context&, Carbon::Parse::NodeId, Carbon::Parse::NodeKind, std::__1::variant<Carbon::Parse::NodeKind, Carbon::SemIR::InstId>)"
+    },
+    {
+      "percent": 3.18,
+      "symbol": "Carbon::Check::PerformCategoryConversion(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::Check::ConversionTarget)"
+    },
+    {
+      "percent": 3.18,
+      "symbol": "std::__1::pair<Carbon::RawHashtable::StorageEntry<Carbon::SemIR::InstBlockId, void>*, bool> Carbon::RawHashtable::BaseImpl<Carbon::SemIR::InstBlockId, void, Carbon::BlockValueStore<Carbon::SemIR::InstBlockId, Carbon::SemIR::InstId, Carbon::Tag<Carbon::SemIR::CheckIRId> >::KeyContext>::InsertImpl<llvm::ArrayRef<Carbon::SemIR::InstId> >(llvm::ArrayRef<Carbon::SemIR::InstId>, Carbon::BlockValueStore<Carbon::SemIR::InstBlockId, Carbon::SemIR::InstId, Carbon::Tag<Carbon::SemIR::CheckIRId> >::KeyContext)"
+    },
+    {
+      "percent": 3.12,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::BuiltinFunctionDefinitionStart>)"
+    },
+    {
+      "percent": 3.12,
+      "symbol": "_ZN6Carbon7SetBaseINS_5SemIR19DeclaredFacetTypeIdENS_19CanonicalValueStoreIS2_NS1_17DeclaredFacetTypeENS_3TagINS1_9CheckIRIdEEES4_E10KeyContextEE6InsertIS4_ZNS8_3AddES4_EUlvE_EENSA_12InsertResultET_T0_S9_Qaantsr3stdE7same_asINS_12RawHashtable8BaseImplISE_vSF_E4KeyTETL0_0_Esr3stdE14convertible_toIDTclclsr3stdE7declvalISK_EEEESJ_E"
+    },
+    {
+      "percent": 3.06,
+      "symbol": "Carbon::SemIR::GetConstantInSpecific(Carbon::SemIR::File const&, Carbon::SemIR::SpecificId, Carbon::SemIR::File const&, Carbon::SemIR::ConstantId)"
+    },
+    {
+      "percent": 3.0,
+      "symbol": "Carbon::Check::ConstantWithIdentifiedWitnesses::EvaluateIdentifiedWitnesses(Carbon::Check::Context&, Carbon::SemIR::LocId) const"
+    },
+    {
+      "percent": 3.0,
+      "symbol": "Carbon::Check::GetConstantBlockValueIgnoringIndexRange(Carbon::Check::(anonymous namespace)::EvalContext&, Carbon::SemIR::InstBlockId, Carbon::Check::(anonymous namespace)::Phase*, std::__1::pair<int, int>)"
+    },
+    {
+      "percent": 2.93,
+      "symbol": "Carbon::Check::CalleePatternMatch(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstBlockId, Carbon::SemIR::InstBlockId, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 2.93,
+      "symbol": "Carbon::Check::CollectFacetWitnessSources(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::ConstantId, Carbon::SemIR::ConstantId)::$_1::operator()(Carbon::SemIR::InstId, bool) const"
+    },
+    {
+      "percent": 2.93,
+      "symbol": "Carbon::SemIR::GetExprCategory(Carbon::SemIR::File const&, Carbon::SemIR::InstId, Carbon::SemIR::File const*, Carbon::SemIR::SpecificId)"
+    },
+    {
+      "percent": 2.93,
+      "symbol": "Carbon::SemIR::GetExprCategoryImpl(Carbon::SemIR::File const*, Carbon::SemIR::InstId, Carbon::SemIR::File const*, Carbon::SemIR::SpecificId)"
+    },
+    {
+      "percent": 2.87,
+      "symbol": "Carbon::Check::BuildNameRef(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::NameId, Carbon::SemIR::InstId, Carbon::SemIR::SpecificId)"
+    },
+    {
+      "percent": 2.87,
+      "symbol": "Carbon::Check::CategoryConverter::DoStep(Carbon::SemIR::InstId, Carbon::SemIR::ExprCategory) const"
+    },
+    {
+      "percent": 2.75,
+      "symbol": "Carbon::Check::(anonymous namespace)::RebuildGenericConstantInEvalBlockCallbacks::Subst(Carbon::SemIR::InstId&)"
+    },
+    {
+      "percent": 2.75,
+      "symbol": "Carbon::SemIR::ConstantId Carbon::Check::TryEvalTypedInst<Carbon::SemIR::FacetType>(Carbon::Check::(anonymous namespace)::EvalContext&, Carbon::SemIR::InstId, Carbon::SemIR::Inst)"
+    },
+    {
+      "percent": 2.68,
+      "symbol": "Carbon::Check::SubstPeriodSelf(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::ConstantId, Carbon::SemIR::ConstantId, llvm::function_ref<Carbon::SemIR::InstId (Carbon::SemIR::Inst)>)"
+    },
+    {
+      "percent": 2.68,
+      "symbol": "_ZZN6Carbon5SemIR9IdAndKind13GetDispatchFnIiZNS_5CheckL22GetConstantValueForArgERNS3_12_GLOBAL__N_111EvalContextES1_PNS4_5PhaseEE3$_0JNS_7FloatIdENS_5IntIdENS_6RealIdENS_20StringLiteralValueIdENS0_19AbsoluteInstBlockIdENS0_14AbsoluteInstIdENS0_8AnyRawIdENS0_20AssociatedConstantIdENS0_9BoolValueENS0_8BundleIdINS0_24CalleePatternMatchAction4ArgsEEENSJ_INS0_24CallerPatternMatchAction4ArgsEEENSJ_INS0_13ConvertAction6TargetEEENSJ_INS0_16InitializeAction6TargetEEENS0_14CallParamIndexENS0_6CharIdENS0_11ClangDeclIdENS0_26ClangFunctionPointerTypeIdENS0_7ClassIdENS0_20CompileTimeBindIndexENS0_10ConstantIdENS0_16CppOverloadSetIdENS0_14CustomLayoutIdENS0_19DeclaredFacetTypeIdENS0_15DeclInstBlockIdENS0_10DestInstIdENS0_12ElementIndexENS0_12EntityNameIdENS0_12ExprRegionIdENS0_7FieldIdENS0_9FloatKindENS0_10FunctionIdENS0_9GenericIdENS0_6ImplIdENS0_10ImportIRIdENS0_14ImportIRInstIdENS0_11InstBlockIdENS0_6InstIdENS0_11InterfaceIdENS0_7IntKindENS0_7LabelIdENS0_13LibraryNameIdENS0_5LocIdENS0_10MetaInstIdENS0_15MetaInstBlockIdENS0_6NameIdENS0_11NameScopeIdENS0_17NamedConstraintIdENS0_9ObserveIdENS0_11RawBundleIdENS0_14RequireImplsIdENS0_10SpecificIdENS0_19SpecificInterfaceIdENS0_18StructTypeFieldsIdENS0_10TypeInstIdENS0_8VtableIdEEEEPFT_OT0_iENS_8TypeEnumIJDpT1_EEEENUlOS9_iE21_8__invokeES2B_i"
+    },
+    {
+      "percent": 2.62,
+      "symbol": "Carbon::Check::(anonymous namespace)::TypeCompleter::Complete(Carbon::SemIR::TypeId)"
+    },
+    {
+      "percent": 2.62,
+      "symbol": "_ZN6Carbon7SetBaseINS_5SemIR19DeclaredFacetTypeIdENS_19CanonicalValueStoreIS2_NS1_17DeclaredFacetTypeENS_3TagINS1_9CheckIRIdEEES4_E10KeyContextEE6InsertIS4_ZNSA_6InsertIS4_ZNS8_3AddES4_EUlvE_EENSA_12InsertResultET_T0_S9_Qaantsr3stdE7same_asINS_12RawHashtable8BaseImplISF_vSG_E4KeyTETL0_0_Esr3stdE14convertible_toIDTclclsr3stdE7declvalISL_EEEESK_EEUlS4_PvE_EESE_SF_SG_S9_Qsr3stdE9invocableISL_TL0__SN_E"
+    },
+    {
+      "percent": 2.56,
+      "symbol": "Carbon::Check::MakeSpecific(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::GenericId, llvm::ArrayRef<Carbon::SemIR::InstId>)"
+    },
+    {
+      "percent": 2.43,
+      "symbol": "Carbon::Check::CheckConstraintIsInterface(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::SemIR::TypeInstId)"
+    },
+    {
+      "percent": 2.43,
+      "symbol": "Carbon::Check::RequireCompleteType(Carbon::Check::Context&, Carbon::SemIR::TypeId, Carbon::SemIR::LocId, llvm::function_ref<Carbon::Diagnostics::Emitter<Carbon::Check::LocIdForDiagnostics>::Builder ()>)"
+    },
+    {
+      "percent": 2.43,
+      "symbol": "Carbon::Check::TryResolveTypedInst(Carbon::Check::(anonymous namespace)::ImportRefResolver&, Carbon::SemIR::SpecificImplFunction)"
+    },
+    {
+      "percent": 2.37,
+      "symbol": "Carbon::Check::SubstInst(Carbon::Check::Context&, Carbon::SemIR::TypeInstId, Carbon::Check::SubstInstCallbacks&)"
+    },
+    {
+      "percent": 2.25,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::MemberAccessExpr>)"
+    },
+    {
+      "percent": 2.18,
+      "symbol": "Carbon::Check::LookupNameInCore(Carbon::Check::Context&, Carbon::SemIR::LocId, llvm::ArrayRef<Carbon::Check::CoreIdentifier>)"
+    },
+    {
+      "percent": 2.18,
+      "symbol": "Carbon::SemIR::GetConstantValueInSpecific(Carbon::SemIR::File const&, Carbon::SemIR::SpecificId, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 2.18,
+      "symbol": "std::__1::pair<Carbon::RawHashtable::StorageEntry<Carbon::SemIR::Inst, Carbon::SemIR::ConstantId>*, bool> Carbon::RawHashtable::BaseImpl<Carbon::SemIR::Inst, Carbon::SemIR::ConstantId, Carbon::DefaultKeyContext>::InsertImpl<Carbon::SemIR::Inst>(Carbon::SemIR::Inst, Carbon::DefaultKeyContext)"
+    },
+    {
+      "percent": 2.12,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::ForHeader>)"
+    },
+    {
+      "percent": 2.12,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::InfixOperatorLess>)"
+    },
+    {
+      "percent": 2.0,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::WhereExpr>)"
+    },
+    {
+      "percent": 2.0,
+      "symbol": "Carbon::Check::ReplaceInstBeforeConstantUse(Carbon::Check::Context&, Carbon::SemIR::InstId, Carbon::SemIR::Inst)"
+    },
+    {
+      "percent": 1.94,
+      "symbol": "Carbon::Check::CompleteType(Carbon::Check::Context&, Carbon::SemIR::TypeId, Carbon::SemIR::LocId, llvm::function_ref<Carbon::Diagnostics::Emitter<Carbon::Check::LocIdForDiagnostics>::Builder ()>)"
+    },
+    {
+      "percent": 1.94,
+      "symbol": "__libc_start_call_main"
+    },
+    {
+      "percent": 1.87,
+      "symbol": "Carbon::Check::(anonymous namespace)::DeductionContext::CheckDeductionIsComplete()"
+    },
+    {
+      "percent": 1.87,
+      "symbol": "Carbon::Check::ConvertForExplicitAs(Carbon::Check::Context&, Carbon::Parse::NodeId, Carbon::SemIR::InstId, Carbon::SemIR::TypeId, bool)"
+    },
+    {
+      "percent": 1.87,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::InfixOperatorAs>)"
+    },
+    {
+      "percent": 1.87,
+      "symbol": "Carbon::Check::PopNameComponent(Carbon::Check::Context&, Carbon::SemIR::InstId, bool)"
+    },
+    {
+      "percent": 1.87,
+      "symbol": "std::__1::pair<Carbon::RawHashtable::StorageEntry<Carbon::SemIR::DeclaredFacetTypeId, void>*, bool> Carbon::RawHashtable::BaseImpl<Carbon::SemIR::DeclaredFacetTypeId, void, Carbon::CanonicalValueStore<Carbon::SemIR::DeclaredFacetTypeId, Carbon::SemIR::DeclaredFacetType, Carbon::Tag<Carbon::SemIR::CheckIRId>, Carbon::SemIR::DeclaredFacetType>::KeyContext>::InsertImpl<Carbon::SemIR::DeclaredFacetType>(Carbon::SemIR::DeclaredFacetType, Carbon::CanonicalValueStore<Carbon::SemIR::DeclaredFacetTypeId, Carbon::SemIR::DeclaredFacetType, Carbon::Tag<Carbon::SemIR::CheckIRId>, Carbon::SemIR::DeclaredFacetType>::KeyContext)"
+    },
+    {
+      "percent": 1.81,
+      "symbol": "Carbon::Check::(anonymous namespace)::RebuildGenericConstantInEvalBlockCallbacks::Rebuild(Carbon::SemIR::InstId, Carbon::SemIR::Inst)"
+    },
+    {
+      "percent": 1.81,
+      "symbol": "Carbon::Check::AddBindingPattern(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::ExprRegionId, Carbon::SemIR::TypeId, Carbon::SemIR::AnyBindingPattern)"
+    },
+    {
+      "percent": 1.81,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::RequirementEqual>)"
+    },
+    {
+      "percent": 1.75,
+      "symbol": "Carbon::Check::AppendLookupScopesForConstant(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::ConstantId, Carbon::SemIR::ConstantId, bool, llvm::SmallVector<Carbon::Check::LookupScope, 4u>*)"
+    },
+    {
+      "percent": 1.75,
+      "symbol": "Carbon::Check::BuildGenericDecl(Carbon::Check::Context&, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 1.75,
+      "symbol": "Carbon::Check::GetConstantDeclaredFacetType(Carbon::Check::(anonymous namespace)::EvalContext&, Carbon::SemIR::LocId, Carbon::SemIR::DeclaredFacetType const&, Carbon::Check::(anonymous namespace)::Phase*)"
+    },
+    {
+      "percent": 1.69,
+      "symbol": "Carbon::Check::PerformImplWitnessAccessAndSubstitute(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::ImplWitnessAccess)"
+    },
+    {
+      "percent": 1.69,
+      "symbol": "Carbon::SemIR::SpecificStore::GetOrAdd(Carbon::SemIR::GenericId, Carbon::SemIR::InstBlockId, bool)"
+    },
+    {
+      "percent": 1.69,
+      "symbol": "Carbon::SemIR::TypeStore::GetAsTypeInstId(Carbon::SemIR::InstId) const"
+    },
+    {
+      "percent": 1.69,
+      "symbol": "std::__1::pair<Carbon::RawHashtable::StorageEntry<Carbon::SemIR::SpecificId, void>*, bool> Carbon::RawHashtable::BaseImpl<Carbon::SemIR::SpecificId, void, Carbon::SemIR::SpecificStore::KeyContext>::InsertImpl<Carbon::SemIR::SpecificStore::KeyContext::Key>(Carbon::SemIR::SpecificStore::KeyContext::Key, Carbon::SemIR::SpecificStore::KeyContext)"
+    },
+    {
+      "percent": 1.62,
+      "symbol": "Carbon::Check::CheckUnit::CheckRequiredDefinitions()"
+    },
+    {
+      "percent": 1.62,
+      "symbol": "Carbon::Check::HandleAnyBindingPattern(Carbon::Check::Context&, Carbon::Parse::NodeId, Carbon::Parse::NodeKind, std::__1::variant<Carbon::Parse::NodeKind, Carbon::SemIR::InstId>)::$_2::operator()(Carbon::SemIR::InstKind, Carbon::SemIR::InstId) const"
+    },
+    {
+      "percent": 1.62,
+      "symbol": "Carbon::Check::ValidateImplsInFile(Carbon::Check::Context&)"
+    },
+    {
+      "percent": 1.62,
+      "symbol": "Carbon::CompilationUnit::LogCall(llvm::StringLiteral, llvm::StringLiteral, llvm::function_ref<void ()>)"
+    },
+    {
+      "percent": 1.62,
+      "symbol": "Carbon::SemIR::TypeStore::GetAsInst(Carbon::SemIR::TypeId) const"
+    },
+    {
+      "percent": 1.56,
+      "symbol": "Carbon::Check::TryResolveTypedInst(Carbon::Check::(anonymous namespace)::ImportRefResolver&, Carbon::SemIR::FacetType)"
+    },
+    {
+      "percent": 1.56,
+      "symbol": "Carbon::SemIR::TypeStore::GetUnattachedType(Carbon::SemIR::TypeId) const"
+    },
+    {
+      "percent": 1.56,
+      "symbol": "tcmalloc::tcmalloc_internal::ThreadCache::FetchFromTransferCache(unsigned long, unsigned long)"
+    },
+    {
+      "percent": 1.5,
+      "symbol": "Carbon::Check::BuildTypeStructure(Carbon::Check::Context&, Carbon::SemIR::InstId, Carbon::SemIR::SpecificInterface)"
+    },
+    {
+      "percent": 1.5,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::InfixOperatorMinus>)"
+    },
+    {
+      "percent": 1.5,
+      "symbol": "Carbon::Check::PopOperand(Carbon::Check::Context&, Carbon::Check::(anonymous namespace)::Worklist&, Carbon::SemIR::IdAndKind, Carbon::Check::SubstInstCallbacks&)::$_8::operator()(Carbon::SemIR::SpecificId) const"
+    },
+    {
+      "percent": 1.5,
+      "symbol": "Carbon::Check::TypeStructureBuilder::Run(Carbon::SemIR::InstId, Carbon::SemIR::SpecificInterface)"
+    },
+    {
+      "percent": 1.5,
+      "symbol": "Carbon::SemIR::ConstantId Carbon::Check::TryEvalTypedInst<Carbon::SemIR::ImplWitnessAccess>(Carbon::Check::(anonymous namespace)::EvalContext&, Carbon::SemIR::InstId, Carbon::SemIR::Inst)"
+    },
+    {
+      "percent": 1.5,
+      "symbol": "Carbon::SemIR::GetTypeOfInstInSpecific(Carbon::SemIR::File const&, Carbon::SemIR::SpecificId, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 1.44,
+      "symbol": "Carbon::Check::PushOperand(Carbon::Check::Context&, Carbon::Check::(anonymous namespace)::Worklist&, Carbon::SemIR::IdAndKind)"
+    },
+    {
+      "percent": 1.44,
+      "symbol": "Carbon::Check::TypeStructureBuilder::Build(Carbon::SemIR::TypeIterator)"
+    },
+    {
+      "percent": 1.44,
+      "symbol": "tcmalloc::tcmalloc_internal::central_freelist_internal::CentralFreeList<tcmalloc::tcmalloc_internal::central_freelist_internal::StaticForwarder>::RemoveRange(absl::lts_20260817::Span<void*>)"
+    },
+    {
+      "percent": 1.37,
+      "symbol": "Carbon::Check::AccessMemberOfImplWitnessForType(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::TypeInstId, Carbon::SemIR::SpecificInterface, Carbon::SemIR::InstId, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 1.37,
+      "symbol": "Carbon::Check::ClonePattern(Carbon::Check::Context&, Carbon::SemIR::SpecificId, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 1.37,
+      "symbol": "Carbon::Check::TryToIdentifyFacetType(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::ConstantId, Carbon::SemIR::TypeId, bool)"
+    },
+    {
+      "percent": 1.37,
+      "symbol": "_ZZN6Carbon5SemIR9IdAndKind13GetDispatchFnIiZNS_5CheckL22GetConstantValueForArgERNS3_12_GLOBAL__N_111EvalContextES1_PNS4_5PhaseEE3$_0JNS_7FloatIdENS_5IntIdENS_6RealIdENS_20StringLiteralValueIdENS0_19AbsoluteInstBlockIdENS0_14AbsoluteInstIdENS0_8AnyRawIdENS0_20AssociatedConstantIdENS0_9BoolValueENS0_8BundleIdINS0_24CalleePatternMatchAction4ArgsEEENSJ_INS0_24CallerPatternMatchAction4ArgsEEENSJ_INS0_13ConvertAction6TargetEEENSJ_INS0_16InitializeAction6TargetEEENS0_14CallParamIndexENS0_6CharIdENS0_11ClangDeclIdENS0_26ClangFunctionPointerTypeIdENS0_7ClassIdENS0_20CompileTimeBindIndexENS0_10ConstantIdENS0_16CppOverloadSetIdENS0_14CustomLayoutIdENS0_19DeclaredFacetTypeIdENS0_15DeclInstBlockIdENS0_10DestInstIdENS0_12ElementIndexENS0_12EntityNameIdENS0_12ExprRegionIdENS0_7FieldIdENS0_9FloatKindENS0_10FunctionIdENS0_9GenericIdENS0_6ImplIdENS0_10ImportIRIdENS0_14ImportIRInstIdENS0_11InstBlockIdENS0_6InstIdENS0_11InterfaceIdENS0_7IntKindENS0_7LabelIdENS0_13LibraryNameIdENS0_5LocIdENS0_10MetaInstIdENS0_15MetaInstBlockIdENS0_6NameIdENS0_11NameScopeIdENS0_17NamedConstraintIdENS0_9ObserveIdENS0_11RawBundleIdENS0_14RequireImplsIdENS0_10SpecificIdENS0_19SpecificInterfaceIdENS0_18StructTypeFieldsIdENS0_10TypeInstIdENS0_8VtableIdEEEEPFT_OT0_iENS_8TypeEnumIJDpT1_EEEENUlOS9_iE35_8__invokeES2B_i"
+    },
+    {
+      "percent": 1.31,
+      "symbol": "Carbon::Check::(anonymous namespace)::MatchContext::DoVarPreWorkImpl(std::__1::variant<Carbon::Check::(anonymous namespace)::CallerState*, Carbon::Check::(anonymous namespace)::CalleeState*, Carbon::Check::(anonymous namespace)::LocalState*, Carbon::Check::(anonymous namespace)::ThunkState*>, Carbon::SemIR::TypeId, Carbon::SemIR::InstId, Carbon::Check::(anonymous namespace)::MatchContext::WorkItem) const"
+    },
+    {
+      "percent": 1.31,
+      "symbol": "Carbon::Check::ClonePatternBlock(Carbon::Check::Context&, Carbon::SemIR::SpecificId, Carbon::SemIR::InstBlockId)"
+    },
+    {
+      "percent": 1.31,
+      "symbol": "Carbon::Check::ExprAsType(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, bool)"
+    },
+    {
+      "percent": 1.31,
+      "symbol": "Carbon::Check::GetLocalConstantId(Carbon::Check::(anonymous namespace)::ImportRefResolver&, Carbon::SemIR::GenericId)"
+    },
+    {
+      "percent": 1.31,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::VariableDecl>)"
+    },
+    {
+      "percent": 1.31,
+      "symbol": "Carbon::Check::LocalPatternMatch(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 1.31,
+      "symbol": "Carbon::Check::ThawPeriodSelf(Carbon::Check::Context&, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 1.31,
+      "symbol": "Carbon::SemIR::CheckTypeOfConstantIsTypeType(Carbon::SemIR::File&, Carbon::SemIR::ConstantId)"
+    },
+    {
+      "percent": 1.31,
+      "symbol": "Carbon::SemIR::ConstantId Carbon::Check::TryEvalTypedInst<Carbon::SemIR::SymbolicBinding>(Carbon::Check::(anonymous namespace)::EvalContext&, Carbon::SemIR::InstId, Carbon::SemIR::Inst)"
+    },
+    {
+      "percent": 1.31,
+      "symbol": "tcmalloc::tcmalloc_internal::central_freelist_internal::StaticForwarder::AllocateSpan(int, unsigned long, tcmalloc::tcmalloc_internal::Length)"
+    },
+    {
+      "percent": 1.31,
+      "symbol": "tcmalloc::tcmalloc_internal::huge_page_allocator_internal::HugePageAwareAllocator<tcmalloc::tcmalloc_internal::huge_page_allocator_internal::StaticForwarder>::New(tcmalloc::tcmalloc_internal::Length, tcmalloc::tcmalloc_internal::SpanAllocInfo)"
+    },
+    {
+      "percent": 1.25,
+      "symbol": "Carbon::Check::EvalConstantInst(Carbon::Check::Context&, Carbon::SemIR::InstId, Carbon::SemIR::ImplWitnessAccess)"
+    },
+    {
+      "percent": 1.25,
+      "symbol": "Carbon::Check::LookupCustomWitness(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::CoreInterface, Carbon::SemIR::ConstantId, Carbon::SemIR::SpecificInterface, bool)"
+    },
+    {
+      "percent": 1.25,
+      "symbol": "Carbon::SemIR::DeclaredFacetType::DeclaredFacetType(Carbon::SemIR::DeclaredFacetType const&)"
+    },
+    {
+      "percent": 1.25,
+      "symbol": "tcmalloc::tcmalloc_internal::central_freelist_internal::CentralFreeList<tcmalloc::tcmalloc_internal::central_freelist_internal::StaticForwarder>::Populate(absl::lts_20260817::Span<void*>)"
+    },
+    {
+      "percent": 1.19,
+      "symbol": "Carbon::Check::ConvertEvalResultToConstantId(Carbon::Check::Context&, Carbon::Check::ConstantEvalResult, Carbon::Check::(anonymous namespace)::Phase)"
+    },
+    {
+      "percent": 1.19,
+      "symbol": "Carbon::Check::GetOrAddLocalSpecific(Carbon::Check::(anonymous namespace)::ImportRefResolver&, Carbon::SemIR::SpecificId, Carbon::Check::(anonymous namespace)::SpecificData const&, Carbon::SemIR::GenericId)"
+    },
+    {
+      "percent": 1.19,
+      "symbol": "llvm::allocate_buffer(unsigned long, unsigned long)"
+    },
+    {
+      "percent": 1.12,
+      "symbol": "Carbon::Check::(anonymous namespace)::DestroyFormatWitnessContext::GetDestroyFormatForOneType(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::TypeInstId)"
+    },
+    {
+      "percent": 1.12,
+      "symbol": "Carbon::Check::GetAssociatedFunction(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::TypeInstId, Carbon::SemIR::SpecificInterface, Carbon::SemIR::NameId)"
+    },
+    {
+      "percent": 1.12,
+      "symbol": "Carbon::Check::GetLocalConstantId(Carbon::Check::(anonymous namespace)::ImportRefResolver&, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 1.12,
+      "symbol": "Carbon::Check::WrapInstForSpecific(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::InstId, Carbon::SemIR::SpecificId)"
+    },
+    {
+      "percent": 1.12,
+      "symbol": "Carbon::CompilationUnit::RunLex()"
+    },
+    {
+      "percent": 1.12,
+      "symbol": "std::__1::pair<Carbon::RawHashtable::StorageEntry<Carbon::SemIR::EntityNameId, void>*, bool> Carbon::RawHashtable::BaseImpl<Carbon::SemIR::EntityNameId, void, Carbon::SemIR::EntityNameStore::KeyContext>::InsertImpl<Carbon::SemIR::EntityNameId>(Carbon::SemIR::EntityNameId, Carbon::SemIR::EntityNameStore::KeyContext)"
+    },
+    {
+      "percent": 1.12,
+      "symbol": "tcmalloc::tcmalloc_internal::TCMallocPolicy<tcmalloc::tcmalloc_internal::NullOomPolicy, tcmalloc::tcmalloc_internal::DefaultAlignPolicy, tcmalloc::tcmalloc_internal::AllocationAccessHotPolicy, tcmalloc::tcmalloc_internal::InvokeHooksPolicy, tcmalloc::tcmalloc_internal::NonSizeReturningPolicy, tcmalloc::tcmalloc_internal::LocalNumaPartitionPolicy, tcmalloc::tcmalloc_internal::DefaultPartitionPolicy>::pointer_type tcmalloc::tcmalloc_internal::alloc_small_sampled_hooks_or_perthread<tcmalloc::tcmalloc_internal::TCMallocPolicy<tcmalloc::tcmalloc_internal::NullOomPolicy, tcmalloc::tcmalloc_internal::DefaultAlignPolicy, tcmalloc::tcmalloc_internal::AllocationAccessHotPolicy, tcmalloc::tcmalloc_internal::InvokeHooksPolicy, tcmalloc::tcmalloc_internal::NonSizeReturningPolicy, tcmalloc::tcmalloc_internal::LocalNumaPartitionPolicy, tcmalloc::tcmalloc_internal::DefaultPartitionPolicy> >(unsigned long, unsigned long, tcmalloc::tcmalloc_internal::TCMallocPolicy<tcmalloc::tcmalloc_internal::NullOomPolicy, tcmalloc::tcmalloc_internal::DefaultAlignPolicy, tcmalloc::tcmalloc_internal::AllocationAccessHotPolicy, tcmalloc::tcmalloc_internal::InvokeHooksPolicy, tcmalloc::tcmalloc_internal::NonSizeReturningPolicy, tcmalloc::tcmalloc_internal::LocalNumaPartitionPolicy, tcmalloc::tcmalloc_internal::DefaultPartitionPolicy>, unsigned long)"
+    },
+    {
+      "percent": 1.12,
+      "symbol": "tcmalloc::tcmalloc_internal::huge_page_allocator_internal::HugePageAwareAllocator<tcmalloc::tcmalloc_internal::huge_page_allocator_internal::StaticForwarder>::LockAndAlloc(tcmalloc::tcmalloc_internal::Length, tcmalloc::tcmalloc_internal::SpanAllocInfo, bool*)"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "Carbon::Check::(anonymous namespace)::EvalContext::GetConstantValue(Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "Carbon::Check::DeferredDefinitionWorklist::SuspendFunctionAndPush(Carbon::Parse::DeferredDefinitionIndex, llvm::function_ref<Carbon::Check::DeferredDefinitionWorklist::SuspendedFunction ()>)"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "Carbon::Check::DeferredDefinitionWorklist::SuspendedFunction llvm::function_ref<Carbon::Check::DeferredDefinitionWorklist::SuspendedFunction ()>::callback_fn<Carbon::Check::NodeIdTraversal::Next()::$_1>(long)"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "Carbon::Check::FacetTypeFromInterface(Carbon::Check::Context&, Carbon::SemIR::InterfaceId, Carbon::SemIR::SpecificId)"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "Carbon::Check::GetLocalInstBlockContents(Carbon::Check::(anonymous namespace)::ImportRefResolver&, Carbon::SemIR::InstBlockId)"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "Carbon::Check::GetOrAddInst(Carbon::Check::Context&, Carbon::SemIR::LocIdAndInst)"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "Carbon::Check::HandleFunctionDefinitionSuspend(Carbon::Check::Context&, Carbon::Parse::NodeIdOneOf<Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::FunctionDefinitionStart>, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::FunctionTerseDefinitionStart> >)"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::InfixOperatorExclaimEqual>)"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "Carbon::Check::HandleParseNode(Carbon::Check::Context&, Carbon::Parse::NodeIdForKind<Carbon::Parse::NodeKind::InfixOperatorPlus>)"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "Carbon::Check::SubstPeriodSelfCallbacks::Subst(Carbon::SemIR::InstId&)"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "Carbon::SemIR::TypeIterator::Next()"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "_ZZN6Carbon7MapBaseINS_5SemIR4InstENS1_10ConstantIdENS_17DefaultKeyContextEE6InsertIS2_ZNS1_13ConstantStore8GetOrAddES2_NS1_18ConstantDependenceEE3$_0EENS5_14InsertKVResultET_T0_S4_Qaantsr3stdE7same_asINS_12RawHashtable8BaseImplISB_SC_T1_E6ValueTETL0_0_Esr3stdE14convertible_toIDTclclsr3stdE7declvalISI_EEEESH_EENKUlS2_PvSK_E_clES2_SK_SK_"
+    },
+    {
+      "percent": 1.06,
+      "symbol": "_ZZN6Carbon7MapBaseINS_5SemIR6InstIdES2_NS_17DefaultKeyContextEE6InsertIS2_ZNS_5Check12_GLOBAL__N_142RebuildGenericConstantInEvalBlockCallbacks7RebuildES2_NS1_4InstEEUlvE_EENS4_14InsertKVResultET_T0_S3_Qaantsr3stdE7same_asINS_12RawHashtable8BaseImplISC_SD_T1_E6ValueTETL0_0_Esr3stdE14convertible_toIDTclclsr3stdE7declvalISJ_EEEESI_EENKUlS2_PvSL_E_clES2_SL_SL_"
+    }
+  ],
+  "kernel_self": [
+    {
+      "percent": 2.15,
+      "symbol": "std::__1::pair<Carbon::RawHashtable::StorageEntry<Carbon::SemIR::Inst, Carbon::SemIR::ConstantId>*, bool> Carbon::RawHashtable::BaseImpl<Carbon::SemIR::Inst, Carbon::SemIR::ConstantId, Carbon::DefaultKeyContext>::InsertImpl<Carbon::SemIR::Inst>(Carbon::SemIR::Inst, Carbon::DefaultKeyContext)"
+    },
+    {
+      "percent": 2.13,
+      "symbol": "Carbon::Check::(anonymous namespace)::ImportRefResolver::Resolve(Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 2.13,
+      "symbol": "Carbon::SemIR::GetConstantInSpecific(Carbon::SemIR::File const&, Carbon::SemIR::SpecificId, Carbon::SemIR::File const&, Carbon::SemIR::ConstantId)"
+    },
+    {
+      "percent": 2.11,
+      "symbol": "Carbon::Check::TryResolveInstCanonical(Carbon::Check::(anonymous namespace)::ImportRefResolver&, Carbon::SemIR::InstId, Carbon::SemIR::ConstantId)"
+    },
+    {
+      "percent": 2.08,
+      "symbol": "Carbon::Check::(anonymous namespace)::RebuildGenericConstantInEvalBlockCallbacks::Subst(Carbon::SemIR::InstId&)"
+    },
+    {
+      "percent": 1.79,
+      "symbol": "Carbon::Check::SubstInst(Carbon::Check::Context&, Carbon::SemIR::InstId, Carbon::Check::SubstInstCallbacks&)"
+    },
+    {
+      "percent": 1.51,
+      "symbol": "Carbon::SemIR::GetExprCategoryImpl(Carbon::SemIR::File const*, Carbon::SemIR::InstId, Carbon::SemIR::File const*, Carbon::SemIR::SpecificId)"
+    },
+    {
+      "percent": 1.36,
+      "symbol": "std::__1::pair<Carbon::RawHashtable::StorageEntry<Carbon::SemIR::InstBlockId, void>*, bool> Carbon::RawHashtable::BaseImpl<Carbon::SemIR::InstBlockId, void, Carbon::BlockValueStore<Carbon::SemIR::InstBlockId, Carbon::SemIR::InstId, Carbon::Tag<Carbon::SemIR::CheckIRId> >::KeyContext>::InsertImpl<llvm::ArrayRef<Carbon::SemIR::InstId> >(llvm::ArrayRef<Carbon::SemIR::InstId>, Carbon::BlockValueStore<Carbon::SemIR::InstBlockId, Carbon::SemIR::InstId, Carbon::Tag<Carbon::SemIR::CheckIRId> >::KeyContext)"
+    },
+    {
+      "percent": 1.36,
+      "symbol": "std::__1::pair<Carbon::RawHashtable::StorageEntry<Carbon::SemIR::SpecificId, void>*, bool> Carbon::RawHashtable::BaseImpl<Carbon::SemIR::SpecificId, void, Carbon::SemIR::SpecificStore::KeyContext>::InsertImpl<Carbon::SemIR::SpecificStore::KeyContext::Key>(Carbon::SemIR::SpecificStore::KeyContext::Key, Carbon::SemIR::SpecificStore::KeyContext)"
+    },
+    {
+      "percent": 1.17,
+      "symbol": "Carbon::SemIR::TypeStore::GetUnattachedType(Carbon::SemIR::TypeId) const"
+    },
+    {
+      "percent": 1.11,
+      "symbol": "Carbon::SemIR::TypeStore::GetAsInst(Carbon::SemIR::TypeId) const"
+    },
+    {
+      "percent": 1.08,
+      "symbol": "Carbon::Check::GetLocalConstantId(Carbon::Check::(anonymous namespace)::ImportRefResolver&, Carbon::SemIR::InstId)"
+    },
+    {
+      "percent": 1.02,
+      "symbol": "Carbon::SemIR::DeclaredFacetType::DeclaredFacetType(Carbon::SemIR::DeclaredFacetType const&)"
+    },
+    {
+      "percent": 1.0,
+      "symbol": "__memmove_avx_unaligned_erms"
+    },
+    {
+      "percent": 0.96,
+      "symbol": "Carbon::SemIR::CheckTypeOfConstantIsTypeType(Carbon::SemIR::File&, Carbon::SemIR::ConstantId)"
+    },
+    {
+      "percent": 0.87,
+      "symbol": "Carbon::Check::PopOperand(Carbon::Check::Context&, Carbon::Check::(anonymous namespace)::Worklist&, Carbon::SemIR::IdAndKind, Carbon::Check::SubstInstCallbacks&)"
+    },
+    {
+      "percent": 0.72,
+      "symbol": "Carbon::SemIR::TypeStore::GetAsTypeInstId(Carbon::SemIR::InstId) const"
+    },
+    {
+      "percent": 0.68,
+      "symbol": "Carbon::Check::CollectCandidateImplsForQuery(Carbon::Check::Context&, bool, Carbon::SemIR::ConstantId, Carbon::Check::TypeStructure const&, Carbon::SemIR::SpecificInterface&)"
+    },
+    {
+      "percent": 0.68,
+      "symbol": "__memset_avx2_unaligned_erms"
+    },
+    {
+      "percent": 0.66,
+      "symbol": "Carbon::Check::PushOperand(Carbon::Check::Context&, Carbon::Check::(anonymous namespace)::Worklist&, Carbon::SemIR::IdAndKind)"
+    },
+    {
+      "percent": 0.66,
+      "symbol": "Carbon::Check::TryEvalBlockForSpecific(Carbon::Check::Context&, Carbon::SemIR::LocId, Carbon::SemIR::SpecificId, Carbon::SemIR::GenericInstIndex::Region)"
+    },
+    {
+      "percent": 0.66,
+      "symbol": "_dl_relocate_object"
+    },
+    {
+      "percent": 0.64,
+      "symbol": "llvm::xxh3_64bits(unsigned char const*, unsigned long)"
+    }
+  ]
+}

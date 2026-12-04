@@ -1,0 +1,11 @@
+//toolchain/base:value_store_test                                        PASSED in 0.1s
+//toolchain/benchmarking:prelude_benchmark_test                          PASSED in 16.1s
+//toolchain/sem_ir:dominance_test                                        PASSED in 0.0s
+//toolchain/sem_ir:ids_test                                              PASSED in 0.1s
+//toolchain/sem_ir:name_scope_test                                       PASSED in 0.7s
+//toolchain/sem_ir:typed_insts_test                                      PASSED in 0.0s
+//toolchain/sem_ir:yaml_test                                             PASSED in 0.7s
+//toolchain/testing:file_test                                            PASSED in 3.1s
+Executed 8 out of 8 tests: 8 tests pass.
+Ran 1790 tests in 2656 ms wall time, 49669 ms across threads
+[  PASSED  ] 1790 tests.

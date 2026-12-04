@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "instructions": 514081032,
+    "import_calls_from_candidate_lookup": 4851,
+    "object_sha256": "97a784ff118959589512fbacd34aefbb064d497bc77de2d366bfe003b831fcaa"
+  },
+  "candidate": {
+    "instructions": 511334991,
+    "import_calls_from_candidate_lookup": 556,
+    "object_sha256": "97a784ff118959589512fbacd34aefbb064d497bc77de2d366bfe003b831fcaa"
+  }
+}

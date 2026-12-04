@@ -1,0 +1,10 @@
+{
+  "llvm_ir": {
+    "bytes": 1320,
+    "sha256": "ce155ef1fbe528a91bf2ac426c6792622c14fb55cbe5bd3e8dd532fa499d2acd"
+  },
+  "diagnostic": {
+    "bytes": 504,
+    "sha256": "b478c63ca8380327d4f6aa73619b4c04a08421aa1333fb9871791462f8921a9c"
+  }
+}
