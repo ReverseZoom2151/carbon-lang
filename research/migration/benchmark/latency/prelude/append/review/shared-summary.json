@@ -1,0 +1,32 @@
+{
+  "callgrind": {},
+  "rebuild": {
+    "wall_ms": {
+      "pairs": 64,
+      "baseline_ms": 134.63537150000002,
+      "candidate_ms": 126.90400650000001,
+      "paired_delta_ms": -7.225147999999997,
+      "bootstrap_95_percent_interval_ms": [-7.791618, -6.808603999999995],
+      "improved_pairs": 60,
+      "tied_pairs": 0
+    },
+    "mandelbrot.carbon.o": {
+      "pairs": 64,
+      "baseline_ms": 101.0,
+      "candidate_ms": 93.0,
+      "paired_delta_ms": -7.0,
+      "bootstrap_95_percent_interval_ms": [-8.0, -7.0],
+      "improved_pairs": 59,
+      "tied_pairs": 2
+    },
+    "mandelbrot_bench": {
+      "pairs": 64,
+      "baseline_ms": 32.0,
+      "candidate_ms": 31.0,
+      "paired_delta_ms": -1.0,
+      "bootstrap_95_percent_interval_ms": [-1.0, 0.0],
+      "improved_pairs": 33,
+      "tied_pairs": 12
+    }
+  }
+}

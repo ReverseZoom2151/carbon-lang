@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "instructions": 407610174,
+    "import_calls_from_candidate_lookup": 4547,
+    "constant_store_resize_calls": 102494
+  },
+  "candidate": {
+    "instructions": 403389031,
+    "import_calls_from_candidate_lookup": 4547,
+    "constant_store_resize_calls": 7360
+  }
+}
