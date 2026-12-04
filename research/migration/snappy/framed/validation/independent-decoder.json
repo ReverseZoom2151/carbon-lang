@@ -1,0 +1,60 @@
+{
+  "cramjam_version": "2.11.0",
+  "cases": {
+    "identifier-only": {
+      "input_bytes": 10,
+      "decoded_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "short": {
+      "input_bytes": 34,
+      "decoded_bytes": 16,
+      "sha256": "9dd959f6cb027f0de1ae9c2d0edf34a46d7f47c1aafab4420b7489313e071695"
+    },
+    "zero-bytes": {
+      "input_bytes": 3095,
+      "decoded_bytes": 65536,
+      "sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31"
+    },
+    "two-blocks": {
+      "input_bytes": 3355,
+      "decoded_bytes": 65537,
+      "sha256": "11787b8dd479293a3f85f4eb483a1f082b7830f67c79d6e384c70986304e1208"
+    },
+    "incompressible": {
+      "input_bytes": 180034,
+      "decoded_bytes": 180000,
+      "sha256": "23fa8f50c9b6b9a2a4d7fdf2aac390155ce39c5be6cf846aa8d841e24599fa00"
+    },
+    "alice29.txt": {
+      "input_bytes": 88074,
+      "decoded_bytes": 152089,
+      "sha256": "7467306ee0feed4971260f3c87421154a05be571d944e9cb021a5713700c38f0"
+    },
+    "fireworks.jpeg": {
+      "input_bytes": 123119,
+      "decoded_bytes": 123093,
+      "sha256": "93b986ce7d7e361f0d3840f9d531b5f40fb6ca8c14d6d74364150e255f126512"
+    },
+    "geo.protodata": {
+      "input_bytes": 23364,
+      "decoded_bytes": 118588,
+      "sha256": "7c2875cd6d06c954240ba644618d1e1f2a167e4541731f019de5b4c1f8080f24"
+    },
+    "html": {
+      "input_bytes": 22872,
+      "decoded_bytes": 102400,
+      "sha256": "5912445a6d50df1079f022d7e01fa615f5d128d53bad88acbf4f49e62a7ea759"
+    },
+    "skippable-and-padding": {
+      "input_bytes": 46,
+      "decoded_bytes": 16,
+      "sha256": "9dd959f6cb027f0de1ae9c2d0edf34a46d7f47c1aafab4420b7489313e071695"
+    },
+    "concatenated-streams": {
+      "input_bytes": 183129,
+      "decoded_bytes": 245536,
+      "sha256": "a902c871e2f34165288a3d58c285b2c44298e54b98712bfaaa9f10aa826567e7"
+    }
+  }
+}

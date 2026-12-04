@@ -1,0 +1,58 @@
+{
+  "alice29.txt": {
+    "output_bytes": 304178,
+    "sha256": "dab2e4fde80244ed6eff05864d263a09ec669a4778c02604cf62af921a800364"
+  },
+  "asyoulik.txt": {
+    "output_bytes": 250358,
+    "sha256": "e422dab89d5be9380891d6145e43d634bfb39355d1bcac731e08caa25613d676"
+  },
+  "fireworks.jpeg": {
+    "output_bytes": 246186,
+    "sha256": "444eeacca952203030df5d5a085d1d34c85e2ef9f59beb06c6b984de33208430"
+  },
+  "geo.protodata": {
+    "output_bytes": 237176,
+    "sha256": "460365412655f5264503eb4d0f46d1bb75ea0f957035f1b145febfb2a4bae469"
+  },
+  "html": {
+    "output_bytes": 204800,
+    "sha256": "804d011416220c2e509c2ca55db937bafde15e61546e8f475cc243a78db2bf29"
+  },
+  "html_x_4": {
+    "output_bytes": 819200,
+    "sha256": "05f2217c8fb4ff16cb7d20647a9522df680f742ed555dacc62da27ce5c5cb3cd"
+  },
+  "kppkn.gtb": {
+    "output_bytes": 368640,
+    "sha256": "d95a3071b5506bf99bc47e52937f955aa4d60b4d532c9f580595ef7e23d01080"
+  },
+  "lcet10.txt": {
+    "output_bytes": 853508,
+    "sha256": "c8157a0cec1985ade8304ac18cfb1954ab889139eea49793d6f517c632c82103"
+  },
+  "paper-100k.pdf": {
+    "output_bytes": 204800,
+    "sha256": "83ab83e23d90814f6e506cbddd876cbd8e2e90495a3abced03cc435b5168ca59"
+  },
+  "plrabn12.txt": {
+    "output_bytes": 963722,
+    "sha256": "22de8d946d55311e78e262d6aed3a8722ddade2c2bd87bea1d5ae2b14515dbd0"
+  },
+  "urls.10K": {
+    "output_bytes": 1404174,
+    "sha256": "e20f7036ced7907bc463b3d46b91bebba14f62ae4ce45cb14847b46050f140df"
+  },
+  "empty": {
+    "output_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "boundary": {
+    "output_bytes": 131072,
+    "sha256": "59f410ae5e17962412e2aed4f815918f634932f2abf084f00bb638c4db017850"
+  },
+  "binary": {
+    "output_bytes": 512,
+    "sha256": "110009dcee21620b166f3abfecb5eff7a873be729d1c2d53822e7acc5f34eb9b"
+  }
+}
