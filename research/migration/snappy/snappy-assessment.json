@@ -1,0 +1,507 @@
+{
+  "header": "snappy.h",
+  "header_sha256": "59771ef07f885f39a66b3765c8e26176c256358db4b3eefbc8732bdfea239e2d",
+  "namespace": "snappy",
+  "translation_unit": "snappy.cc",
+  "libraries": ["libsnappy.a"],
+  "counts": {
+    "linked": 5,
+    "unassessed": 32
+  },
+  "reference_objects": [
+    {
+      "object": "decode.o",
+      "header_symbols": [
+        "_ZN6snappy13RawUncompressEPKcmPc",
+        "_ZN6snappy21GetUncompressedLengthEPKcmPm"
+      ]
+    },
+    {
+      "object": "baseline.o",
+      "header_symbols": [
+        "_ZN6snappy13RawUncompressEPKcmPc",
+        "_ZN6snappy21GetUncompressedLengthEPKcmPm"
+      ]
+    }
+  ],
+  "declarations": [
+    {
+      "name": "snappy::CompressionOptions::CompressionOptions",
+      "kind": "CXXConstructorDecl",
+      "signature": "void ()",
+      "parameters": [],
+      "symbol": "_ZN6snappy18CompressionOptionsC1Ev",
+      "line": 71,
+      "column": 17,
+      "lifetime": "no explicit pointer or reference",
+      "status": "unassessed",
+      "reason": "requires a member or template client"
+    },
+    {
+      "name": "snappy::CompressionOptions::CompressionOptions",
+      "kind": "CXXConstructorDecl",
+      "signature": "void (int)",
+      "parameters": ["int"],
+      "symbol": "_ZN6snappy18CompressionOptionsC1Ei",
+      "line": 72,
+      "column": 26,
+      "lifetime": "no explicit pointer or reference",
+      "status": "unassessed",
+      "reason": "requires a member or template client"
+    },
+    {
+      "name": "snappy::CompressionOptions::MinCompressionLevel",
+      "kind": "CXXMethodDecl",
+      "signature": "int ()",
+      "parameters": [],
+      "symbol": "_ZN6snappy18CompressionOptions19MinCompressionLevelEv",
+      "line": 75,
+      "column": 26,
+      "lifetime": "no explicit pointer or reference",
+      "status": "unassessed",
+      "reason": "requires a member or template client"
+    },
+    {
+      "name": "snappy::CompressionOptions::MaxCompressionLevel",
+      "kind": "CXXMethodDecl",
+      "signature": "int ()",
+      "parameters": [],
+      "symbol": "_ZN6snappy18CompressionOptions19MaxCompressionLevelEv",
+      "line": 76,
+      "column": 26,
+      "lifetime": "no explicit pointer or reference",
+      "status": "unassessed",
+      "reason": "requires a member or template client"
+    },
+    {
+      "name": "snappy::CompressionOptions::DefaultCompressionLevel",
+      "kind": "CXXMethodDecl",
+      "signature": "int ()",
+      "parameters": [],
+      "symbol": "_ZN6snappy18CompressionOptions23DefaultCompressionLevelEv",
+      "line": 77,
+      "column": 26,
+      "lifetime": "no explicit pointer or reference",
+      "status": "unassessed",
+      "reason": "requires a member or template client"
+    },
+    {
+      "name": "snappy::CompressionContext::CompressionContext",
+      "kind": "CXXConstructorDecl",
+      "signature": "void ()",
+      "parameters": [],
+      "symbol": "_ZN6snappy18CompressionContextC1Ev",
+      "line": 92,
+      "column": 5,
+      "lifetime": "no explicit pointer or reference",
+      "status": "unassessed",
+      "reason": "requires a member or template client"
+    },
+    {
+      "name": "snappy::CompressionContext::CompressionContext",
+      "kind": "CXXConstructorDecl",
+      "signature": "void (void *, size_t)",
+      "parameters": ["void *", "size_t"],
+      "symbol": "_ZN6snappy18CompressionContextC1EPvm",
+      "line": 101,
+      "column": 5,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "requires a member or template client"
+    },
+    {
+      "name": "snappy::CompressionContext::~CompressionContext",
+      "kind": "CXXDestructorDecl",
+      "signature": "void ()",
+      "parameters": [],
+      "symbol": "_ZN6snappy18CompressionContextD1Ev",
+      "line": 103,
+      "column": 5,
+      "lifetime": "no explicit pointer or reference",
+      "status": "unassessed",
+      "reason": "requires a member or template client"
+    },
+    {
+      "name": "snappy::CompressionContext::CompressionContext",
+      "kind": "CXXConstructorDecl",
+      "signature": "void (CompressionContext &&) noexcept",
+      "parameters": ["CompressionContext &&"],
+      "symbol": "_ZN6snappy18CompressionContextC1EOS0_",
+      "line": 105,
+      "column": 5,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "requires a member or template client"
+    },
+    {
+      "name": "snappy::CompressionContext::operator=",
+      "kind": "CXXMethodDecl",
+      "signature": "CompressionContext &(CompressionContext &&) noexcept",
+      "parameters": ["CompressionContext &&"],
+      "symbol": "_ZN6snappy18CompressionContextaSEOS0_",
+      "line": 106,
+      "column": 25,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "requires a member or template client"
+    },
+    {
+      "name": "snappy::CompressionContext::CompressionContext",
+      "kind": "CXXConstructorDecl",
+      "signature": "void (const CompressionContext &)",
+      "parameters": ["const CompressionContext &"],
+      "symbol": "_ZN6snappy18CompressionContextC1ERKS0_",
+      "line": 108,
+      "column": 5,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "requires a member or template client"
+    },
+    {
+      "name": "snappy::CompressionContext::operator=",
+      "kind": "CXXMethodDecl",
+      "signature": "CompressionContext &(const CompressionContext &)",
+      "parameters": ["const CompressionContext &"],
+      "symbol": "_ZN6snappy18CompressionContextaSERKS0_",
+      "line": 109,
+      "column": 25,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "requires a member or template client"
+    },
+    {
+      "name": "snappy::CompressionContext::WorkspaceSize",
+      "kind": "CXXMethodDecl",
+      "signature": "size_t ()",
+      "parameters": [],
+      "symbol": "_ZN6snappy18CompressionContext13WorkspaceSizeEv",
+      "line": 112,
+      "column": 19,
+      "lifetime": "no explicit pointer or reference",
+      "status": "unassessed",
+      "reason": "requires a member or template client"
+    },
+    {
+      "name": "snappy::Compress",
+      "kind": "FunctionDecl",
+      "signature": "size_t (Source *, Sink *)",
+      "parameters": ["Source *", "Sink *"],
+      "symbol": "_ZN6snappy8CompressEPNS_6SourceEPNS_4SinkE",
+      "line": 134,
+      "column": 10,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::Compress",
+      "kind": "FunctionDecl",
+      "signature": "size_t (Source *, Sink *, CompressionOptions)",
+      "parameters": ["Source *", "Sink *", "CompressionOptions"],
+      "symbol": "_ZN6snappy8CompressEPNS_6SourceEPNS_4SinkENS_18CompressionOptionsE",
+      "line": 135,
+      "column": 10,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::Compress",
+      "kind": "FunctionDecl",
+      "signature": "size_t (Source *, Sink *, CompressionOptions, CompressionContext *)",
+      "parameters": [
+        "Source *",
+        "Sink *",
+        "CompressionOptions",
+        "CompressionContext *"
+      ],
+      "symbol": "_ZN6snappy8CompressEPNS_6SourceEPNS_4SinkENS_18CompressionOptionsEPNS_18CompressionContextE",
+      "line": 140,
+      "column": 10,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::GetUncompressedLength",
+      "kind": "FunctionDecl",
+      "signature": "bool (Source *, uint32_t *)",
+      "parameters": ["Source *", "uint32_t *"],
+      "symbol": "_ZN6snappy21GetUncompressedLengthEPNS_6SourceEPj",
+      "line": 150,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::Compress",
+      "kind": "FunctionDecl",
+      "signature": "size_t (const char *, size_t, std::string *)",
+      "parameters": ["const char *", "size_t", "std::string *"],
+      "symbol": "_ZN6snappy8CompressEPKcmPNSt2_C12basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "line": 162,
+      "column": 10,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::Compress",
+      "kind": "FunctionDecl",
+      "signature": "size_t (const char *, size_t, std::string *, CompressionOptions)",
+      "parameters": [
+        "const char *",
+        "size_t",
+        "std::string *",
+        "CompressionOptions"
+      ],
+      "symbol": "_ZN6snappy8CompressEPKcmPNSt2_C12basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEENS_18CompressionOptionsE",
+      "line": 164,
+      "column": 10,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::CompressFromIOVec",
+      "kind": "FunctionDecl",
+      "signature": "size_t (const struct iovec *, size_t, std::string *)",
+      "parameters": ["const struct iovec *", "size_t", "std::string *"],
+      "symbol": "_ZN6snappy17CompressFromIOVecEPK5iovecmPNSt2_C12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEE",
+      "line": 173,
+      "column": 10,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::CompressFromIOVec",
+      "kind": "FunctionDecl",
+      "signature": "size_t (const struct iovec *, size_t, std::string *, CompressionOptions)",
+      "parameters": [
+        "const struct iovec *",
+        "size_t",
+        "std::string *",
+        "CompressionOptions"
+      ],
+      "symbol": "_ZN6snappy17CompressFromIOVecEPK5iovecmPNSt2_C12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS_18CompressionOptionsE",
+      "line": 175,
+      "column": 10,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::Uncompress",
+      "kind": "FunctionDecl",
+      "signature": "bool (const char *, size_t, std::string *)",
+      "parameters": ["const char *", "size_t", "std::string *"],
+      "symbol": "_ZN6snappy10UncompressEPKcmPNSt2_C12basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "line": 185,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::Uncompress",
+      "kind": "FunctionDecl",
+      "signature": "bool (Source *, Sink *)",
+      "parameters": ["Source *", "Sink *"],
+      "symbol": "_ZN6snappy10UncompressEPNS_6SourceEPNS_4SinkE",
+      "line": 191,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::UncompressAsMuchAsPossible",
+      "kind": "FunctionDecl",
+      "signature": "size_t (Source *, Sink *)",
+      "parameters": ["Source *", "Sink *"],
+      "symbol": "_ZN6snappy26UncompressAsMuchAsPossibleEPNS_6SourceEPNS_4SinkE",
+      "line": 199,
+      "column": 10,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::RawCompress",
+      "kind": "FunctionDecl",
+      "signature": "void (const char *, size_t, char *, size_t *)",
+      "parameters": ["const char *", "size_t", "char *", "size_t *"],
+      "symbol": "_ZN6snappy11RawCompressEPKcmPcPm",
+      "line": 224,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "linked"
+    },
+    {
+      "name": "snappy::RawCompress",
+      "kind": "FunctionDecl",
+      "signature": "void (const char *, size_t, char *, size_t *, CompressionOptions)",
+      "parameters": [
+        "const char *",
+        "size_t",
+        "char *",
+        "size_t *",
+        "CompressionOptions"
+      ],
+      "symbol": "_ZN6snappy11RawCompressEPKcmPcPmNS_18CompressionOptionsE",
+      "line": 226,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::RawCompress",
+      "kind": "FunctionDecl",
+      "signature": "void (const char *, size_t, char *, size_t *, CompressionOptions, CompressionContext *)",
+      "parameters": [
+        "const char *",
+        "size_t",
+        "char *",
+        "size_t *",
+        "CompressionOptions",
+        "CompressionContext *"
+      ],
+      "symbol": "_ZN6snappy11RawCompressEPKcmPcPmNS_18CompressionOptionsEPNS_18CompressionContextE",
+      "line": 230,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::RawCompressFromIOVec",
+      "kind": "FunctionDecl",
+      "signature": "void (const struct iovec *, size_t, char *, size_t *)",
+      "parameters": ["const struct iovec *", "size_t", "char *", "size_t *"],
+      "symbol": "_ZN6snappy20RawCompressFromIOVecEPK5iovecmPcPm",
+      "line": 240,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::RawCompressFromIOVec",
+      "kind": "FunctionDecl",
+      "signature": "void (const struct iovec *, size_t, char *, size_t *, CompressionOptions)",
+      "parameters": [
+        "const struct iovec *",
+        "size_t",
+        "char *",
+        "size_t *",
+        "CompressionOptions"
+      ],
+      "symbol": "_ZN6snappy20RawCompressFromIOVecEPK5iovecmPcPmNS_18CompressionOptionsE",
+      "line": 242,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::RawUncompress",
+      "kind": "FunctionDecl",
+      "signature": "bool (const char *, size_t, char *)",
+      "parameters": ["const char *", "size_t", "char *"],
+      "symbol": "_ZN6snappy13RawUncompressEPKcmPc",
+      "line": 251,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "linked"
+    },
+    {
+      "name": "snappy::RawUncompress",
+      "kind": "FunctionDecl",
+      "signature": "bool (Source *, char *)",
+      "parameters": ["Source *", "char *"],
+      "symbol": "_ZN6snappy13RawUncompressEPNS_6SourceEPc",
+      "line": 259,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::RawUncompressToIOVec",
+      "kind": "FunctionDecl",
+      "signature": "bool (const char *, size_t, const struct iovec *, size_t)",
+      "parameters": [
+        "const char *",
+        "size_t",
+        "const struct iovec *",
+        "size_t"
+      ],
+      "symbol": "_ZN6snappy20RawUncompressToIOVecEPKcmPK5iovecm",
+      "line": 269,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::RawUncompressToIOVec",
+      "kind": "FunctionDecl",
+      "signature": "bool (Source *, const struct iovec *, size_t)",
+      "parameters": ["Source *", "const struct iovec *", "size_t"],
+      "symbol": "_ZN6snappy20RawUncompressToIOVecEPNS_6SourceEPK5iovecm",
+      "line": 280,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    },
+    {
+      "name": "snappy::MaxCompressedLength",
+      "kind": "FunctionDecl",
+      "signature": "size_t (size_t)",
+      "parameters": ["size_t"],
+      "symbol": "_ZN6snappy19MaxCompressedLengthEm",
+      "line": 285,
+      "column": 10,
+      "lifetime": "no explicit pointer or reference",
+      "status": "linked"
+    },
+    {
+      "name": "snappy::GetUncompressedLength",
+      "kind": "FunctionDecl",
+      "signature": "bool (const char *, size_t, size_t *)",
+      "parameters": ["const char *", "size_t", "size_t *"],
+      "symbol": "_ZN6snappy21GetUncompressedLengthEPKcmPm",
+      "line": 291,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "linked"
+    },
+    {
+      "name": "snappy::IsValidCompressedBuffer",
+      "kind": "FunctionDecl",
+      "signature": "bool (const char *, size_t)",
+      "parameters": ["const char *", "size_t"],
+      "symbol": "_ZN6snappy23IsValidCompressedBufferEPKcm",
+      "line": 298,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "linked"
+    },
+    {
+      "name": "snappy::IsValidCompressed",
+      "kind": "FunctionDecl",
+      "signature": "bool (Source *)",
+      "parameters": ["Source *"],
+      "symbol": "_ZN6snappy17IsValidCompressedEPNS_6SourceE",
+      "line": 307,
+      "column": 8,
+      "lifetime": "unknown",
+      "status": "unassessed",
+      "reason": "outside scalar and primitive-pointer coverage"
+    }
+  ]
+}

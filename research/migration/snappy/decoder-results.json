@@ -1,0 +1,80 @@
+{
+  "snappy_revision": "946606459314e55d029c85f9a8c46f8809467f0f",
+  "cases": {
+    "empty": {
+      "compressed_bytes": 1,
+      "output_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "text": {
+      "compressed_bytes": 18,
+      "output_bytes": 16,
+      "sha256": "9dd959f6cb027f0de1ae9c2d0edf34a46d7f47c1aafab4420b7489313e071695"
+    },
+    "binary": {
+      "compressed_bytes": 260,
+      "output_bytes": 256,
+      "sha256": "40aff2e9d2d8922e47afd4648e6967497158785fbd1da870e7110266bf944880"
+    },
+    "alice29.txt": {
+      "compressed_bytes": 86727,
+      "output_bytes": 152089,
+      "sha256": "7467306ee0feed4971260f3c87421154a05be571d944e9cb021a5713700c38f0"
+    },
+    "asyoulik.txt": {
+      "compressed_bytes": 76400,
+      "output_bytes": 125179,
+      "sha256": "eaa3526fe53859f34ecdf255712f9ecf0b2c903451d4755b2edaa2e2599cb0fc"
+    },
+    "fireworks.jpeg": {
+      "compressed_bytes": 123034,
+      "output_bytes": 123093,
+      "sha256": "93b986ce7d7e361f0d3840f9d531b5f40fb6ca8c14d6d74364150e255f126512"
+    },
+    "geo.protodata": {
+      "compressed_bytes": 23242,
+      "output_bytes": 118588,
+      "sha256": "7c2875cd6d06c954240ba644618d1e1f2a167e4541731f019de5b4c1f8080f24"
+    },
+    "html": {
+      "compressed_bytes": 22758,
+      "output_bytes": 102400,
+      "sha256": "5912445a6d50df1079f022d7e01fa615f5d128d53bad88acbf4f49e62a7ea759"
+    },
+    "html_x_4": {
+      "compressed_bytes": 91919,
+      "output_bytes": 409600,
+      "sha256": "ce3b0ceece9a0c0f66a352fd65b87a8e06357b136e99a2a85fcb3b0689ff6671"
+    },
+    "kppkn.gtb": {
+      "compressed_bytes": 69451,
+      "output_bytes": 184320,
+      "sha256": "1df7e44e4ec9bad952e7716fbdba0a2208665091866ded43407d03ed9ce23c24"
+    },
+    "lcet10.txt": {
+      "compressed_bytes": 231733,
+      "output_bytes": 426754,
+      "sha256": "5314ba1dbb03f471df88bec6cd120a938ef60d0fd3511c5c1dce61bf7463245f"
+    },
+    "paper-100k.pdf": {
+      "compressed_bytes": 85302,
+      "output_bytes": 102400,
+      "sha256": "60f73a051b7ca35bfec44734b2eed7736cb5c0b7f728beb7b97ade6c5e44849b"
+    },
+    "plrabn12.txt": {
+      "compressed_bytes": 314741,
+      "output_bytes": 481861,
+      "sha256": "07e2e0b461af78c7c647cb53dab39de560198e16f799b4516eccf0fbd69f764c"
+    },
+    "urls.10K": {
+      "compressed_bytes": 332135,
+      "output_bytes": 702087,
+      "sha256": "0319ce7fe1f51b14eace3de879fe7da15418d1525d3176c2b26c5985943a3cad"
+    },
+    "copy-tag": {
+      "compressed_bytes": 8,
+      "output_bytes": 12,
+      "sha256": "f70acb68693868ebf40255cce7d053743c346ae1e9dbb69e79e26fa8852d04ec"
+    }
+  }
+}
