@@ -28,7 +28,7 @@ Each cell gives the median kernel time in ms for session A / session B. The perc
 
 On the original images the paired four-pixel mixed-minus-C++ median was −0.001 ms in A and +0.115 ms in B. Individual differences ranged from −0.936 to +2.227 ms in A and −0.822 to +3.974 ms in B. On the additional images both sessions had a slight mixed median advantage, with individual differences in both directions. The sessions establish a repeatable improvement over each language's scalar kernel and a lead for two-pixel Carbon. They leave the order of the fastest implementations unresolved. [Paired kernel and process-wall report generator](report.py)
 
-Disassembly of the optimized kernels showed packed integer multiplies and adds in both four-pixel implementations. In the two-pixel recurrence, C++ packed and shuffled intermediate values in vector registers while Carbon computed them in scalar registers. These observations identify a code-generation difference to investigate. Timings cover the entire kernel.
+Disassembly of the optimized kernels showed packed integer multiplies and adds in both four-pixel implementations. In the two-pixel recurrence, C++ packed and shuffled intermediate values in vector registers while Carbon computed them in scalar registers. A follow-up isolated the two-pixel loop and tested SLP vectorization on two x86 target levels. [Code-generation experiment and results](codegen/README.md)
 
 ## Inputs and verification
 
