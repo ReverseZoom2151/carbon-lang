@@ -1,0 +1,22 @@
+[
+  {
+    "flag": "-MD",
+    "before": 4,
+    "after_carbon_edit": 8,
+    "after_forced_recompile": 8,
+    "caller_recompiled": true,
+    "independent_object_unchanged": true,
+    "caller_depfile": "caller.o: caller.cpp \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/copy.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/default.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/destroy.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/iterate.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators/arithmetic.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators/as.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators/bitwise.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators/comparison.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators/deref.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators/index.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/range.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/array.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/bool.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/char.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/char_literal.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/cpp/int.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/cpp/nullptr.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/cpp/void.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/float.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/float_literal.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/form.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/int.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/int_literal.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/maybe_unformed.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/optional.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/string.carbon \\\n  /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/uint.carbon \\\n  source\\ dir/record\\ \\#1.carbon\n",
+    "make_after_edit": "\"/mnt/carbon-depfiles-build/cpp-host-project/fixed-carbon\" clang '--carbon-input=source dir/record #1.carbon' -- -MD -MF caller.d -c caller.cpp -o caller.o\ng++ -o app caller.o independent.o\n"
+  },
+  {
+    "flag": "-MMD",
+    "before": 4,
+    "after_carbon_edit": 8,
+    "after_forced_recompile": 8,
+    "caller_recompiled": true,
+    "independent_object_unchanged": true,
+    "caller_depfile": "caller.o: caller.cpp source\\ dir/record\\ \\#1.carbon\n",
+    "make_after_edit": "\"/mnt/carbon-depfiles-build/cpp-host-project/fixed-carbon\" clang '--carbon-input=source dir/record #1.carbon' -- -MMD -MF caller.d -c caller.cpp -o caller.o\ng++ -o app caller.o independent.o\n"
+  }
+]

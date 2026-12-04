@@ -1,0 +1,44 @@
+[1/3] "$CARBON" compile --no-include-carbon-core --output=math.o math.carbon
+[2/3] "$CARBON" clang --carbon-input=math.carbon -- -MD -MF caller.o.d -c caller.cpp -o caller.o
+[3/3] c++ caller.o math.o -o app
+app returned 7
+caller.o: #deps 32, deps mtime 1796398690894105695 (VALID)
+    caller.cpp
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/copy.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/default.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/destroy.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/iterate.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators/arithmetic.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators/as.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators/bitwise.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators/comparison.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators/deref.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/operators/index.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/range.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/array.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/bool.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/char.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/char_literal.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/cpp/int.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/cpp/nullptr.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/cpp/void.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/float.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/float_literal.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/form.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/int.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/int_literal.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/maybe_unformed.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/optional.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/string.carbon
+    /mnt/carbon-depfiles-build/cpp-host-project/fixed-install/core/prelude/types/uint.carbon
+    math.carbon
+
+ninja: no work to do.
+[1/3] "$CARBON" clang --carbon-input=math.carbon -- -MD -MF caller.o.d -c caller.cpp -o caller.o
+[2/3] "$CARBON" compile --no-include-carbon-core --output=math.o math.carbon
+[3/3] c++ caller.o math.o -o app
+app returned 11
+ninja: no work to do.

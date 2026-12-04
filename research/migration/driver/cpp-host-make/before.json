@@ -1,0 +1,22 @@
+[
+  {
+    "flag": "-MD",
+    "before": 4,
+    "after_carbon_edit": 4,
+    "after_forced_recompile": 8,
+    "caller_recompiled": false,
+    "independent_object_unchanged": true,
+    "caller_depfile": "caller.o: caller.cpp\n",
+    "make_after_edit": "make: 'app' is up to date.\n"
+  },
+  {
+    "flag": "-MMD",
+    "before": 4,
+    "after_carbon_edit": 4,
+    "after_forced_recompile": 8,
+    "caller_recompiled": false,
+    "independent_object_unchanged": true,
+    "caller_depfile": "caller.o: caller.cpp\n",
+    "make_after_edit": "make: 'app' is up to date.\n"
+  }
+]

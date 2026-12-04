@@ -1,0 +1,5 @@
+-MD   explicit=['math.carbon', 'sibling.carbon']   installed=30   main and header tracked
+-MMD   explicit=['math.carbon', 'sibling.carbon']   installed=0   main and header tracked
+-MMD -E   explicit=[]   installed=0   main and header tracked
+-MM   explicit=[]   installed=0   main and header tracked
+missing Carbon source: compilation failed and Clang removed the unusable depfile

@@ -1,0 +1,148 @@
+From 8cd243e990b5a3760a22c8a9d722f1ebfe075789 Mon Sep 17 00:00:00 2001
+From: Tiberiu Toca <tibi.toca@gmail.com>
+Date: Fri, 4 Dec 2026 17:40:19 +0200
+Subject: [PATCH] Track Carbon inputs in C++ dependency files
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Pass the Carbon compilation units to Clang’s dependency collectors so a C++ caller rebuilds when an imported Carbon declaration changes. Classify the implicit prelude as system input and omit the generated host file.
+---
+ toolchain/driver/cpp_host_action.cpp          | 19 +++++++-
+ .../clang/carbon_input_dependencies.cpp       | 44 +++++++++++++++++++
+ .../carbon_input_system_dependencies.cpp      | 31 +++++++++++++
+ 3 files changed, 93 insertions(+), 1 deletion(-)
+ create mode 100644 toolchain/driver/testdata/clang/carbon_input_dependencies.cpp
+ create mode 100644 toolchain/driver/testdata/clang/carbon_input_system_dependencies.cpp
+
+diff --git a/toolchain/driver/cpp_host_action.cpp b/toolchain/driver/cpp_host_action.cpp
+index b93d86ac2..3394a2b83 100644
+--- a/toolchain/driver/cpp_host_action.cpp
++++ b/toolchain/driver/cpp_host_action.cpp
+@@ -23,10 +23,12 @@
+ #include "clang/Frontend/CompilerInstance.h"
+ #include "clang/Frontend/FrontendOptions.h"
+ #include "clang/Frontend/SSAFOptions.h"
++#include "clang/Frontend/Utils.h"
+ #include "clang/Lex/DependencyDirectivesScanner.h"
+ #include "clang/Lex/PreprocessorOptions.h"
+ #include "clang/Sema/Sema.h"
+ #include "common/check.h"
++#include "llvm/ADT/STLExtras.h"
+ #include "llvm/ADT/SmallString.h"
+ #include "llvm/IR/LLVMContext.h"
+ #include "llvm/IR/Module.h"
+@@ -239,7 +241,22 @@ auto CppHostAction::RunCarbonCompile() -> bool {
+           [](llvm::StringRef /*input*/) { return std::string(); })) {
+     return false;
+   }
+-  return state_->compile_driver->Compile(*driver_env_).success;
++  auto result = state_->compile_driver->Compile(*driver_env_);
++  // Clang's preprocessor observes the C++ files. Add the Carbon files it
++  // didn't see, treating the installed prelude as system dependencies and
++  // omitting the synthetic host at the end of the compilation.
++  for (const auto& collector : clang_instance.getDependencyCollectors()) {
++    for (auto [i, unit] :
++         llvm::enumerate(state_->compile_driver->units().drop_back())) {
++      collector->maybeAddDependency(
++          llvm::sys::path::remove_leading_dotslash(unit->input_filename()),
++          /*FromModule=*/false,
++          /*IsSystem=*/i < state_->compile_driver->first_input_index(),
++          /*IsModuleFile=*/false, /*IsDirectModuleImport=*/false,
++          /*IsMissing=*/!unit->has_source());
++    }
++  }
++  return result.success;
+ }
+ 
+ // Returns whether the main file starts a C++20 module unit, either with a
+diff --git a/toolchain/driver/testdata/clang/carbon_input_dependencies.cpp b/toolchain/driver/testdata/clang/carbon_input_dependencies.cpp
+new file mode 100644
+index 000000000..0f99a193b
+--- /dev/null
++++ b/toolchain/driver/testdata/clang/carbon_input_dependencies.cpp
+@@ -0,0 +1,44 @@
++// Part of the Carbon Language project, under the Apache License v2.0 with LLVM
++// Exceptions. See /LICENSE for license information.
++// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
++//
++// clang-format off
++//
++// Both Carbon libraries are dependencies of the C++ object. Clang handles
++// escaping and phony targets for them just as it does for included headers.
++//
++// ARGS: clang --carbon-input=math#ops.carbon --carbon-input=types.carbon -- --target=x86_64-unknown-linux-gnu -fsyntax-only -MMD -MP -MF - -MT main.o main.cpp
++//
++// SET-CAPTURE-CONSOLE-OUTPUT
++// AUTOUPDATE
++// TIP: To test this file alone, run:
++// TIP:   bazel test //toolchain/testing:file_test --test_arg=--file_tests=toolchain/driver/testdata/clang/carbon_input_dependencies.cpp
++// TIP: To dump output, run:
++// TIP:   bazel run //toolchain/testing:file_test -- --dump_output --file_tests=toolchain/driver/testdata/clang/carbon_input_dependencies.cpp
++// CHECK:STDOUT: main.o: main.cpp header.h math\#ops.carbon types.carbon
++
++// --- types.carbon
++
++package Types;
++
++fn Zero() -> i32 { return 0; }
++
++// --- math#ops.carbon
++
++package Math;
++
++import Types;
++
++fn Identity(n: i32) -> i32 { return n + Types.Zero(); }
++
++// --- header.h
++// CHECK:STDOUT: header.h:
++// CHECK:STDOUT: math\#ops.carbon:
++// CHECK:STDOUT: types.carbon:
++
++#define VALUE 42
++
++// --- main.cpp
++
++#include "header.h"
++int UseIdentity() { return Carbon::Math::Identity(VALUE); }
+diff --git a/toolchain/driver/testdata/clang/carbon_input_system_dependencies.cpp b/toolchain/driver/testdata/clang/carbon_input_system_dependencies.cpp
+new file mode 100644
+index 000000000..cccd5902c
+--- /dev/null
++++ b/toolchain/driver/testdata/clang/carbon_input_system_dependencies.cpp
+@@ -0,0 +1,31 @@
++// Part of the Carbon Language project, under the Apache License v2.0 with LLVM
++// Exceptions. See /LICENSE for license information.
++// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
++//
++// clang-format off
++//
++// -MD also records the installed prelude. Check its phony target so that the
++// test is independent of makefile line wrapping and the installation path.
++//
++// ARGS: clang --carbon-input=math.carbon -- --target=x86_64-unknown-linux-gnu -fsyntax-only -MD -MP -MF - -MT main.o main.cpp
++//
++// SET-CAPTURE-CONSOLE-OUTPUT
++// SET-CHECK-SUBSET
++// NOAUTOUPDATE
++// TIP: To test this file alone, run:
++// TIP:   bazel test //toolchain/testing:file_test --test_arg=--file_tests=toolchain/driver/testdata/clang/carbon_input_system_dependencies.cpp
++// TIP: To dump output, run:
++// TIP:   bazel run //toolchain/testing:file_test -- --dump_output --file_tests=toolchain/driver/testdata/clang/carbon_input_system_dependencies.cpp
++
++// --- math.carbon
++
++package Math;
++
++fn Zero() -> i32 { return 0; }
++
++// --- main.cpp
++
++int Zero() { return Carbon::Math::Zero(); }
++
++// CHECK:STDOUT: {{.*[/\\]prelude[/\\]}}types.carbon:
++// CHECK:STDOUT: math.carbon:
+-- 
+2.43.0
+
