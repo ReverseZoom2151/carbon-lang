@@ -30,6 +30,7 @@ FILES = (
     "expected.txt",
     "main.cpp",
     "mandelbrot.cpp",
+    "mandelbrot.hpp",
     "mandelbrot.carbon",
     "suite.cpp",
     "suite.hpp",

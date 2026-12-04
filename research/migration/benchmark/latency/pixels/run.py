@@ -55,7 +55,8 @@ def build(compiler: Path, root: Path) -> tuple[dict[str, Any], str]:
         )
         / "clang++"
     )
-    shutil.copyfile(BASE / "suite.hpp", root / "suite.hpp")
+    for header in ("mandelbrot.hpp", "suite.hpp"):
+        shutil.copyfile(BASE / header, root / header)
     command(
         [
             clang,
@@ -126,7 +127,9 @@ def build(compiler: Path, root: Path) -> tuple[dict[str, Any], str]:
             source.write_text(text)
             obj, exe = folder / "kernel.o", folder / "bench"
             if is_cpp:
-                command([clang, *CPP_FLAGS, "-c", source, "-o", obj])
+                command(
+                    [clang, *CPP_FLAGS, "-I", root, "-c", source, "-o", obj]
+                )
                 command(
                     [
                         clang,
@@ -316,6 +319,7 @@ def main(args: argparse.Namespace, root: Path) -> None:
                 HERE / "reference.py",
                 HERE / "expected.json",
                 BASE / "suite.hpp",
+                BASE / "mandelbrot.hpp",
                 BASE / "main.cpp",
             )
         },

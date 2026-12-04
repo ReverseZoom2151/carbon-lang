@@ -2,9 +2,7 @@
 // Exceptions. See /LICENSE for license information.
 // SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
 
+#include "mandelbrot.hpp"
 #include "suite.hpp"
-
-auto MandelbrotRows(int width, int height, int cap, int first_row, int end_row)
-    -> int64_t;
 
 auto main() -> int { return RunSuite(&MandelbrotRows); }

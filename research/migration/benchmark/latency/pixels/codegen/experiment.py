@@ -84,6 +84,7 @@ def build(
         "--clang-arg=-I..",
     ]
     for src in (
+        BASE / "mandelbrot.hpp",
         BASE / "suite.hpp",
         BASE / "main.cpp",
         HERE / "pair_driver.hpp",
@@ -140,7 +141,7 @@ def build(
                 else ("main", "driver")
             )
             if is_cpp:
-                args = [*cpp, *MODES.get(variant, [])]
+                args = [*cpp, "-I", root, *MODES.get(variant, [])]
                 command([*args, "-c", name, "-o", "kernel.o"], work)
                 ir = command([*args, "-S", "-emit-llvm", name, "-o", "-"], work)
                 command(
