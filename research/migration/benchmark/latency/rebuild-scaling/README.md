@@ -18,6 +18,10 @@ ms** respectively. The private edit's action count stayed constant as the graph
 grew. [Four-job session A](parallel-a.json.gz) ·
 [Four-job session B](parallel-b.json.gz)
 
+A follow-up batched the affected Carbon implementations and reduced the
+32-consumer shared-edit median to 133 ms on a fresh pair of sessions.
+[Batching experiment](batching/README.md)
+
 ## Measured rebuild times
 
 ![With four build jobs, shared API edit times rise as more consumers rebuild. Private implementation edit times stay near 109 ms for Carbon and 58 ms for C++.](rebuild-curve.png)
