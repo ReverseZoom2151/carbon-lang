@@ -1,0 +1,542 @@
+{
+  "purpose": "Exploratory paired checksum-width study. Processor affinity CPU 8. Four tile calls per process. Measures time inside the shared driver. One build per variant, one warm-up per executable. Fixed RNG seed 4711 shuffles the four balanced orders within each block.",
+  "carbon": "Carbon Language toolchain version: 0.0.0-0.nightly.2026.12.03+94e8bc6",
+  "sha256": {
+    "cpp_original": {
+      "source": "09e7990e3dbebc8e7fd2f5e83b287c441a33020f5524888e8624cb9c0582e445",
+      "exe": "bed61abc448b35d62aff32851fe988801e17a278fa6ac7e08eb5b9eb7b0113d2"
+    },
+    "mixed_original": {
+      "source": "b34d5fe2557a6db7396177a92caf0eaa9c42a6ec34bc70b9c6d971717fd792c8",
+      "exe": "c02d1c3cf17f30c94c0b0a9f1329b14fcbef587a3c8eef37720e9ea5d22e84ae"
+    },
+    "cpp_wide": {
+      "source": "6e174313265a51ef5c5087429f2423b2ac5caf78ce2a1a9e480cb26444c48103",
+      "exe": "bed61abc448b35d62aff32851fe988801e17a278fa6ac7e08eb5b9eb7b0113d2"
+    },
+    "mixed_wide": {
+      "source": "0bd43e4127737341020f8be9ede2d9a070c1801d5d3b6241ff9c071dc691c004",
+      "exe": "ccf1f2f2ffe914aeed1e4190dff59d5443f7cc49911d6e31c44ed94e3b8aad77"
+    }
+  },
+  "checksums": [
+    "8x6 cap=12 checksum=4232",
+    "480x320 cap=96 checksum=1122744978",
+    "768x512 cap=128 checksum=1925090703",
+    "960x640 cap=160 checksum=1535493133"
+  ],
+  "assembly": {
+    "cpp_original": {
+      "cdqe_in_exported_kernel": 0,
+      "static_assembly_instructions": 103
+    },
+    "mixed_original": {
+      "cdqe_in_exported_kernel": 1,
+      "static_assembly_instructions": 103
+    },
+    "cpp_wide": {
+      "cdqe_in_exported_kernel": 0,
+      "static_assembly_instructions": 103
+    },
+    "mixed_wide": {
+      "cdqe_in_exported_kernel": 0,
+      "static_assembly_instructions": 103
+    }
+  },
+  "paired": {
+    "original_mixed_minus_cpp": {
+      "min_ms": 0.8027,
+      "median_ms": 4.0254,
+      "max_ms": 5.5795
+    },
+    "wide_mixed_minus_cpp": {
+      "min_ms": 1.8211,
+      "median_ms": 4.2805,
+      "max_ms": 5.3037
+    },
+    "cpp_wide_minus_original": {
+      "min_ms": -1.4129,
+      "median_ms": -0.0247,
+      "max_ms": 1.26
+    },
+    "mixed_wide_minus_original": {
+      "min_ms": -1.9568,
+      "median_ms": 0.214,
+      "max_ms": 3.4701
+    },
+    "change_in_gap": {
+      "min_ms": -3.1131,
+      "median_ms": 0.2875,
+      "max_ms": 3.4512
+    }
+  },
+  "trials": [
+    {
+      "order": [
+        "cpp_wide",
+        "mixed_wide",
+        "mixed_original",
+        "cpp_original"
+      ],
+      "ns": {
+        "cpp_wide": 85681342,
+        "mixed_wide": 89827236,
+        "mixed_original": 89596867,
+        "cpp_original": 85749322
+      }
+    },
+    {
+      "order": [
+        "cpp_original",
+        "mixed_original",
+        "mixed_wide",
+        "cpp_wide"
+      ],
+      "ns": {
+        "cpp_original": 85737586,
+        "mixed_original": 89590150,
+        "mixed_wide": 90080242,
+        "cpp_wide": 86353727
+      }
+    },
+    {
+      "order": [
+        "mixed_wide",
+        "cpp_original",
+        "cpp_wide",
+        "mixed_original"
+      ],
+      "ns": {
+        "mixed_wide": 90176826,
+        "cpp_original": 85820701,
+        "cpp_wide": 85741623,
+        "mixed_original": 89555057
+      }
+    },
+    {
+      "order": [
+        "mixed_original",
+        "cpp_wide",
+        "cpp_original",
+        "mixed_wide"
+      ],
+      "ns": {
+        "mixed_original": 89952621,
+        "cpp_wide": 89168820,
+        "cpp_original": 89149896,
+        "mixed_wide": 93422731
+      }
+    },
+    {
+      "order": [
+        "mixed_wide",
+        "cpp_original",
+        "cpp_wide",
+        "mixed_original"
+      ],
+      "ns": {
+        "mixed_wide": 93469103,
+        "cpp_original": 89180989,
+        "cpp_wide": 89034961,
+        "mixed_original": 93036603
+      }
+    },
+    {
+      "order": [
+        "cpp_original",
+        "mixed_original",
+        "mixed_wide",
+        "cpp_wide"
+      ],
+      "ns": {
+        "cpp_original": 89032157,
+        "mixed_original": 93106363,
+        "mixed_wide": 93545879,
+        "cpp_wide": 89165442
+      }
+    },
+    {
+      "order": [
+        "mixed_original",
+        "cpp_wide",
+        "cpp_original",
+        "mixed_wide"
+      ],
+      "ns": {
+        "mixed_original": 93115761,
+        "cpp_wide": 89020261,
+        "cpp_original": 89005511,
+        "mixed_wide": 92988773
+      }
+    },
+    {
+      "order": [
+        "cpp_wide",
+        "mixed_wide",
+        "mixed_original",
+        "cpp_original"
+      ],
+      "ns": {
+        "cpp_wide": 89065411,
+        "mixed_wide": 93399023,
+        "mixed_original": 93088849,
+        "cpp_original": 89022059
+      }
+    },
+    {
+      "order": [
+        "mixed_wide",
+        "cpp_original",
+        "cpp_wide",
+        "mixed_original"
+      ],
+      "ns": {
+        "mixed_wide": 93339176,
+        "cpp_original": 89109527,
+        "cpp_wide": 89031994,
+        "mixed_original": 93123740
+      }
+    },
+    {
+      "order": [
+        "mixed_original",
+        "cpp_wide",
+        "cpp_original",
+        "mixed_wide"
+      ],
+      "ns": {
+        "mixed_original": 93053844,
+        "cpp_wide": 89247042,
+        "cpp_original": 89160249,
+        "mixed_wide": 93371731
+      }
+    },
+    {
+      "order": [
+        "cpp_original",
+        "mixed_original",
+        "mixed_wide",
+        "cpp_wide"
+      ],
+      "ns": {
+        "cpp_original": 89173809,
+        "mixed_original": 93176803,
+        "mixed_wide": 93760612,
+        "cpp_wide": 89286264
+      }
+    },
+    {
+      "order": [
+        "cpp_wide",
+        "mixed_wide",
+        "mixed_original",
+        "cpp_original"
+      ],
+      "ns": {
+        "cpp_wide": 89224376,
+        "mixed_wide": 93618431,
+        "mixed_original": 93181537,
+        "cpp_original": 89020807
+      }
+    },
+    {
+      "order": [
+        "cpp_original",
+        "mixed_original",
+        "mixed_wide",
+        "cpp_wide"
+      ],
+      "ns": {
+        "cpp_original": 89397577,
+        "mixed_original": 93341583,
+        "mixed_wide": 93479817,
+        "cpp_wide": 89244019
+      }
+    },
+    {
+      "order": [
+        "mixed_original",
+        "cpp_wide",
+        "cpp_original",
+        "mixed_wide"
+      ],
+      "ns": {
+        "mixed_original": 92879534,
+        "cpp_wide": 89101632,
+        "cpp_original": 87945322,
+        "mixed_wide": 90922756
+      }
+    },
+    {
+      "order": [
+        "mixed_wide",
+        "cpp_original",
+        "cpp_wide",
+        "mixed_original"
+      ],
+      "ns": {
+        "mixed_wide": 89701196,
+        "cpp_original": 85513620,
+        "cpp_wide": 86773664,
+        "mixed_original": 91093126
+      }
+    },
+    {
+      "order": [
+        "cpp_wide",
+        "mixed_wide",
+        "mixed_original",
+        "cpp_original"
+      ],
+      "ns": {
+        "cpp_wide": 87718157,
+        "mixed_wide": 93021843,
+        "mixed_original": 93189943,
+        "cpp_original": 89131106
+      }
+    },
+    {
+      "order": [
+        "mixed_original",
+        "cpp_wide",
+        "cpp_original",
+        "mixed_wide"
+      ],
+      "ns": {
+        "mixed_original": 93113380,
+        "cpp_wide": 89218809,
+        "cpp_original": 89057459,
+        "mixed_wide": 93666454
+      }
+    },
+    {
+      "order": [
+        "mixed_wide",
+        "cpp_original",
+        "cpp_wide",
+        "mixed_original"
+      ],
+      "ns": {
+        "mixed_wide": 93500219,
+        "cpp_original": 89230232,
+        "cpp_wide": 89308673,
+        "mixed_original": 93266879
+      }
+    },
+    {
+      "order": [
+        "cpp_original",
+        "mixed_original",
+        "mixed_wide",
+        "cpp_wide"
+      ],
+      "ns": {
+        "cpp_original": 89382484,
+        "mixed_original": 93453029,
+        "mixed_wide": 93476039,
+        "cpp_wide": 89085814
+      }
+    },
+    {
+      "order": [
+        "cpp_wide",
+        "mixed_wide",
+        "mixed_original",
+        "cpp_original"
+      ],
+      "ns": {
+        "cpp_wide": 89209731,
+        "mixed_wide": 93399857,
+        "mixed_original": 93226294,
+        "cpp_original": 89279846
+      }
+    },
+    {
+      "order": [
+        "mixed_wide",
+        "cpp_original",
+        "cpp_wide",
+        "mixed_original"
+      ],
+      "ns": {
+        "mixed_wide": 93344269,
+        "cpp_original": 89331657,
+        "cpp_wide": 89207776,
+        "mixed_original": 93316227
+      }
+    },
+    {
+      "order": [
+        "mixed_original",
+        "cpp_wide",
+        "cpp_original",
+        "mixed_wide"
+      ],
+      "ns": {
+        "mixed_original": 93510211,
+        "cpp_wide": 89213527,
+        "cpp_original": 89239825,
+        "mixed_wide": 93584926
+      }
+    },
+    {
+      "order": [
+        "cpp_wide",
+        "mixed_wide",
+        "mixed_original",
+        "cpp_original"
+      ],
+      "ns": {
+        "cpp_wide": 89188081,
+        "mixed_wide": 93617474,
+        "mixed_original": 93689076,
+        "cpp_original": 89430870
+      }
+    },
+    {
+      "order": [
+        "cpp_original",
+        "mixed_original",
+        "mixed_wide",
+        "cpp_wide"
+      ],
+      "ns": {
+        "cpp_original": 89206978,
+        "mixed_original": 93292819,
+        "mixed_wide": 93496617,
+        "cpp_wide": 89183898
+      }
+    },
+    {
+      "order": [
+        "cpp_wide",
+        "mixed_wide",
+        "mixed_original",
+        "cpp_original"
+      ],
+      "ns": {
+        "cpp_wide": 89373319,
+        "mixed_wide": 93781163,
+        "mixed_original": 93285657,
+        "cpp_original": 89208778
+      }
+    },
+    {
+      "order": [
+        "cpp_original",
+        "mixed_original",
+        "mixed_wide",
+        "cpp_wide"
+      ],
+      "ns": {
+        "cpp_original": 89229901,
+        "mixed_original": 93132332,
+        "mixed_wide": 93570304,
+        "cpp_wide": 89159866
+      }
+    },
+    {
+      "order": [
+        "mixed_wide",
+        "cpp_original",
+        "cpp_wide",
+        "mixed_original"
+      ],
+      "ns": {
+        "mixed_wide": 93441880,
+        "cpp_original": 89559226,
+        "cpp_wide": 89327190,
+        "mixed_original": 93276608
+      }
+    },
+    {
+      "order": [
+        "mixed_original",
+        "cpp_wide",
+        "cpp_original",
+        "mixed_wide"
+      ],
+      "ns": {
+        "mixed_original": 93217139,
+        "cpp_wide": 89300025,
+        "cpp_original": 89224209,
+        "mixed_wide": 93429698
+      }
+    },
+    {
+      "order": [
+        "cpp_wide",
+        "mixed_wide",
+        "mixed_original",
+        "cpp_original"
+      ],
+      "ns": {
+        "cpp_wide": 89529852,
+        "mixed_wide": 93671300,
+        "mixed_original": 93647255,
+        "cpp_original": 89789076
+      }
+    },
+    {
+      "order": [
+        "cpp_original",
+        "mixed_original",
+        "mixed_wide",
+        "cpp_wide"
+      ],
+      "ns": {
+        "cpp_original": 90030150,
+        "mixed_original": 93217013,
+        "mixed_wide": 93399689,
+        "cpp_wide": 89202368
+      }
+    },
+    {
+      "order": [
+        "mixed_wide",
+        "cpp_original",
+        "cpp_wide",
+        "mixed_original"
+      ],
+      "ns": {
+        "mixed_wide": 93542718,
+        "cpp_original": 89065341,
+        "cpp_wide": 88762168,
+        "mixed_original": 93214571
+      }
+    },
+    {
+      "order": [
+        "mixed_original",
+        "cpp_wide",
+        "cpp_original",
+        "mixed_wide"
+      ],
+      "ns": {
+        "mixed_original": 93162135,
+        "cpp_wide": 89189057,
+        "cpp_original": 89096116,
+        "mixed_wide": 93325082
+      }
+    }
+  ],
+  "recorded_on": "2026-12-04",
+  "machine": {
+    "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "cpu_model": "AMD Ryzen Threadripper PRO 5975WX 32-Cores",
+    "logical_cpu": 8,
+    "warmups_per_condition": 1
+  },
+  "tools": {
+    "carbon": "Carbon Language toolchain version: 0.0.0-0.nightly.2026.12.03+94e8bc6",
+    "clang": "clang version 24.0.0git",
+    "cpp_flags": [
+      "-std=c++17",
+      "-DNDEBUG",
+      "-O3"
+    ],
+    "carbon_flags": [
+      "--optimize=speed"
+    ]
+  }
+}

@@ -1,0 +1,3156 @@
+{
+  "carbon": "Carbon Language toolchain version: 0.0.0-0.nightly.2026.12.03+94e8bc6",
+  "clang": "clang version 24.0.0git",
+  "perf": "perf version 6.8.12",
+  "system": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "cpu_model": "AMD Ryzen Threadripper PRO 5975WX 32-Cores",
+  "cpu": 12,
+  "thread_siblings": "12-13",
+  "sample_options": {
+    "cycles": [
+      "-e",
+      "cycles:u",
+      "-c",
+      "400009"
+    ],
+    "clock": [
+      "-e",
+      "cpu-clock:u",
+      "-F",
+      "1997"
+    ]
+  },
+  "sources_sha256": {
+    "CMakeLists.txt": "91a1767e03d093608a35e4b777aeb8917a144c8ac448da5f4cb35ab2f525683d",
+    "CheckOutput.cmake": "80b92f42fab48e83776d5bacd69cf484f01c841248e053fd2709665ed9895a12",
+    "expected.txt": "1811a3ba32db84c1ebc4ddc4c3409e6074d6bb9ad98b931c1504e9e3baf69135",
+    "main.cpp": "9b16d7a2e63fbf9fb05d67c35a2414daeb48e7e5019a52b0d5a048ba6e3bca1f",
+    "mandelbrot.cpp": "09e7990e3dbebc8e7fd2f5e83b287c441a33020f5524888e8624cb9c0582e445",
+    "mandelbrot.carbon": "b34d5fe2557a6db7396177a92caf0eaa9c42a6ec34bc70b9c6d971717fd792c8",
+    "suite.cpp": "1c787999147651d662fd7cc202d7c80d7ac491b443b70dea18a69f02b35d387b",
+    "suite.hpp": "d54eacedd79c35ac9afefbc1d95011957d581f5527432b5316f0a50c762e03de"
+  },
+  "binaries_sha256": {
+    "cpp": "bed61abc448b35d62aff32851fe988801e17a278fa6ac7e08eb5b9eb7b0113d2",
+    "mixed": "ed6ba7512b2c9b2005601ad9905137adff1cfa4de9a3f8c885f1244bc8ab7e57"
+  },
+  "expected": [
+    "8x6 cap=12 checksum=4232",
+    "480x320 cap=96 checksum=1122744978",
+    "768x512 cap=128 checksum=1925090703",
+    "960x640 cap=160 checksum=1535493133"
+  ],
+  "callback_symbol": {
+    "cpp": "_Z14MandelbrotRowsiiiii",
+    "mixed": "_ZN6Carbon4MainL14MandelbrotRowsEiiiii"
+  },
+  "callback_code_sha256": {
+    "cpp": "d19364a64c9914913c2c2b62dd3fa4fc92827b4820be474714dd8cf839a5bbf8",
+    "mixed": "65605437201f3ad4843686d143f7909b9b0ef98597cda5fc126c750e7dd9866d"
+  },
+  "instruction_map_by_offset": {
+    "cpp": {
+      "0": {
+        "assembly": "push   rbp",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "1": {
+        "assembly": "push   r15",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "3": {
+        "assembly": "push   r14",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "5": {
+        "assembly": "push   r13",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "7": {
+        "assembly": "push   r12",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "9": {
+        "assembly": "push   rbx",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "10": {
+        "assembly": "mov    DWORD PTR [rsp-0x8],esi",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "14": {
+        "assembly": "mov    DWORD PTR [rsp-0x4],r8d",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "19": {
+        "assembly": "cmp    ecx,r8d",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "22": {
+        "assembly": "jge    1aa8 <_Z14MandelbrotRowsiiiii+0x128>",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "28": {
+        "assembly": "mov    r9d,edx",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "31": {
+        "assembly": "test   edi,edi",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "33": {
+        "assembly": "setle  al",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "36": {
+        "assembly": "test   edx,edx",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "38": {
+        "assembly": "setle  dl",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "41": {
+        "assembly": "or     dl,al",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "43": {
+        "assembly": "jne    1aa8 <_Z14MandelbrotRowsiiiii+0x128>",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "49": {
+        "assembly": "dec    DWORD PTR [rsp-0x8]",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "53": {
+        "assembly": "mov    r8d,edi",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "56": {
+        "assembly": "dec    edi",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "58": {
+        "assembly": "xor    r10d,r10d",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "61": {
+        "assembly": "jmp    19cc <_Z14MandelbrotRowsiiiii+0x4c>",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "63": {
+        "assembly": "nop",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "64": {
+        "assembly": "inc    ecx",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "66": {
+        "assembly": "cmp    ecx,DWORD PTR [rsp-0x4]",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "70": {
+        "assembly": "je     1aab <_Z14MandelbrotRowsiiiii+0x12b>",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "76": {
+        "assembly": "mov    eax,ecx",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "78": {
+        "assembly": "shl    eax,0xa",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "81": {
+        "assembly": "lea    eax,[rax+rax*8]",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "84": {
+        "assembly": "cdq",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "85": {
+        "assembly": "idiv   DWORD PTR [rsp-0x8]",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "89": {
+        "assembly": "mov    r11d,eax",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "92": {
+        "assembly": "add    r11d,0xffffee00",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "99": {
+        "assembly": "movsxd rax,ecx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "102": {
+        "assembly": "imul   rdx,rax,0x78787879",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "109": {
+        "assembly": "mov    rbx,rdx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "112": {
+        "assembly": "shr    rbx,0x3f",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "116": {
+        "assembly": "sar    rdx,0x23",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "120": {
+        "assembly": "add    edx,ebx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "122": {
+        "assembly": "mov    ebx,edx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "124": {
+        "assembly": "shl    ebx,0x4",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "127": {
+        "assembly": "add    ebx,edx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "129": {
+        "assembly": "neg    ebx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "131": {
+        "assembly": "add    eax,ebx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "133": {
+        "assembly": "inc    eax",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "135": {
+        "assembly": "movsxd r14,eax",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "138": {
+        "assembly": "xor    r15d,r15d",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "141": {
+        "assembly": "jmp    1a2e <_Z14MandelbrotRowsiiiii+0xae>",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "143": {
+        "assembly": "nop",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "144": {
+        "assembly": "mov    edx,r9d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 12,
+          "clock": 1
+        }
+      },
+      "147": {
+        "assembly": "inc    r15",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "150": {
+        "assembly": "mov    rax,r15",
+        "region": "checksum",
+        "samples": {
+          "cycles": 52,
+          "clock": 10
+        }
+      },
+      "153": {
+        "assembly": "imul   rax,r14",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "157": {
+        "assembly": "inc    rax",
+        "region": "checksum",
+        "samples": {
+          "cycles": 2,
+          "clock": 1
+        }
+      },
+      "160": {
+        "assembly": "mov    edx,edx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 10,
+          "clock": 2
+        }
+      },
+      "162": {
+        "assembly": "imul   rdx,rax",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "166": {
+        "assembly": "add    r10,rdx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 17,
+          "clock": 3
+        }
+      },
+      "169": {
+        "assembly": "cmp    r15,r8",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 11,
+          "clock": 2
+        }
+      },
+      "172": {
+        "assembly": "je     19c0 <_Z14MandelbrotRowsiiiii+0x40>",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 30,
+          "clock": 3
+        }
+      },
+      "174": {
+        "assembly": "mov    eax,r15d",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "177": {
+        "assembly": "shl    eax,0xc",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "180": {
+        "assembly": "lea    eax,[rax+rax*2]",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "183": {
+        "assembly": "cdq",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "184": {
+        "assembly": "idiv   edi",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 13,
+          "clock": 4
+        }
+      },
+      "186": {
+        "assembly": "add    eax,0xffffe000",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "191": {
+        "assembly": "xor    edx,edx",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 8,
+          "clock": 3
+        }
+      },
+      "193": {
+        "assembly": "xor    ebp,ebp",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "195": {
+        "assembly": "xor    r12d,r12d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 27,
+          "clock": 6
+        }
+      },
+      "198": {
+        "assembly": "cs nop WORD PTR [rax+rax*1+0x0]",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "208": {
+        "assembly": "mov    r13d,r12d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "211": {
+        "assembly": "imul   r13d,r13d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1,
+          "clock": 1
+        }
+      },
+      "215": {
+        "assembly": "mov    ebx,ebp",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 16,
+          "clock": 0
+        }
+      },
+      "217": {
+        "assembly": "imul   ebx,ebx",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 1
+        }
+      },
+      "220": {
+        "assembly": "lea    esi,[rbx+r13*1]",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1687,
+          "clock": 316
+        }
+      },
+      "224": {
+        "assembly": "cmp    esi,0x4000000",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 4800,
+          "clock": 909
+        }
+      },
+      "230": {
+        "assembly": "ja     1a13 <_Z14MandelbrotRowsiiiii+0x93>",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1802,
+          "clock": 323
+        }
+      },
+      "232": {
+        "assembly": "sub    r13d,ebx",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "235": {
+        "assembly": "lea    esi,[r13+0xfff]",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 54,
+          "clock": 11
+        }
+      },
+      "242": {
+        "assembly": "test   r13d,r13d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 387,
+          "clock": 72
+        }
+      },
+      "245": {
+        "assembly": "cmovns esi,r13d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 50,
+          "clock": 7
+        }
+      },
+      "249": {
+        "assembly": "sar    esi,0xc",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1607,
+          "clock": 262
+        }
+      },
+      "252": {
+        "assembly": "add    esi,eax",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1630,
+          "clock": 291
+        }
+      },
+      "254": {
+        "assembly": "imul   r12d,ebp",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1632,
+          "clock": 314
+        }
+      },
+      "258": {
+        "assembly": "lea    ebp,[r12*2+0xfff]",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 1
+        }
+      },
+      "266": {
+        "assembly": "mov    ebx,r12d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 29,
+          "clock": 6
+        }
+      },
+      "269": {
+        "assembly": "add    ebx,r12d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1,
+          "clock": 0
+        }
+      },
+      "272": {
+        "assembly": "cmovns ebp,ebx",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 19,
+          "clock": 6
+        }
+      },
+      "275": {
+        "assembly": "sar    ebp,0xc",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 6,
+          "clock": 0
+        }
+      },
+      "278": {
+        "assembly": "add    ebp,r11d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 11,
+          "clock": 2
+        }
+      },
+      "281": {
+        "assembly": "inc    edx",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1507,
+          "clock": 271
+        }
+      },
+      "283": {
+        "assembly": "mov    r12d,esi",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 151,
+          "clock": 34
+        }
+      },
+      "286": {
+        "assembly": "cmp    r9d,edx",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "289": {
+        "assembly": "jne    1a50 <_Z14MandelbrotRowsiiiii+0xd0>",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 29,
+          "clock": 5
+        }
+      },
+      "291": {
+        "assembly": "jmp    1a10 <_Z14MandelbrotRowsiiiii+0x90>",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "296": {
+        "assembly": "xor    r10d,r10d",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "299": {
+        "assembly": "mov    rax,r10",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "302": {
+        "assembly": "pop    rbx",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "303": {
+        "assembly": "pop    r12",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "305": {
+        "assembly": "pop    r13",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "307": {
+        "assembly": "pop    r14",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "309": {
+        "assembly": "pop    r15",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "311": {
+        "assembly": "pop    rbp",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "312": {
+        "assembly": "ret",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      }
+    },
+    "mixed": {
+      "0": {
+        "assembly": "push   rbp",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "1": {
+        "assembly": "push   r15",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "3": {
+        "assembly": "push   r14",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "5": {
+        "assembly": "push   r13",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "7": {
+        "assembly": "push   r12",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "9": {
+        "assembly": "push   rbx",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "10": {
+        "assembly": "mov    DWORD PTR [rsp-0x8],esi",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "14": {
+        "assembly": "mov    DWORD PTR [rsp-0x4],r8d",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "19": {
+        "assembly": "cmp    ecx,r8d",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "22": {
+        "assembly": "jge    1c0b <_ZN6Carbon4MainL14MandelbrotRowsEiiiii+0x12b>",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "28": {
+        "assembly": "mov    r9d,edx",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "31": {
+        "assembly": "test   edi,edi",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "33": {
+        "assembly": "setle  al",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "36": {
+        "assembly": "test   edx,edx",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "38": {
+        "assembly": "setle  dl",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "41": {
+        "assembly": "or     dl,al",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "43": {
+        "assembly": "jne    1c0b <_ZN6Carbon4MainL14MandelbrotRowsEiiiii+0x12b>",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "49": {
+        "assembly": "dec    DWORD PTR [rsp-0x8]",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "53": {
+        "assembly": "mov    r8d,edi",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "56": {
+        "assembly": "dec    edi",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "58": {
+        "assembly": "xor    r10d,r10d",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "61": {
+        "assembly": "jmp    1b2c <_ZN6Carbon4MainL14MandelbrotRowsEiiiii+0x4c>",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "63": {
+        "assembly": "nop",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "64": {
+        "assembly": "inc    ecx",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "66": {
+        "assembly": "cmp    ecx,DWORD PTR [rsp-0x4]",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 1,
+          "clock": 0
+        }
+      },
+      "70": {
+        "assembly": "je     1c0e <_ZN6Carbon4MainL14MandelbrotRowsEiiiii+0x12e>",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "76": {
+        "assembly": "mov    eax,ecx",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "78": {
+        "assembly": "shl    eax,0xa",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "81": {
+        "assembly": "lea    eax,[rax+rax*8]",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "84": {
+        "assembly": "cdq",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "85": {
+        "assembly": "idiv   DWORD PTR [rsp-0x8]",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "89": {
+        "assembly": "mov    r11d,eax",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "92": {
+        "assembly": "add    r11d,0xffffee00",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "99": {
+        "assembly": "movsxd rax,ecx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "102": {
+        "assembly": "imul   rdx,rax,0x78787879",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "109": {
+        "assembly": "mov    rbx,rdx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "112": {
+        "assembly": "shr    rbx,0x3f",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "116": {
+        "assembly": "sar    rdx,0x23",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "120": {
+        "assembly": "add    edx,ebx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "122": {
+        "assembly": "mov    ebx,edx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "124": {
+        "assembly": "shl    ebx,0x4",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "127": {
+        "assembly": "add    ebx,edx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 1,
+          "clock": 0
+        }
+      },
+      "129": {
+        "assembly": "neg    ebx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "131": {
+        "assembly": "lea    ebp,[rax+rbx*1]",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "134": {
+        "assembly": "inc    ebp",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "136": {
+        "assembly": "xor    r14d,r14d",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "139": {
+        "assembly": "jmp    1b8e <_ZN6Carbon4MainL14MandelbrotRowsEiiiii+0xae>",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "141": {
+        "assembly": "nop    DWORD PTR [rax]",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "144": {
+        "assembly": "mov    edx,r9d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 12,
+          "clock": 3
+        }
+      },
+      "147": {
+        "assembly": "inc    r14",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "150": {
+        "assembly": "mov    eax,ebp",
+        "region": "checksum",
+        "samples": {
+          "cycles": 46,
+          "clock": 12
+        }
+      },
+      "152": {
+        "assembly": "imul   eax,r14d",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "156": {
+        "assembly": "inc    eax",
+        "region": "checksum",
+        "samples": {
+          "cycles": 7,
+          "clock": 1
+        }
+      },
+      "158": {
+        "assembly": "mov    edx,edx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 9,
+          "clock": 4
+        }
+      },
+      "160": {
+        "assembly": "cdqe",
+        "region": "checksum",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "162": {
+        "assembly": "imul   rax,rdx",
+        "region": "checksum",
+        "samples": {
+          "cycles": 19,
+          "clock": 2
+        }
+      },
+      "166": {
+        "assembly": "add    r10,rax",
+        "region": "checksum",
+        "samples": {
+          "cycles": 4,
+          "clock": 1
+        }
+      },
+      "169": {
+        "assembly": "cmp    r14,r8",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 40,
+          "clock": 5
+        }
+      },
+      "172": {
+        "assembly": "je     1b20 <_ZN6Carbon4MainL14MandelbrotRowsEiiiii+0x40>",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "174": {
+        "assembly": "mov    eax,r14d",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "177": {
+        "assembly": "shl    eax,0xc",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "180": {
+        "assembly": "lea    eax,[rax+rax*2]",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "183": {
+        "assembly": "cdq",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "184": {
+        "assembly": "idiv   edi",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 28,
+          "clock": 3
+        }
+      },
+      "186": {
+        "assembly": "add    eax,0xffffe000",
+        "region": "coordinates",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "191": {
+        "assembly": "xor    edx,edx",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 7,
+          "clock": 2
+        }
+      },
+      "193": {
+        "assembly": "xor    r15d,r15d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 33,
+          "clock": 6
+        }
+      },
+      "196": {
+        "assembly": "xor    r12d,r12d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "199": {
+        "assembly": "nop    WORD PTR [rax+rax*1+0x0]",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "208": {
+        "assembly": "mov    r13d,r12d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "211": {
+        "assembly": "imul   r13d,r13d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "215": {
+        "assembly": "mov    ebx,r15d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 14,
+          "clock": 1
+        }
+      },
+      "218": {
+        "assembly": "imul   ebx,ebx",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 6,
+          "clock": 1
+        }
+      },
+      "221": {
+        "assembly": "lea    esi,[rbx+r13*1]",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1656,
+          "clock": 310
+        }
+      },
+      "225": {
+        "assembly": "cmp    esi,0x4000000",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 5006,
+          "clock": 922
+        }
+      },
+      "231": {
+        "assembly": "jg     1b73 <_ZN6Carbon4MainL14MandelbrotRowsEiiiii+0x93>",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1585,
+          "clock": 291
+        }
+      },
+      "233": {
+        "assembly": "sub    r13d,ebx",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "236": {
+        "assembly": "lea    esi,[r13+0xfff]",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 44,
+          "clock": 3
+        }
+      },
+      "243": {
+        "assembly": "test   r13d,r13d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 317,
+          "clock": 62
+        }
+      },
+      "246": {
+        "assembly": "cmovns esi,r13d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "250": {
+        "assembly": "sar    esi,0xc",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1589,
+          "clock": 272
+        }
+      },
+      "253": {
+        "assembly": "add    esi,eax",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1531,
+          "clock": 304
+        }
+      },
+      "255": {
+        "assembly": "imul   r15d,r12d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1715,
+          "clock": 300
+        }
+      },
+      "259": {
+        "assembly": "mov    ebx,r15d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 36,
+          "clock": 2
+        }
+      },
+      "262": {
+        "assembly": "add    ebx,r15d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 16,
+          "clock": 0
+        }
+      },
+      "265": {
+        "assembly": "lea    r15d,[r15+r15*1+0xfff]",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 15,
+          "clock": 1
+        }
+      },
+      "273": {
+        "assembly": "cmovns r15d,ebx",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 2,
+          "clock": 1
+        }
+      },
+      "277": {
+        "assembly": "sar    r15d,0xc",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 12,
+          "clock": 2
+        }
+      },
+      "281": {
+        "assembly": "add    r15d,r11d",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 822,
+          "clock": 176
+        }
+      },
+      "284": {
+        "assembly": "inc    edx",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 1682,
+          "clock": 299
+        }
+      },
+      "286": {
+        "assembly": "mov    r12d,esi",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 32,
+          "clock": 2
+        }
+      },
+      "289": {
+        "assembly": "cmp    r9d,edx",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 14,
+          "clock": 1
+        }
+      },
+      "292": {
+        "assembly": "jne    1bb0 <_ZN6Carbon4MainL14MandelbrotRowsEiiiii+0xd0>",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 10,
+          "clock": 0
+        }
+      },
+      "294": {
+        "assembly": "jmp    1b70 <_ZN6Carbon4MainL14MandelbrotRowsEiiiii+0x90>",
+        "region": "recurrence",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "299": {
+        "assembly": "xor    r10d,r10d",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "302": {
+        "assembly": "mov    rax,r10",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "305": {
+        "assembly": "pop    rbx",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "306": {
+        "assembly": "pop    r12",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "308": {
+        "assembly": "pop    r13",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "310": {
+        "assembly": "pop    r14",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "312": {
+        "assembly": "pop    r15",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "314": {
+        "assembly": "pop    rbp",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      },
+      "315": {
+        "assembly": "ret",
+        "region": "kernel_control",
+        "samples": {
+          "cycles": 0,
+          "clock": 0
+        }
+      }
+    }
+  },
+  "trials": [
+    {
+      "pair": 1,
+      "mode": "cycles",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 91704646,
+        "samples": 976,
+        "regions": {
+          "outside_callback": 2,
+          "recurrence": 965,
+          "coordinates": 2,
+          "checksum": 4,
+          "kernel_control": 3
+        },
+        "outside_symbols": {
+          "[unknown]": 1,
+          "_dl_fixup": 1
+        }
+      },
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 99490669,
+        "samples": 1021,
+        "regions": {
+          "outside_callback": 2,
+          "recurrence": 1003,
+          "checksum": 14,
+          "coordinates": 2
+        },
+        "outside_symbols": {
+          "_init_first": 1,
+          "strcmp": 1
+        }
+      }
+    },
+    {
+      "pair": 1,
+      "mode": "clock",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 91880176,
+        "samples": 180,
+        "regions": {
+          "recurrence": 178,
+          "checksum": 1,
+          "coordinates": 1
+        },
+        "outside_symbols": {}
+      },
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 96087584,
+        "samples": 189,
+        "regions": {
+          "recurrence": 188,
+          "checksum": 1
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 1,
+      "mode": "stat",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "kernel_elapsed_ns": 90564054,
+        "process_counters": {
+          "cycles:u": 389807644,
+          "instructions:u": 1046802036,
+          "branches:u": 87169030,
+          "branch-misses:u": 377720
+        }
+      },
+      "mixed": {
+        "kernel_elapsed_ns": 92568962,
+        "process_counters": {
+          "cycles:u": 407120518,
+          "instructions:u": 1047961831,
+          "branches:u": 87169035,
+          "branch-misses:u": 377213
+        }
+      }
+    },
+    {
+      "pair": 2,
+      "mode": "cycles",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 99394407,
+        "samples": 1020,
+        "regions": {
+          "outside_callback": 1,
+          "recurrence": 1014,
+          "kernel_control": 4,
+          "coordinates": 1
+        },
+        "outside_symbols": {
+          "[unknown]": 1
+        }
+      },
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 95083423,
+        "samples": 976,
+        "regions": {
+          "recurrence": 970,
+          "checksum": 5,
+          "kernel_control": 1
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 2,
+      "mode": "clock",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 95433383,
+        "samples": 186,
+        "regions": {
+          "recurrence": 186
+        },
+        "outside_symbols": {}
+      },
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 92175512,
+        "samples": 181,
+        "regions": {
+          "recurrence": 180,
+          "checksum": 1
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 2,
+      "mode": "stat",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "kernel_elapsed_ns": 94725402,
+        "process_counters": {
+          "cycles:u": 407404684,
+          "instructions:u": 1047961831,
+          "branches:u": 87169035,
+          "branch-misses:u": 377295
+        }
+      },
+      "cpp": {
+        "kernel_elapsed_ns": 88837302,
+        "process_counters": {
+          "cycles:u": 389505143,
+          "instructions:u": 1046802126,
+          "branches:u": 87169046,
+          "branch-misses:u": 377133
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "mode": "cycles",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 93446978,
+        "samples": 975,
+        "regions": {
+          "recurrence": 974,
+          "kernel_control": 1
+        },
+        "outside_symbols": {}
+      },
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 101327474,
+        "samples": 1021,
+        "regions": {
+          "outside_callback": 2,
+          "recurrence": 1016,
+          "kernel_control": 2,
+          "coordinates": 1
+        },
+        "outside_symbols": {
+          "[unknown]": 1,
+          "__printf_buffer": 1
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "mode": "clock",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 91606235,
+        "samples": 179,
+        "regions": {
+          "recurrence": 178,
+          "checksum": 1
+        },
+        "outside_symbols": {}
+      },
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 95613104,
+        "samples": 188,
+        "regions": {
+          "recurrence": 186,
+          "checksum": 2
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 3,
+      "mode": "stat",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "kernel_elapsed_ns": 90237609,
+        "process_counters": {
+          "cycles:u": 389763025,
+          "instructions:u": 1046802040,
+          "branches:u": 87169034,
+          "branch-misses:u": 377955
+        }
+      },
+      "mixed": {
+        "kernel_elapsed_ns": 88358904,
+        "process_counters": {
+          "cycles:u": 406900396,
+          "instructions:u": 1047961821,
+          "branches:u": 87169025,
+          "branch-misses:u": 377515
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "mode": "cycles",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 95258831,
+        "samples": 1020,
+        "regions": {
+          "recurrence": 1009,
+          "kernel_control": 2,
+          "checksum": 7,
+          "coordinates": 1,
+          "outside_callback": 1
+        },
+        "outside_symbols": {
+          "[unknown]": 1
+        }
+      },
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 95951087,
+        "samples": 976,
+        "regions": {
+          "recurrence": 963,
+          "kernel_control": 7,
+          "checksum": 6
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 4,
+      "mode": "clock",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 95540968,
+        "samples": 187,
+        "regions": {
+          "recurrence": 186,
+          "checksum": 1
+        },
+        "outside_symbols": {}
+      },
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 91981828,
+        "samples": 181,
+        "regions": {
+          "recurrence": 181
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 4,
+      "mode": "stat",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "kernel_elapsed_ns": 95062231,
+        "process_counters": {
+          "cycles:u": 407720885,
+          "instructions:u": 1047961928,
+          "branches:u": 87169058,
+          "branch-misses:u": 377629
+        }
+      },
+      "cpp": {
+        "kernel_elapsed_ns": 88856335,
+        "process_counters": {
+          "cycles:u": 389533446,
+          "instructions:u": 1046802134,
+          "branches:u": 87169049,
+          "branch-misses:u": 377160
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "mode": "cycles",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 94939272,
+        "samples": 976,
+        "regions": {
+          "recurrence": 969,
+          "kernel_control": 3,
+          "checksum": 3,
+          "outside_callback": 1
+        },
+        "outside_symbols": {
+          "[unknown]": 1
+        }
+      },
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 101054432,
+        "samples": 1021,
+        "regions": {
+          "outside_callback": 1,
+          "kernel_control": 3,
+          "recurrence": 1010,
+          "checksum": 6,
+          "coordinates": 1
+        },
+        "outside_symbols": {
+          "powf@@GLIBC_2.27": 1
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "mode": "clock",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 90400009,
+        "samples": 178,
+        "regions": {
+          "recurrence": 177,
+          "checksum": 1
+        },
+        "outside_symbols": {}
+      },
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 96613086,
+        "samples": 189,
+        "regions": {
+          "checksum": 7,
+          "recurrence": 182
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 5,
+      "mode": "stat",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "kernel_elapsed_ns": 91122597,
+        "process_counters": {
+          "cycles:u": 389761708,
+          "instructions:u": 1046802031,
+          "branches:u": 87169025,
+          "branch-misses:u": 377803
+        }
+      },
+      "mixed": {
+        "kernel_elapsed_ns": 93047957,
+        "process_counters": {
+          "cycles:u": 407173644,
+          "instructions:u": 1047961883,
+          "branches:u": 87169087,
+          "branch-misses:u": 377755
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "mode": "cycles",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 99588662,
+        "samples": 1021,
+        "regions": {
+          "outside_callback": 2,
+          "recurrence": 1004,
+          "coordinates": 6,
+          "kernel_control": 4,
+          "checksum": 5
+        },
+        "outside_symbols": {
+          "[unknown]": 2
+        }
+      },
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 97787525,
+        "samples": 976,
+        "regions": {
+          "recurrence": 969,
+          "checksum": 4,
+          "kernel_control": 2,
+          "coordinates": 1
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 6,
+      "mode": "clock",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 95660684,
+        "samples": 187,
+        "regions": {
+          "recurrence": 184,
+          "checksum": 2,
+          "kernel_control": 1
+        },
+        "outside_symbols": {}
+      },
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 91820994,
+        "samples": 181,
+        "regions": {
+          "recurrence": 178,
+          "checksum": 2,
+          "outside_callback": 1
+        },
+        "outside_symbols": {
+          "_dl_lookup_symbol_x": 1
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "mode": "stat",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "kernel_elapsed_ns": 94462616,
+        "process_counters": {
+          "cycles:u": 407423054,
+          "instructions:u": 1047961829,
+          "branches:u": 87169033,
+          "branch-misses:u": 377500
+        }
+      },
+      "cpp": {
+        "kernel_elapsed_ns": 88695054,
+        "process_counters": {
+          "cycles:u": 389514425,
+          "instructions:u": 1046802036,
+          "branches:u": 87169030,
+          "branch-misses:u": 377208
+        }
+      }
+    },
+    {
+      "pair": 7,
+      "mode": "cycles",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 92927853,
+        "samples": 976,
+        "regions": {
+          "outside_callback": 2,
+          "recurrence": 969,
+          "checksum": 4,
+          "kernel_control": 1
+        },
+        "outside_symbols": {
+          "[unknown]": 2
+        }
+      },
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 99445034,
+        "samples": 1021,
+        "regions": {
+          "outside_callback": 3,
+          "recurrence": 1005,
+          "kernel_control": 4,
+          "coordinates": 2,
+          "checksum": 7
+        },
+        "outside_symbols": {
+          "_dl_lookup_symbol_x": 1,
+          "[unknown]": 2
+        }
+      }
+    },
+    {
+      "pair": 7,
+      "mode": "clock",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 90753976,
+        "samples": 179,
+        "regions": {
+          "recurrence": 175,
+          "checksum": 3,
+          "outside_callback": 1
+        },
+        "outside_symbols": {
+          "printf": 1
+        }
+      },
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 95759647,
+        "samples": 187,
+        "regions": {
+          "recurrence": 184,
+          "kernel_control": 2,
+          "checksum": 1
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 7,
+      "mode": "stat",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "kernel_elapsed_ns": 90798779,
+        "process_counters": {
+          "cycles:u": 389809197,
+          "instructions:u": 1046802033,
+          "branches:u": 87169027,
+          "branch-misses:u": 377576
+        }
+      },
+      "mixed": {
+        "kernel_elapsed_ns": 92931154,
+        "process_counters": {
+          "cycles:u": 407171755,
+          "instructions:u": 1047961920,
+          "branches:u": 87169050,
+          "branch-misses:u": 377607
+        }
+      }
+    },
+    {
+      "pair": 8,
+      "mode": "cycles",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 99277708,
+        "samples": 1020,
+        "regions": {
+          "recurrence": 1013,
+          "kernel_control": 3,
+          "checksum": 1,
+          "coordinates": 3
+        },
+        "outside_symbols": {}
+      },
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 97312238,
+        "samples": 977,
+        "regions": {
+          "outside_callback": 2,
+          "recurrence": 963,
+          "checksum": 9,
+          "kernel_control": 3
+        },
+        "outside_symbols": {
+          "[unknown]": 1,
+          "__strlen_avx2": 1
+        }
+      }
+    },
+    {
+      "pair": 8,
+      "mode": "clock",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 95586815,
+        "samples": 186,
+        "regions": {
+          "recurrence": 185,
+          "checksum": 1
+        },
+        "outside_symbols": {}
+      },
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 91230157,
+        "samples": 179,
+        "regions": {
+          "recurrence": 177,
+          "coordinates": 2
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 8,
+      "mode": "stat",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "kernel_elapsed_ns": 94545446,
+        "process_counters": {
+          "cycles:u": 407330677,
+          "instructions:u": 1047961924,
+          "branches:u": 87169049,
+          "branch-misses:u": 377371
+        }
+      },
+      "cpp": {
+        "kernel_elapsed_ns": 88931085,
+        "process_counters": {
+          "cycles:u": 389525320,
+          "instructions:u": 1046802126,
+          "branches:u": 87169046,
+          "branch-misses:u": 377512
+        }
+      }
+    },
+    {
+      "pair": 9,
+      "mode": "cycles",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 95087692,
+        "samples": 975,
+        "regions": {
+          "recurrence": 964,
+          "checksum": 6,
+          "kernel_control": 4,
+          "coordinates": 1
+        },
+        "outside_symbols": {}
+      },
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 101257753,
+        "samples": 1020,
+        "regions": {
+          "recurrence": 1012,
+          "checksum": 5,
+          "kernel_control": 1,
+          "outside_callback": 2
+        },
+        "outside_symbols": {
+          "[unknown]": 2
+        }
+      }
+    },
+    {
+      "pair": 9,
+      "mode": "clock",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 91352324,
+        "samples": 179,
+        "regions": {
+          "recurrence": 176,
+          "kernel_control": 1,
+          "checksum": 2
+        },
+        "outside_symbols": {}
+      },
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 95802540,
+        "samples": 187,
+        "regions": {
+          "recurrence": 187
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 9,
+      "mode": "stat",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "kernel_elapsed_ns": 90678047,
+        "process_counters": {
+          "cycles:u": 389761805,
+          "instructions:u": 1046802037,
+          "branches:u": 87169031,
+          "branch-misses:u": 377629
+        }
+      },
+      "mixed": {
+        "kernel_elapsed_ns": 92710999,
+        "process_counters": {
+          "cycles:u": 407009309,
+          "instructions:u": 1047961829,
+          "branches:u": 87169033,
+          "branch-misses:u": 377614
+        }
+      }
+    },
+    {
+      "pair": 10,
+      "mode": "cycles",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 98955857,
+        "samples": 1020,
+        "regions": {
+          "recurrence": 1010,
+          "coordinates": 4,
+          "checksum": 3,
+          "kernel_control": 3
+        },
+        "outside_symbols": {}
+      },
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 97040121,
+        "samples": 977,
+        "regions": {
+          "outside_callback": 2,
+          "recurrence": 966,
+          "checksum": 7,
+          "coordinates": 1,
+          "kernel_control": 1
+        },
+        "outside_symbols": {
+          "[unknown]": 1,
+          "__default_morecore@GLIBC_2.2.5": 1
+        }
+      }
+    },
+    {
+      "pair": 10,
+      "mode": "clock",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 95859726,
+        "samples": 189,
+        "regions": {
+          "recurrence": 186,
+          "coordinates": 1,
+          "checksum": 1,
+          "kernel_control": 1
+        },
+        "outside_symbols": {}
+      },
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 91708934,
+        "samples": 180,
+        "regions": {
+          "recurrence": 180
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 10,
+      "mode": "stat",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "kernel_elapsed_ns": 94895670,
+        "process_counters": {
+          "cycles:u": 407854184,
+          "instructions:u": 1047961827,
+          "branches:u": 87169031,
+          "branch-misses:u": 377821
+        }
+      },
+      "cpp": {
+        "kernel_elapsed_ns": 89227562,
+        "process_counters": {
+          "cycles:u": 389501316,
+          "instructions:u": 1046802039,
+          "branches:u": 87169033,
+          "branch-misses:u": 377268
+        }
+      }
+    },
+    {
+      "pair": 11,
+      "mode": "cycles",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 94886382,
+        "samples": 975,
+        "regions": {
+          "outside_callback": 2,
+          "recurrence": 963,
+          "kernel_control": 3,
+          "checksum": 5,
+          "coordinates": 2
+        },
+        "outside_symbols": {
+          "[unknown]": 2
+        }
+      },
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 101976380,
+        "samples": 1022,
+        "regions": {
+          "outside_callback": 1,
+          "recurrence": 1012,
+          "checksum": 5,
+          "kernel_control": 3,
+          "coordinates": 1
+        },
+        "outside_symbols": {
+          "_dl_relocate_object": 1
+        }
+      }
+    },
+    {
+      "pair": 11,
+      "mode": "clock",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 91647545,
+        "samples": 180,
+        "regions": {
+          "recurrence": 178,
+          "kernel_control": 2
+        },
+        "outside_symbols": {}
+      },
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 95748765,
+        "samples": 188,
+        "regions": {
+          "recurrence": 186,
+          "coordinates": 1,
+          "checksum": 1
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 11,
+      "mode": "stat",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "kernel_elapsed_ns": 90597394,
+        "process_counters": {
+          "cycles:u": 389837937,
+          "instructions:u": 1046802036,
+          "branches:u": 87169030,
+          "branch-misses:u": 377338
+        }
+      },
+      "mixed": {
+        "kernel_elapsed_ns": 91882692,
+        "process_counters": {
+          "cycles:u": 407085097,
+          "instructions:u": 1047961829,
+          "branches:u": 87169033,
+          "branch-misses:u": 377531
+        }
+      }
+    },
+    {
+      "pair": 12,
+      "mode": "cycles",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 99702960,
+        "samples": 1021,
+        "regions": {
+          "recurrence": 1008,
+          "kernel_control": 4,
+          "checksum": 8,
+          "outside_callback": 1
+        },
+        "outside_symbols": {
+          "[unknown]": 1
+        }
+      },
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 96977754,
+        "samples": 976,
+        "regions": {
+          "recurrence": 967,
+          "kernel_control": 1,
+          "checksum": 6,
+          "coordinates": 1,
+          "outside_callback": 1
+        },
+        "outside_symbols": {
+          "[unknown]": 1
+        }
+      }
+    },
+    {
+      "pair": 12,
+      "mode": "clock",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 95804168,
+        "samples": 187,
+        "regions": {
+          "recurrence": 187
+        },
+        "outside_symbols": {}
+      },
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 91118415,
+        "samples": 179,
+        "regions": {
+          "recurrence": 179
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 12,
+      "mode": "stat",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "kernel_elapsed_ns": 93789847,
+        "process_counters": {
+          "cycles:u": 407233420,
+          "instructions:u": 1047961828,
+          "branches:u": 87169032,
+          "branch-misses:u": 377562
+        }
+      },
+      "cpp": {
+        "kernel_elapsed_ns": 86270228,
+        "process_counters": {
+          "cycles:u": 389500954,
+          "instructions:u": 1046802036,
+          "branches:u": 87169030,
+          "branch-misses:u": 377342
+        }
+      }
+    },
+    {
+      "pair": 13,
+      "mode": "cycles",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 91764654,
+        "samples": 975,
+        "regions": {
+          "recurrence": 967,
+          "kernel_control": 4,
+          "checksum": 4
+        },
+        "outside_symbols": {}
+      },
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 101610561,
+        "samples": 1021,
+        "regions": {
+          "recurrence": 1014,
+          "checksum": 5,
+          "outside_callback": 1,
+          "kernel_control": 1
+        },
+        "outside_symbols": {
+          "[unknown]": 1
+        }
+      }
+    },
+    {
+      "pair": 13,
+      "mode": "clock",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 91899921,
+        "samples": 181,
+        "regions": {
+          "recurrence": 180,
+          "kernel_control": 1
+        },
+        "outside_symbols": {}
+      },
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 94887561,
+        "samples": 186,
+        "regions": {
+          "recurrence": 183,
+          "coordinates": 1,
+          "kernel_control": 1,
+          "checksum": 1
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 13,
+      "mode": "stat",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "kernel_elapsed_ns": 90401538,
+        "process_counters": {
+          "cycles:u": 389739894,
+          "instructions:u": 1046802032,
+          "branches:u": 87169026,
+          "branch-misses:u": 377585
+        }
+      },
+      "mixed": {
+        "kernel_elapsed_ns": 89248335,
+        "process_counters": {
+          "cycles:u": 407007127,
+          "instructions:u": 1047961832,
+          "branches:u": 87169031,
+          "branch-misses:u": 377280
+        }
+      }
+    },
+    {
+      "pair": 14,
+      "mode": "cycles",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 99340408,
+        "samples": 1020,
+        "regions": {
+          "recurrence": 1005,
+          "kernel_control": 3,
+          "outside_callback": 1,
+          "checksum": 9,
+          "coordinates": 2
+        },
+        "outside_symbols": {
+          "[unknown]": 1
+        }
+      },
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 96710900,
+        "samples": 976,
+        "regions": {
+          "outside_callback": 1,
+          "recurrence": 963,
+          "kernel_control": 2,
+          "checksum": 10
+        },
+        "outside_symbols": {
+          "strcmp": 1
+        }
+      }
+    },
+    {
+      "pair": 14,
+      "mode": "clock",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 94473065,
+        "samples": 186,
+        "regions": {
+          "recurrence": 185,
+          "checksum": 1
+        },
+        "outside_symbols": {}
+      },
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 88627243,
+        "samples": 174,
+        "regions": {
+          "recurrence": 172,
+          "kernel_control": 1,
+          "checksum": 1
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 14,
+      "mode": "stat",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "kernel_elapsed_ns": 95319745,
+        "process_counters": {
+          "cycles:u": 407486995,
+          "instructions:u": 1047961921,
+          "branches:u": 87169051,
+          "branch-misses:u": 377568
+        }
+      },
+      "cpp": {
+        "kernel_elapsed_ns": 89067679,
+        "process_counters": {
+          "cycles:u": 389548065,
+          "instructions:u": 1046802034,
+          "branches:u": 87169028,
+          "branch-misses:u": 377292
+        }
+      }
+    },
+    {
+      "pair": 15,
+      "mode": "cycles",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 95521039,
+        "samples": 977,
+        "regions": {
+          "recurrence": 963,
+          "kernel_control": 5,
+          "coordinates": 3,
+          "checksum": 5,
+          "outside_callback": 1
+        },
+        "outside_symbols": {
+          "[unknown]": 1
+        }
+      },
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 101543683,
+        "samples": 1022,
+        "regions": {
+          "outside_callback": 1,
+          "recurrence": 1009,
+          "checksum": 6,
+          "coordinates": 3,
+          "kernel_control": 3
+        },
+        "outside_symbols": {
+          "[unknown]": 1
+        }
+      }
+    },
+    {
+      "pair": 15,
+      "mode": "clock",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 91651298,
+        "samples": 180,
+        "regions": {
+          "recurrence": 176,
+          "coordinates": 1,
+          "checksum": 2,
+          "outside_callback": 1
+        },
+        "outside_symbols": {
+          "malloc": 1
+        }
+      },
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 95494575,
+        "samples": 187,
+        "regions": {
+          "recurrence": 186,
+          "checksum": 1
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 15,
+      "mode": "stat",
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "cpp": {
+        "kernel_elapsed_ns": 90698877,
+        "process_counters": {
+          "cycles:u": 390110730,
+          "instructions:u": 1046802040,
+          "branches:u": 87169034,
+          "branch-misses:u": 377871
+        }
+      },
+      "mixed": {
+        "kernel_elapsed_ns": 92918485,
+        "process_counters": {
+          "cycles:u": 407129194,
+          "instructions:u": 1047961879,
+          "branches:u": 87169083,
+          "branch-misses:u": 377817
+        }
+      }
+    },
+    {
+      "pair": 16,
+      "mode": "cycles",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 99674652,
+        "samples": 1021,
+        "regions": {
+          "outside_callback": 2,
+          "recurrence": 1012,
+          "kernel_control": 1,
+          "checksum": 5,
+          "coordinates": 1
+        },
+        "outside_symbols": {
+          "[unknown]": 1,
+          "__do_fini": 1
+        }
+      },
+      "cpp": {
+        "event": "cycles:u",
+        "kernel_elapsed_ns": 97407043,
+        "samples": 976,
+        "regions": {
+          "coordinates": 2,
+          "recurrence": 971,
+          "checksum": 3
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 16,
+      "mode": "clock",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 89751371,
+        "samples": 180,
+        "regions": {
+          "recurrence": 180
+        },
+        "outside_symbols": {}
+      },
+      "cpp": {
+        "event": "cpu-clock:u",
+        "kernel_elapsed_ns": 90937720,
+        "samples": 179,
+        "regions": {
+          "checksum": 2,
+          "recurrence": 177
+        },
+        "outside_symbols": {}
+      }
+    },
+    {
+      "pair": 16,
+      "mode": "stat",
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "mixed": {
+        "kernel_elapsed_ns": 95023040,
+        "process_counters": {
+          "cycles:u": 407650560,
+          "instructions:u": 1047961920,
+          "branches:u": 87169050,
+          "branch-misses:u": 377472
+        }
+      },
+      "cpp": {
+        "kernel_elapsed_ns": 89093338,
+        "process_counters": {
+          "cycles:u": 389508023,
+          "instructions:u": 1046802037,
+          "branches:u": 87169031,
+          "branch-misses:u": 377259
+        }
+      }
+    }
+  ]
+}

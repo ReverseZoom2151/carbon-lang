@@ -1,0 +1,5062 @@
+{
+  "meta": {
+    "utc": "2026-12-04T14:39:20.052667+00:00",
+    "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "cpus": [
+      24,
+      26
+    ],
+    "ninja_jobs": 2,
+    "cpu_model": "AMD Ryzen Threadripper PRO 5975WX 32-Cores",
+    "smt_siblings": {
+      "24": "24-25",
+      "26": "26-27"
+    },
+    "filesystem": "ext4",
+    "carbon": "Carbon Language toolchain version: 0.0.0-0.nightly.2026.12.03+94e8bc6",
+    "clang": "clang version 24.0.0git\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /home/benchmark/carbon-work/nightly-2026.12.03/carbon_toolchain-0.0.0-0.nightly.2026.12.03/lib/carbon/llvm/bin",
+    "ninja": "1.11.1",
+    "cmake": "cmake version 3.28.3\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).",
+    "source_hashes": {
+      "CMakeLists.txt": "91a1767e03d093608a35e4b777aeb8917a144c8ac448da5f4cb35ab2f525683d",
+      "CheckOutput.cmake": "80b92f42fab48e83776d5bacd69cf484f01c841248e053fd2709665ed9895a12",
+      "expected.txt": "1811a3ba32db84c1ebc4ddc4c3409e6074d6bb9ad98b931c1504e9e3baf69135",
+      "main.cpp": "9b16d7a2e63fbf9fb05d67c35a2414daeb48e7e5019a52b0d5a048ba6e3bca1f",
+      "mandelbrot.cpp": "09e7990e3dbebc8e7fd2f5e83b287c441a33020f5524888e8624cb9c0582e445",
+      "mandelbrot.carbon": "b34d5fe2557a6db7396177a92caf0eaa9c42a6ec34bc70b9c6d971717fd792c8",
+      "suite.cpp": "1c787999147651d662fd7cc202d7c80d7ac491b443b70dea18a69f02b35d387b",
+      "suite.hpp": "d54eacedd79c35ac9afefbc1d95011957d581f5527432b5316f0a50c762e03de"
+    },
+    "platform_load_after": [
+      0.9716796875,
+      0.49365234375,
+      1.0927734375
+    ]
+  },
+  "ninja_rules": {
+    "uninstrumented": {
+      "cpp": [
+        "build CMakeFiles/benchmark_driver.dir/suite.cpp.o: CXX_COMPILER__benchmark_driver_unscanned_Release /tmp/carbon-build-trace-tpg05h9n/uninstrumented/cpp/src/suite.cpp || cmake_object_order_depends_target_benchmark_driver",
+        "build libbenchmark_driver.a: CXX_STATIC_LIBRARY_LINKER__benchmark_driver_Release CMakeFiles/benchmark_driver.dir/suite.cpp.o",
+        "build CMakeFiles/mandelbrot_bench.dir/main.cpp.o: CXX_COMPILER__mandelbrot_bench_unscanned_Release /tmp/carbon-build-trace-tpg05h9n/uninstrumented/cpp/src/main.cpp || cmake_object_order_depends_target_mandelbrot_bench",
+        "build CMakeFiles/mandelbrot_bench.dir/mandelbrot.cpp.o: CXX_COMPILER__mandelbrot_bench_unscanned_Release /tmp/carbon-build-trace-tpg05h9n/uninstrumented/cpp/src/mandelbrot.cpp || cmake_object_order_depends_target_mandelbrot_bench",
+        "build mandelbrot_bench: CXX_EXECUTABLE_LINKER__mandelbrot_bench_Release CMakeFiles/mandelbrot_bench.dir/main.cpp.o CMakeFiles/mandelbrot_bench.dir/mandelbrot.cpp.o | libbenchmark_driver.a || libbenchmark_driver.a"
+      ],
+      "mixed": [
+        "build CMakeFiles/benchmark_driver.dir/suite.cpp.o: CXX_COMPILER__benchmark_driver_unscanned_Release /tmp/carbon-build-trace-tpg05h9n/uninstrumented/mixed/src/suite.cpp || cmake_object_order_depends_target_benchmark_driver",
+        "build libbenchmark_driver.a: CXX_STATIC_LIBRARY_LINKER__benchmark_driver_Release CMakeFiles/benchmark_driver.dir/suite.cpp.o",
+        "build benchmark_build: phony CMakeFiles/benchmark_build mandelbrot_bench mandelbrot.carbon.o libbenchmark_driver.a",
+        "build mandelbrot_bench | ${cmake_ninja_workdir}mandelbrot_bench: CUSTOM_COMMAND /home/benchmark/carbon-work/nightly-2026.12.03/carbon_toolchain-0.0.0-0.nightly.2026.12.03/bin/carbon mandelbrot.carbon.o libbenchmark_driver.a || libbenchmark_driver.a",
+        "build mandelbrot.carbon.o | ${cmake_ninja_workdir}mandelbrot.carbon.o: CUSTOM_COMMAND /home/benchmark/carbon-work/nightly-2026.12.03/carbon_toolchain-0.0.0-0.nightly.2026.12.03/bin/carbon /tmp/carbon-build-trace-tpg05h9n/uninstrumented/mixed/src/mandelbrot.carbon /tmp/carbon-build-trace-tpg05h9n/uninstrumented/mixed/src/suite.hpp || libbenchmark_driver.a"
+      ],
+      "mixed_parallel": [
+        "build CMakeFiles/benchmark_driver.dir/suite.cpp.o: CXX_COMPILER__benchmark_driver_unscanned_Release /tmp/carbon-build-trace-tpg05h9n/uninstrumented/mixed_parallel/src/suite.cpp || cmake_object_order_depends_target_benchmark_driver",
+        "build libbenchmark_driver.a: CXX_STATIC_LIBRARY_LINKER__benchmark_driver_Release CMakeFiles/benchmark_driver.dir/suite.cpp.o",
+        "build carbon_kernel: phony CMakeFiles/carbon_kernel mandelbrot.carbon.o",
+        "build benchmark_build: phony CMakeFiles/benchmark_build mandelbrot_bench mandelbrot.carbon.o carbon_kernel libbenchmark_driver.a",
+        "build mandelbrot.carbon.o | ${cmake_ninja_workdir}mandelbrot.carbon.o: CUSTOM_COMMAND /home/benchmark/carbon-work/nightly-2026.12.03/carbon_toolchain-0.0.0-0.nightly.2026.12.03/bin/carbon /tmp/carbon-build-trace-tpg05h9n/uninstrumented/mixed_parallel/src/mandelbrot.carbon /tmp/carbon-build-trace-tpg05h9n/uninstrumented/mixed_parallel/src/suite.hpp",
+        "build mandelbrot_bench | ${cmake_ninja_workdir}mandelbrot_bench: CUSTOM_COMMAND /home/benchmark/carbon-work/nightly-2026.12.03/carbon_toolchain-0.0.0-0.nightly.2026.12.03/bin/carbon mandelbrot.carbon.o libbenchmark_driver.a || carbon_kernel libbenchmark_driver.a"
+      ]
+    },
+    "instrumented": {
+      "cpp": [
+        "build CMakeFiles/benchmark_driver.dir/suite.cpp.o: CXX_COMPILER__benchmark_driver_unscanned_Release /tmp/carbon-build-trace-tpg05h9n/instrumented/cpp/src/suite.cpp || cmake_object_order_depends_target_benchmark_driver",
+        "build libbenchmark_driver.a: CXX_STATIC_LIBRARY_LINKER__benchmark_driver_Release CMakeFiles/benchmark_driver.dir/suite.cpp.o",
+        "build CMakeFiles/mandelbrot_bench.dir/main.cpp.o: CXX_COMPILER__mandelbrot_bench_unscanned_Release /tmp/carbon-build-trace-tpg05h9n/instrumented/cpp/src/main.cpp || cmake_object_order_depends_target_mandelbrot_bench",
+        "build CMakeFiles/mandelbrot_bench.dir/mandelbrot.cpp.o: CXX_COMPILER__mandelbrot_bench_unscanned_Release /tmp/carbon-build-trace-tpg05h9n/instrumented/cpp/src/mandelbrot.cpp || cmake_object_order_depends_target_mandelbrot_bench",
+        "build mandelbrot_bench: CXX_EXECUTABLE_LINKER__mandelbrot_bench_Release CMakeFiles/mandelbrot_bench.dir/main.cpp.o CMakeFiles/mandelbrot_bench.dir/mandelbrot.cpp.o | libbenchmark_driver.a || libbenchmark_driver.a"
+      ],
+      "mixed": [
+        "build CMakeFiles/benchmark_driver.dir/suite.cpp.o: CXX_COMPILER__benchmark_driver_unscanned_Release /tmp/carbon-build-trace-tpg05h9n/instrumented/mixed/src/suite.cpp || cmake_object_order_depends_target_benchmark_driver",
+        "build libbenchmark_driver.a: CXX_STATIC_LIBRARY_LINKER__benchmark_driver_Release CMakeFiles/benchmark_driver.dir/suite.cpp.o",
+        "build benchmark_build: phony CMakeFiles/benchmark_build mandelbrot_bench mandelbrot.carbon.o libbenchmark_driver.a",
+        "build mandelbrot_bench | ${cmake_ninja_workdir}mandelbrot_bench: CUSTOM_COMMAND /home/benchmark/carbon-work/nightly-2026.12.03/carbon_toolchain-0.0.0-0.nightly.2026.12.03/bin/carbon mandelbrot.carbon.o libbenchmark_driver.a || libbenchmark_driver.a",
+        "build mandelbrot.carbon.o | ${cmake_ninja_workdir}mandelbrot.carbon.o: CUSTOM_COMMAND /home/benchmark/carbon-work/nightly-2026.12.03/carbon_toolchain-0.0.0-0.nightly.2026.12.03/bin/carbon /tmp/carbon-build-trace-tpg05h9n/instrumented/mixed/src/mandelbrot.carbon /tmp/carbon-build-trace-tpg05h9n/instrumented/mixed/src/suite.hpp || libbenchmark_driver.a"
+      ]
+    }
+  },
+  "uninstrumented": [
+    {
+      "order": [
+        "cpp",
+        "mixed",
+        "mixed_parallel"
+      ],
+      "arms": {
+        "cpp": {
+          "clean": {
+            "wall_ns": 103412550,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 19,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 20,
+                "end_ms": 47,
+                "command_hash": "a414c48988169918"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 48,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 48,
+                "end_ms": 77,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 77,
+                "end_ms": 102,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 101,
+              "sum_action_ms": 146,
+              "any_action_active_ms": 101,
+              "dependency_path_ms": 101,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2490170,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 53910305,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 28,
+                "command_hash": "a414c48988169918"
+              },
+              "Link C++": {
+                "start_ms": 28,
+                "end_ms": 53,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 52,
+              "sum_action_ms": 52,
+              "any_action_active_ms": 52,
+              "dependency_path_ms": 52,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2278001,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 98504607,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 19,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 72,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 72,
+                "end_ms": 96,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 95,
+              "sum_action_ms": 113,
+              "any_action_active_ms": 95,
+              "dependency_path_ms": 95,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2402207,
+            "validated_ctests": 2
+          }
+        },
+        "mixed": {
+          "clean": {
+            "wall_ns": 199491858,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 50,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 50,
+                "end_ms": 77,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 77,
+                "end_ms": 172,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 172,
+                "end_ms": 198,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 197,
+              "sum_action_ms": 197,
+              "any_action_active_ms": 197,
+              "dependency_path_ms": 197,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2442806,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 125405648,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 97,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 97,
+                "end_ms": 124,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 123,
+              "sum_action_ms": 123,
+              "any_action_active_ms": 123,
+              "dependency_path_ms": 123,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2327735,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 195741636,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 74,
+                "end_ms": 166,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 166,
+                "end_ms": 194,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 193,
+              "sum_action_ms": 193,
+              "any_action_active_ms": 193,
+              "dependency_path_ms": 193,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2533198,
+            "validated_ctests": 2
+          }
+        },
+        "mixed_parallel": {
+          "clean": {
+            "wall_ns": 123049878,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 75,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 93,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 93,
+                "end_ms": 122,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 121,
+              "sum_action_ms": 195,
+              "any_action_active_ms": 121,
+              "dependency_path_ms": 121,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2408174,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 116312765,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 87,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 87,
+                "end_ms": 115,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 114,
+              "sum_action_ms": 114,
+              "any_action_active_ms": 114,
+              "dependency_path_ms": 114,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2417667,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 122662623,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 93,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 93,
+                "end_ms": 120,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 119,
+              "sum_action_ms": 192,
+              "any_action_active_ms": 119,
+              "dependency_path_ms": 119,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2414212,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "cpp",
+        "mixed_parallel",
+        "mixed"
+      ],
+      "arms": {
+        "cpp": {
+          "clean": {
+            "wall_ns": 100296362,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 22,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 22,
+                "end_ms": 48,
+                "command_hash": "a414c48988169918"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 49,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 49,
+                "end_ms": 75,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 75,
+                "end_ms": 99,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 98,
+              "sum_action_ms": 145,
+              "any_action_active_ms": 98,
+              "dependency_path_ms": 98,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2414657,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 53392295,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 27,
+                "command_hash": "a414c48988169918"
+              },
+              "Link C++": {
+                "start_ms": 27,
+                "end_ms": 52,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 51,
+              "sum_action_ms": 51,
+              "any_action_active_ms": 51,
+              "dependency_path_ms": 51,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2229194,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 99629910,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 19,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 74,
+                "end_ms": 98,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 97,
+              "sum_action_ms": 115,
+              "any_action_active_ms": 97,
+              "dependency_path_ms": 97,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2264006,
+            "validated_ctests": 2
+          }
+        },
+        "mixed_parallel": {
+          "clean": {
+            "wall_ns": 119251163,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 72,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 90,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 90,
+                "end_ms": 118,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 117,
+              "sum_action_ms": 188,
+              "any_action_active_ms": 117,
+              "dependency_path_ms": 117,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2390094,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 115470189,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 88,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 88,
+                "end_ms": 113,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 112,
+              "sum_action_ms": 112,
+              "any_action_active_ms": 112,
+              "dependency_path_ms": 112,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2253127,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 119719091,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 92,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 92,
+                "end_ms": 118,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 117,
+              "sum_action_ms": 189,
+              "any_action_active_ms": 117,
+              "dependency_path_ms": 117,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2319131,
+            "validated_ctests": 2
+          }
+        },
+        "mixed": {
+          "clean": {
+            "wall_ns": 198800094,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 51,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 51,
+                "end_ms": 77,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 77,
+                "end_ms": 170,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 170,
+                "end_ms": 197,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 197,
+              "sum_action_ms": 197,
+              "any_action_active_ms": 197,
+              "dependency_path_ms": 197,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2386979,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 116994861,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 89,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 90,
+                "end_ms": 116,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 115,
+              "sum_action_ms": 114,
+              "any_action_active_ms": 114,
+              "dependency_path_ms": 114,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2304256,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 185690068,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 72,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 72,
+                "end_ms": 158,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 158,
+                "end_ms": 184,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 183,
+              "sum_action_ms": 183,
+              "any_action_active_ms": 183,
+              "dependency_path_ms": 183,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2689815,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "mixed",
+        "cpp",
+        "mixed_parallel"
+      ],
+      "arms": {
+        "mixed": {
+          "clean": {
+            "wall_ns": 191042441,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 46,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 74,
+                "end_ms": 162,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 163,
+                "end_ms": 189,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 189,
+              "sum_action_ms": 186,
+              "any_action_active_ms": 186,
+              "dependency_path_ms": 186,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 3
+            },
+            "noop_ns": 2415243,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 116528825,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 88,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 88,
+                "end_ms": 115,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 114,
+              "sum_action_ms": 114,
+              "any_action_active_ms": 114,
+              "dependency_path_ms": 114,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2539372,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 202881381,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 74,
+                "end_ms": 163,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 164,
+                "end_ms": 202,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 201,
+              "sum_action_ms": 200,
+              "any_action_active_ms": 200,
+              "dependency_path_ms": 200,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2404181,
+            "validated_ctests": 2
+          }
+        },
+        "cpp": {
+          "clean": {
+            "wall_ns": 96934025,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 0,
+                "end_ms": 18,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 18,
+                "end_ms": 43,
+                "command_hash": "a414c48988169918"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 44,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 44,
+                "end_ms": 70,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 70,
+                "end_ms": 95,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 95,
+              "sum_action_ms": 138,
+              "any_action_active_ms": 95,
+              "dependency_path_ms": 95,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2489866,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 55054047,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 27,
+                "command_hash": "a414c48988169918"
+              },
+              "Link C++": {
+                "start_ms": 27,
+                "end_ms": 53,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 52,
+              "sum_action_ms": 52,
+              "any_action_active_ms": 52,
+              "dependency_path_ms": 52,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2589954,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 94830790,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 19,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 44,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 44,
+                "end_ms": 70,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 70,
+                "end_ms": 94,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 93,
+              "sum_action_ms": 111,
+              "any_action_active_ms": 93,
+              "dependency_path_ms": 93,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2514277,
+            "validated_ctests": 2
+          }
+        },
+        "mixed_parallel": {
+          "clean": {
+            "wall_ns": 120664819,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 72,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 93,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 93,
+                "end_ms": 120,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 119,
+              "sum_action_ms": 190,
+              "any_action_active_ms": 119,
+              "dependency_path_ms": 119,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2522026,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 117317471,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 88,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 89,
+                "end_ms": 115,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 114,
+              "sum_action_ms": 113,
+              "any_action_active_ms": 113,
+              "dependency_path_ms": 113,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2417126,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 117402584,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 44,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 45,
+                "end_ms": 69,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 90,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 90,
+                "end_ms": 116,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 115,
+              "sum_action_ms": 182,
+              "any_action_active_ms": 115,
+              "dependency_path_ms": 115,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2381942,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "mixed",
+        "mixed_parallel",
+        "cpp"
+      ],
+      "arms": {
+        "mixed": {
+          "clean": {
+            "wall_ns": 193188659,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 48,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 49,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 74,
+                "end_ms": 165,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 165,
+                "end_ms": 192,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 191,
+              "sum_action_ms": 190,
+              "any_action_active_ms": 190,
+              "dependency_path_ms": 190,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2253675,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 118217596,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 90,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 90,
+                "end_ms": 116,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 115,
+              "sum_action_ms": 115,
+              "any_action_active_ms": 115,
+              "dependency_path_ms": 115,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2259709,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 184879227,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 2,
+                "end_ms": 45,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 45,
+                "end_ms": 71,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 71,
+                "end_ms": 157,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 157,
+                "end_ms": 184,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 182,
+              "sum_action_ms": 182,
+              "any_action_active_ms": 182,
+              "dependency_path_ms": 182,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2319826,
+            "validated_ctests": 2
+          }
+        },
+        "mixed_parallel": {
+          "clean": {
+            "wall_ns": 125263707,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 47,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 0,
+                "end_ms": 95,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 96,
+                "end_ms": 123,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 123,
+              "sum_action_ms": 196,
+              "any_action_active_ms": 122,
+              "dependency_path_ms": 122,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2493349,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 115634777,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 88,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 88,
+                "end_ms": 114,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 113,
+              "sum_action_ms": 113,
+              "any_action_active_ms": 113,
+              "dependency_path_ms": 113,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2251264,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 117909551,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 71,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 89,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 89,
+                "end_ms": 116,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 115,
+              "sum_action_ms": 185,
+              "any_action_active_ms": 115,
+              "dependency_path_ms": 115,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2382653,
+            "validated_ctests": 2
+          }
+        },
+        "cpp": {
+          "clean": {
+            "wall_ns": 100960481,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 0,
+                "end_ms": 21,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 21,
+                "end_ms": 45,
+                "command_hash": "a414c48988169918"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 46,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 72,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 72,
+                "end_ms": 99,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 99,
+              "sum_action_ms": 143,
+              "any_action_active_ms": 98,
+              "dependency_path_ms": 98,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2409991,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 53090849,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 27,
+                "command_hash": "a414c48988169918"
+              },
+              "Link C++": {
+                "start_ms": 27,
+                "end_ms": 51,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 50,
+              "sum_action_ms": 50,
+              "any_action_active_ms": 50,
+              "dependency_path_ms": 50,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2264922,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 96356645,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 2,
+                "end_ms": 19,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 44,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 44,
+                "end_ms": 70,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 70,
+                "end_ms": 95,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 94,
+              "sum_action_ms": 111,
+              "any_action_active_ms": 94,
+              "dependency_path_ms": 94,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2469765,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "mixed_parallel",
+        "cpp",
+        "mixed"
+      ],
+      "arms": {
+        "mixed_parallel": {
+          "clean": {
+            "wall_ns": 118800441,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 71,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 91,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 91,
+                "end_ms": 118,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 117,
+              "sum_action_ms": 186,
+              "any_action_active_ms": 117,
+              "dependency_path_ms": 117,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2413378,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 121445107,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 92,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 92,
+                "end_ms": 120,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 119,
+              "sum_action_ms": 119,
+              "any_action_active_ms": 119,
+              "dependency_path_ms": 119,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2381793,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 124575166,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 2,
+                "end_ms": 94,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 94,
+                "end_ms": 123,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 122,
+              "sum_action_ms": 193,
+              "any_action_active_ms": 122,
+              "dependency_path_ms": 121,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2534306,
+            "validated_ctests": 2
+          }
+        },
+        "cpp": {
+          "clean": {
+            "wall_ns": 94434491,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 0,
+                "end_ms": 18,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 18,
+                "end_ms": 41,
+                "command_hash": "a414c48988169918"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 43,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 43,
+                "end_ms": 69,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 69,
+                "end_ms": 93,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 93,
+              "sum_action_ms": 134,
+              "any_action_active_ms": 93,
+              "dependency_path_ms": 93,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2231317,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 61674009,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 30,
+                "command_hash": "a414c48988169918"
+              },
+              "Link C++": {
+                "start_ms": 30,
+                "end_ms": 60,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 59,
+              "sum_action_ms": 59,
+              "any_action_active_ms": 59,
+              "dependency_path_ms": 59,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2424440,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 100646711,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 20,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 74,
+                "end_ms": 99,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 98,
+              "sum_action_ms": 117,
+              "any_action_active_ms": 98,
+              "dependency_path_ms": 98,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2235211,
+            "validated_ctests": 2
+          }
+        },
+        "mixed": {
+          "clean": {
+            "wall_ns": 187490987,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 72,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 72,
+                "end_ms": 160,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 160,
+                "end_ms": 186,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 185,
+              "sum_action_ms": 184,
+              "any_action_active_ms": 184,
+              "dependency_path_ms": 184,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2389261,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 129451493,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 97,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 97,
+                "end_ms": 128,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 127,
+              "sum_action_ms": 127,
+              "any_action_active_ms": 127,
+              "dependency_path_ms": 127,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2348396,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 192272003,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 48,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 48,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 74,
+                "end_ms": 163,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 163,
+                "end_ms": 191,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 190,
+              "sum_action_ms": 190,
+              "any_action_active_ms": 190,
+              "dependency_path_ms": 190,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2379639,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "mixed_parallel",
+        "mixed",
+        "cpp"
+      ],
+      "arms": {
+        "mixed_parallel": {
+          "clean": {
+            "wall_ns": 122620829,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 94,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 94,
+                "end_ms": 121,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 120,
+              "sum_action_ms": 192,
+              "any_action_active_ms": 120,
+              "dependency_path_ms": 120,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2381164,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 129777686,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 101,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 101,
+                "end_ms": 128,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 127,
+              "sum_action_ms": 127,
+              "any_action_active_ms": 127,
+              "dependency_path_ms": 127,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2368777,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 133046824,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 48,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 49,
+                "end_ms": 76,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 100,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 100,
+                "end_ms": 131,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 130,
+              "sum_action_ms": 204,
+              "any_action_active_ms": 130,
+              "dependency_path_ms": 130,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2392535,
+            "validated_ctests": 2
+          }
+        },
+        "mixed": {
+          "clean": {
+            "wall_ns": 192126364,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 71,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 71,
+                "end_ms": 163,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 163,
+                "end_ms": 191,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 190,
+              "sum_action_ms": 190,
+              "any_action_active_ms": 190,
+              "dependency_path_ms": 190,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2530249,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 126325563,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 96,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 96,
+                "end_ms": 125,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 124,
+              "sum_action_ms": 124,
+              "any_action_active_ms": 124,
+              "dependency_path_ms": 124,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2302515,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 192625320,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 49,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 49,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 74,
+                "end_ms": 164,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 164,
+                "end_ms": 191,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 190,
+              "sum_action_ms": 190,
+              "any_action_active_ms": 190,
+              "dependency_path_ms": 190,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2481119,
+            "validated_ctests": 2
+          }
+        },
+        "cpp": {
+          "clean": {
+            "wall_ns": 105988460,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 21,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 49,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 21,
+                "end_ms": 49,
+                "command_hash": "a414c48988169918"
+              },
+              "Archive driver": {
+                "start_ms": 49,
+                "end_ms": 78,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 78,
+                "end_ms": 104,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 104,
+              "sum_action_ms": 152,
+              "any_action_active_ms": 104,
+              "dependency_path_ms": 104,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2513871,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 53637086,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 26,
+                "command_hash": "a414c48988169918"
+              },
+              "Link C++": {
+                "start_ms": 26,
+                "end_ms": 52,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 51,
+              "sum_action_ms": 51,
+              "any_action_active_ms": 51,
+              "dependency_path_ms": 51,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2196090,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 97164839,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 19,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 71,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 71,
+                "end_ms": 96,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 95,
+              "sum_action_ms": 113,
+              "any_action_active_ms": 95,
+              "dependency_path_ms": 95,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2389996,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "cpp",
+        "mixed",
+        "mixed_parallel"
+      ],
+      "arms": {
+        "cpp": {
+          "clean": {
+            "wall_ns": 99797623,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 0,
+                "end_ms": 19,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 19,
+                "end_ms": 43,
+                "command_hash": "a414c48988169918"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 45,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 45,
+                "end_ms": 72,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 72,
+                "end_ms": 98,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 98,
+              "sum_action_ms": 141,
+              "any_action_active_ms": 98,
+              "dependency_path_ms": 98,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2607396,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 59759840,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 29,
+                "command_hash": "a414c48988169918"
+              },
+              "Link C++": {
+                "start_ms": 29,
+                "end_ms": 58,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 57,
+              "sum_action_ms": 57,
+              "any_action_active_ms": 57,
+              "dependency_path_ms": 57,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2483217,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 105899006,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 21,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 49,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 49,
+                "end_ms": 78,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 78,
+                "end_ms": 104,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 103,
+              "sum_action_ms": 123,
+              "any_action_active_ms": 103,
+              "dependency_path_ms": 103,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2513076,
+            "validated_ctests": 2
+          }
+        },
+        "mixed": {
+          "clean": {
+            "wall_ns": 190441387,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 48,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 73,
+                "end_ms": 161,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 161,
+                "end_ms": 190,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 189,
+              "sum_action_ms": 188,
+              "any_action_active_ms": 188,
+              "dependency_path_ms": 188,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2462259,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 123172513,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 95,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 95,
+                "end_ms": 121,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 120,
+              "sum_action_ms": 120,
+              "any_action_active_ms": 120,
+              "dependency_path_ms": 120,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2293910,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 186209947,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 72,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 72,
+                "end_ms": 157,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 157,
+                "end_ms": 185,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 184,
+              "sum_action_ms": 184,
+              "any_action_active_ms": 184,
+              "dependency_path_ms": 184,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2447324,
+            "validated_ctests": 2
+          }
+        },
+        "mixed_parallel": {
+          "clean": {
+            "wall_ns": 121387384,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 72,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 94,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 94,
+                "end_ms": 120,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 119,
+              "sum_action_ms": 190,
+              "any_action_active_ms": 119,
+              "dependency_path_ms": 119,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2405252,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 117230981,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 87,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 87,
+                "end_ms": 115,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 114,
+              "sum_action_ms": 114,
+              "any_action_active_ms": 114,
+              "dependency_path_ms": 114,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2561057,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 121881177,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 49,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 49,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 95,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 95,
+                "end_ms": 121,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 120,
+              "sum_action_ms": 193,
+              "any_action_active_ms": 120,
+              "dependency_path_ms": 120,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2294152,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "cpp",
+        "mixed_parallel",
+        "mixed"
+      ],
+      "arms": {
+        "cpp": {
+          "clean": {
+            "wall_ns": 94108692,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 18,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 19,
+                "end_ms": 43,
+                "command_hash": "a414c48988169918"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 44,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 44,
+                "end_ms": 69,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 69,
+                "end_ms": 93,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 92,
+              "sum_action_ms": 133,
+              "any_action_active_ms": 92,
+              "dependency_path_ms": 92,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2351121,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 59551847,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 25,
+                "command_hash": "a414c48988169918"
+              },
+              "Link C++": {
+                "start_ms": 25,
+                "end_ms": 58,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 57,
+              "sum_action_ms": 57,
+              "any_action_active_ms": 57,
+              "dependency_path_ms": 57,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2350937,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 98459411,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 19,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 45,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 45,
+                "end_ms": 71,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 71,
+                "end_ms": 97,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 96,
+              "sum_action_ms": 114,
+              "any_action_active_ms": 96,
+              "dependency_path_ms": 96,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2345678,
+            "validated_ctests": 2
+          }
+        },
+        "mixed_parallel": {
+          "clean": {
+            "wall_ns": 118846291,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 45,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 71,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 91,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 91,
+                "end_ms": 117,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 117,
+              "sum_action_ms": 186,
+              "any_action_active_ms": 117,
+              "dependency_path_ms": 116,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2246037,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 113823486,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 0,
+                "end_ms": 85,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 85,
+                "end_ms": 112,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 112,
+              "sum_action_ms": 112,
+              "any_action_active_ms": 112,
+              "dependency_path_ms": 112,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2302201,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 118412653,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 44,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 44,
+                "end_ms": 70,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 89,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 89,
+                "end_ms": 117,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 116,
+              "sum_action_ms": 185,
+              "any_action_active_ms": 116,
+              "dependency_path_ms": 116,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2342239,
+            "validated_ctests": 2
+          }
+        },
+        "mixed": {
+          "clean": {
+            "wall_ns": 188642084,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 48,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 74,
+                "end_ms": 160,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 160,
+                "end_ms": 188,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 187,
+              "sum_action_ms": 186,
+              "any_action_active_ms": 186,
+              "dependency_path_ms": 186,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2289700,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 126988232,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 88,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 88,
+                "end_ms": 126,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 125,
+              "sum_action_ms": 125,
+              "any_action_active_ms": 125,
+              "dependency_path_ms": 125,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2343139,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 188290143,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 71,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 71,
+                "end_ms": 158,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 159,
+                "end_ms": 186,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 185,
+              "sum_action_ms": 184,
+              "any_action_active_ms": 184,
+              "dependency_path_ms": 184,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2461629,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "mixed",
+        "cpp",
+        "mixed_parallel"
+      ],
+      "arms": {
+        "mixed": {
+          "clean": {
+            "wall_ns": 207766111,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 52,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 53,
+                "end_ms": 82,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 82,
+                "end_ms": 176,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 176,
+                "end_ms": 206,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 206,
+              "sum_action_ms": 205,
+              "any_action_active_ms": 205,
+              "dependency_path_ms": 205,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2383241,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 120801764,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 90,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 90,
+                "end_ms": 119,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 118,
+              "sum_action_ms": 118,
+              "any_action_active_ms": 118,
+              "dependency_path_ms": 118,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2455508,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 208632486,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 54,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 54,
+                "end_ms": 84,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 84,
+                "end_ms": 178,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 178,
+                "end_ms": 207,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 206,
+              "sum_action_ms": 206,
+              "any_action_active_ms": 206,
+              "dependency_path_ms": 206,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2588206,
+            "validated_ctests": 2
+          }
+        },
+        "cpp": {
+          "clean": {
+            "wall_ns": 98046902,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 19,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 19,
+                "end_ms": 44,
+                "command_hash": "a414c48988169918"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 45,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 45,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 73,
+                "end_ms": 97,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 96,
+              "sum_action_ms": 139,
+              "any_action_active_ms": 96,
+              "dependency_path_ms": 96,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2359473,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 61162701,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 31,
+                "command_hash": "a414c48988169918"
+              },
+              "Link C++": {
+                "start_ms": 31,
+                "end_ms": 60,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 59,
+              "sum_action_ms": 59,
+              "any_action_active_ms": 59,
+              "dependency_path_ms": 59,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2374360,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 98757184,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 19,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 44,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 44,
+                "end_ms": 72,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 72,
+                "end_ms": 97,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 96,
+              "sum_action_ms": 114,
+              "any_action_active_ms": 96,
+              "dependency_path_ms": 96,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2794444,
+            "validated_ctests": 2
+          }
+        },
+        "mixed_parallel": {
+          "clean": {
+            "wall_ns": 118270014,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 91,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 91,
+                "end_ms": 117,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 116,
+              "sum_action_ms": 188,
+              "any_action_active_ms": 116,
+              "dependency_path_ms": 116,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2578855,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 117651496,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 89,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 89,
+                "end_ms": 116,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 115,
+              "sum_action_ms": 115,
+              "any_action_active_ms": 115,
+              "dependency_path_ms": 115,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2332423,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 123564676,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 72,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 92,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 92,
+                "end_ms": 122,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 121,
+              "sum_action_ms": 192,
+              "any_action_active_ms": 121,
+              "dependency_path_ms": 121,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2461920,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "mixed",
+        "mixed_parallel",
+        "cpp"
+      ],
+      "arms": {
+        "mixed": {
+          "clean": {
+            "wall_ns": 186208048,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 45,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 45,
+                "end_ms": 71,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 71,
+                "end_ms": 158,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 158,
+                "end_ms": 185,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 185,
+              "sum_action_ms": 185,
+              "any_action_active_ms": 185,
+              "dependency_path_ms": 185,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 3013544,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 115514140,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 85,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 86,
+                "end_ms": 114,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 113,
+              "sum_action_ms": 112,
+              "any_action_active_ms": 112,
+              "dependency_path_ms": 112,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2435654,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 186405442,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 72,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 72,
+                "end_ms": 158,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 158,
+                "end_ms": 185,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 184,
+              "sum_action_ms": 184,
+              "any_action_active_ms": 184,
+              "dependency_path_ms": 184,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2424568,
+            "validated_ctests": 2
+          }
+        },
+        "mixed_parallel": {
+          "clean": {
+            "wall_ns": 121724805,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 48,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 48,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 94,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 94,
+                "end_ms": 121,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 120,
+              "sum_action_ms": 192,
+              "any_action_active_ms": 120,
+              "dependency_path_ms": 120,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2340297,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 118411531,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 90,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 90,
+                "end_ms": 117,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 116,
+              "sum_action_ms": 116,
+              "any_action_active_ms": 116,
+              "dependency_path_ms": 116,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2405391,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 124156754,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 46,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 93,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 94,
+                "end_ms": 122,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 122,
+              "sum_action_ms": 193,
+              "any_action_active_ms": 121,
+              "dependency_path_ms": 120,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 2
+            },
+            "noop_ns": 2395735,
+            "validated_ctests": 2
+          }
+        },
+        "cpp": {
+          "clean": {
+            "wall_ns": 95630749,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 18,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 18,
+                "end_ms": 42,
+                "command_hash": "a414c48988169918"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 43,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 43,
+                "end_ms": 70,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 70,
+                "end_ms": 94,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 94,
+              "sum_action_ms": 135,
+              "any_action_active_ms": 94,
+              "dependency_path_ms": 94,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2518089,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 55074835,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 28,
+                "command_hash": "a414c48988169918"
+              },
+              "Link C++": {
+                "start_ms": 28,
+                "end_ms": 54,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 53,
+              "sum_action_ms": 53,
+              "any_action_active_ms": 53,
+              "dependency_path_ms": 53,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2411382,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 112791813,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 2,
+                "end_ms": 24,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 53,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 53,
+                "end_ms": 83,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 83,
+                "end_ms": 112,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 111,
+              "sum_action_ms": 133,
+              "any_action_active_ms": 111,
+              "dependency_path_ms": 111,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2350893,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "mixed_parallel",
+        "cpp",
+        "mixed"
+      ],
+      "arms": {
+        "mixed_parallel": {
+          "clean": {
+            "wall_ns": 117424843,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 45,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 0,
+                "end_ms": 89,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 89,
+                "end_ms": 116,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 116,
+              "sum_action_ms": 188,
+              "any_action_active_ms": 116,
+              "dependency_path_ms": 116,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2472854,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 126689917,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 96,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 96,
+                "end_ms": 125,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 124,
+              "sum_action_ms": 124,
+              "any_action_active_ms": 124,
+              "dependency_path_ms": 124,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2382018,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 123155007,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 50,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 50,
+                "end_ms": 78,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 2,
+                "end_ms": 95,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 95,
+                "end_ms": 122,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 121,
+              "sum_action_ms": 197,
+              "any_action_active_ms": 121,
+              "dependency_path_ms": 120,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2484810,
+            "validated_ctests": 2
+          }
+        },
+        "cpp": {
+          "clean": {
+            "wall_ns": 102116085,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 20,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 20,
+                "end_ms": 45,
+                "command_hash": "a414c48988169918"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 74,
+                "end_ms": 101,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 100,
+              "sum_action_ms": 143,
+              "any_action_active_ms": 99,
+              "dependency_path_ms": 99,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2538774,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 53138044,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 28,
+                "command_hash": "a414c48988169918"
+              },
+              "Link C++": {
+                "start_ms": 28,
+                "end_ms": 52,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 51,
+              "sum_action_ms": 51,
+              "any_action_active_ms": 51,
+              "dependency_path_ms": 51,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2234385,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 103322706,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 2,
+                "end_ms": 21,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 2,
+                "end_ms": 50,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 50,
+                "end_ms": 77,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 77,
+                "end_ms": 102,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 100,
+              "sum_action_ms": 119,
+              "any_action_active_ms": 100,
+              "dependency_path_ms": 100,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2360449,
+            "validated_ctests": 2
+          }
+        },
+        "mixed": {
+          "clean": {
+            "wall_ns": 205989656,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 50,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 51,
+                "end_ms": 78,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 78,
+                "end_ms": 175,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 175,
+                "end_ms": 204,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 204,
+              "sum_action_ms": 203,
+              "any_action_active_ms": 203,
+              "dependency_path_ms": 203,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2533373,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 121148312,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 92,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 93,
+                "end_ms": 120,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 119,
+              "sum_action_ms": 118,
+              "any_action_active_ms": 118,
+              "dependency_path_ms": 118,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2470809,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 194134404,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 48,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 48,
+                "end_ms": 75,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 75,
+                "end_ms": 163,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 163,
+                "end_ms": 192,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 191,
+              "sum_action_ms": 191,
+              "any_action_active_ms": 191,
+              "dependency_path_ms": 191,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2424905,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "mixed_parallel",
+        "mixed",
+        "cpp"
+      ],
+      "arms": {
+        "mixed_parallel": {
+          "clean": {
+            "wall_ns": 127927908,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 50,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 50,
+                "end_ms": 78,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 0,
+                "end_ms": 96,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 96,
+                "end_ms": 126,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 126,
+              "sum_action_ms": 204,
+              "any_action_active_ms": 126,
+              "dependency_path_ms": 126,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2504637,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 120044791,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 2,
+                "end_ms": 92,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 92,
+                "end_ms": 119,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 117,
+              "sum_action_ms": 117,
+              "any_action_active_ms": 117,
+              "dependency_path_ms": 117,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2419388,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 134362916,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 49,
+                "command_hash": "52306de269bcd4c7"
+              },
+              "Archive driver": {
+                "start_ms": 49,
+                "end_ms": 78,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 99,
+                "command_hash": "56afde902149e4fe"
+              },
+              "Link Carbon": {
+                "start_ms": 99,
+                "end_ms": 133,
+                "command_hash": "8f17d908d75268f2"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 132,
+              "sum_action_ms": 209,
+              "any_action_active_ms": 132,
+              "dependency_path_ms": 132,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2767555,
+            "validated_ctests": 2
+          }
+        },
+        "mixed": {
+          "clean": {
+            "wall_ns": 195732076,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 51,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 51,
+                "end_ms": 77,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 77,
+                "end_ms": 167,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 167,
+                "end_ms": 195,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 194,
+              "sum_action_ms": 194,
+              "any_action_active_ms": 194,
+              "dependency_path_ms": 194,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2515807,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 115789188,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 87,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 88,
+                "end_ms": 115,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 114,
+              "sum_action_ms": 113,
+              "any_action_active_ms": 113,
+              "dependency_path_ms": 113,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2572215,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 184374636,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "a3e75ebf14639757"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 73,
+                "end_ms": 157,
+                "command_hash": "f9b3a4cad8909e77"
+              },
+              "Link Carbon": {
+                "start_ms": 157,
+                "end_ms": 183,
+                "command_hash": "4aa1c51377aef29"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 182,
+              "sum_action_ms": 182,
+              "any_action_active_ms": 182,
+              "dependency_path_ms": 182,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2355270,
+            "validated_ctests": 2
+          }
+        },
+        "cpp": {
+          "clean": {
+            "wall_ns": 97149401,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 19,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 19,
+                "end_ms": 43,
+                "command_hash": "a414c48988169918"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 44,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 44,
+                "end_ms": 70,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 70,
+                "end_ms": 96,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 95,
+              "sum_action_ms": 137,
+              "any_action_active_ms": 95,
+              "dependency_path_ms": 95,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2478327,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 53243231,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 27,
+                "command_hash": "a414c48988169918"
+              },
+              "Link C++": {
+                "start_ms": 27,
+                "end_ms": 52,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 51,
+              "sum_action_ms": 51,
+              "any_action_active_ms": 51,
+              "dependency_path_ms": 51,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2300495,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 96229984,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 19,
+                "command_hash": "fb85d0e785db27c2"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 44,
+                "command_hash": "f4c4f3adadc5ae51"
+              },
+              "Archive driver": {
+                "start_ms": 44,
+                "end_ms": 70,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 70,
+                "end_ms": 95,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 94,
+              "sum_action_ms": 112,
+              "any_action_active_ms": 94,
+              "dependency_path_ms": 94,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2295373,
+            "validated_ctests": 2
+          }
+        }
+      }
+    }
+  ],
+  "instrumented": [
+    {
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "arms": {
+        "cpp": {
+          "clean": {
+            "wall_ns": 100495307,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 19,
+                "command_hash": "2168aef11606fdcb"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 19,
+                "end_ms": 45,
+                "command_hash": "4b03f7f514afef4b"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "b48d00a6b4469bb8"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 74,
+                "end_ms": 99,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 98,
+              "sum_action_ms": 142,
+              "any_action_active_ms": 98,
+              "dependency_path_ms": 98,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2445626,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 59646589,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 32,
+                "command_hash": "4b03f7f514afef4b"
+              },
+              "Link C++": {
+                "start_ms": 32,
+                "end_ms": 59,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 58,
+              "sum_action_ms": 58,
+              "any_action_active_ms": 58,
+              "dependency_path_ms": 58,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2992173,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 103513852,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 20,
+                "command_hash": "2168aef11606fdcb"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 49,
+                "command_hash": "b48d00a6b4469bb8"
+              },
+              "Archive driver": {
+                "start_ms": 50,
+                "end_ms": 77,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 77,
+                "end_ms": 102,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 101,
+              "sum_action_ms": 119,
+              "any_action_active_ms": 100,
+              "dependency_path_ms": 100,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2559122,
+            "validated_ctests": 2
+          }
+        },
+        "mixed": {
+          "clean": {
+            "wall_ns": 206875867,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 51,
+                "command_hash": "c374c76a02b95c41"
+              },
+              "Archive driver": {
+                "start_ms": 52,
+                "end_ms": 82,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 82,
+                "end_ms": 175,
+                "command_hash": "8351eaa236f12f6c"
+              },
+              "Link Carbon": {
+                "start_ms": 176,
+                "end_ms": 206,
+                "command_hash": "cc7bcce45f02699a"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 205,
+              "sum_action_ms": 203,
+              "any_action_active_ms": 203,
+              "dependency_path_ms": 203,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 2
+            },
+            "noop_ns": 2863068,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 129521015,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 101,
+                "command_hash": "8351eaa236f12f6c"
+              },
+              "Link Carbon": {
+                "start_ms": 101,
+                "end_ms": 128,
+                "command_hash": "cc7bcce45f02699a"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 127,
+              "sum_action_ms": 127,
+              "any_action_active_ms": 127,
+              "dependency_path_ms": 127,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2545084,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 189897558,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 48,
+                "command_hash": "c374c76a02b95c41"
+              },
+              "Archive driver": {
+                "start_ms": 48,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 74,
+                "end_ms": 160,
+                "command_hash": "8351eaa236f12f6c"
+              },
+              "Link Carbon": {
+                "start_ms": 160,
+                "end_ms": 188,
+                "command_hash": "cc7bcce45f02699a"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 187,
+              "sum_action_ms": 187,
+              "any_action_active_ms": 187,
+              "dependency_path_ms": 187,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2251071,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "arms": {
+        "mixed": {
+          "clean": {
+            "wall_ns": 190581949,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "c374c76a02b95c41"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 73,
+                "end_ms": 160,
+                "command_hash": "8351eaa236f12f6c"
+              },
+              "Link Carbon": {
+                "start_ms": 160,
+                "end_ms": 189,
+                "command_hash": "cc7bcce45f02699a"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 188,
+              "sum_action_ms": 188,
+              "any_action_active_ms": 188,
+              "dependency_path_ms": 188,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2338700,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 122487995,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 92,
+                "command_hash": "8351eaa236f12f6c"
+              },
+              "Link Carbon": {
+                "start_ms": 92,
+                "end_ms": 121,
+                "command_hash": "cc7bcce45f02699a"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 120,
+              "sum_action_ms": 120,
+              "any_action_active_ms": 120,
+              "dependency_path_ms": 120,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2497511,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 185667070,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 48,
+                "command_hash": "c374c76a02b95c41"
+              },
+              "Archive driver": {
+                "start_ms": 48,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 73,
+                "end_ms": 159,
+                "command_hash": "8351eaa236f12f6c"
+              },
+              "Link Carbon": {
+                "start_ms": 159,
+                "end_ms": 184,
+                "command_hash": "cc7bcce45f02699a"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 183,
+              "sum_action_ms": 183,
+              "any_action_active_ms": 183,
+              "dependency_path_ms": 183,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2219090,
+            "validated_ctests": 2
+          }
+        },
+        "cpp": {
+          "clean": {
+            "wall_ns": 111327420,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 0,
+                "end_ms": 19,
+                "command_hash": "2168aef11606fdcb"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 19,
+                "end_ms": 44,
+                "command_hash": "4b03f7f514afef4b"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 46,
+                "command_hash": "b48d00a6b4469bb8"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 78,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 78,
+                "end_ms": 110,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 110,
+              "sum_action_ms": 154,
+              "any_action_active_ms": 110,
+              "dependency_path_ms": 110,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2500347,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 66873173,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 32,
+                "command_hash": "4b03f7f514afef4b"
+              },
+              "Link C++": {
+                "start_ms": 32,
+                "end_ms": 65,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 64,
+              "sum_action_ms": 64,
+              "any_action_active_ms": 64,
+              "dependency_path_ms": 64,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2513731,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 102557137,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 2,
+                "end_ms": 22,
+                "command_hash": "2168aef11606fdcb"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 2,
+                "end_ms": 52,
+                "command_hash": "b48d00a6b4469bb8"
+              },
+              "Archive driver": {
+                "start_ms": 52,
+                "end_ms": 77,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 78,
+                "end_ms": 101,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 99,
+              "sum_action_ms": 118,
+              "any_action_active_ms": 98,
+              "dependency_path_ms": 98,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2472525,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "cpp",
+        "mixed"
+      ],
+      "arms": {
+        "cpp": {
+          "clean": {
+            "wall_ns": 100496870,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 19,
+                "command_hash": "2168aef11606fdcb"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 20,
+                "end_ms": 46,
+                "command_hash": "4b03f7f514afef4b"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 48,
+                "command_hash": "b48d00a6b4469bb8"
+              },
+              "Archive driver": {
+                "start_ms": 48,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 74,
+                "end_ms": 99,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 98,
+              "sum_action_ms": 142,
+              "any_action_active_ms": 98,
+              "dependency_path_ms": 98,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2321847,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 58693699,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 29,
+                "command_hash": "4b03f7f514afef4b"
+              },
+              "Link C++": {
+                "start_ms": 29,
+                "end_ms": 57,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 56,
+              "sum_action_ms": 56,
+              "any_action_active_ms": 56,
+              "dependency_path_ms": 56,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2548930,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 97052101,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 19,
+                "command_hash": "2168aef11606fdcb"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 46,
+                "command_hash": "b48d00a6b4469bb8"
+              },
+              "Archive driver": {
+                "start_ms": 46,
+                "end_ms": 71,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 71,
+                "end_ms": 95,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 94,
+              "sum_action_ms": 112,
+              "any_action_active_ms": 94,
+              "dependency_path_ms": 94,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2317024,
+            "validated_ctests": 2
+          }
+        },
+        "mixed": {
+          "clean": {
+            "wall_ns": 186855632,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "c374c76a02b95c41"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 73,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 73,
+                "end_ms": 159,
+                "command_hash": "8351eaa236f12f6c"
+              },
+              "Link Carbon": {
+                "start_ms": 159,
+                "end_ms": 186,
+                "command_hash": "cc7bcce45f02699a"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 185,
+              "sum_action_ms": 185,
+              "any_action_active_ms": 185,
+              "dependency_path_ms": 185,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2307608,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 120470856,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 93,
+                "command_hash": "8351eaa236f12f6c"
+              },
+              "Link Carbon": {
+                "start_ms": 93,
+                "end_ms": 119,
+                "command_hash": "cc7bcce45f02699a"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 118,
+              "sum_action_ms": 118,
+              "any_action_active_ms": 118,
+              "dependency_path_ms": 118,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2640212,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 193274443,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 52,
+                "command_hash": "c374c76a02b95c41"
+              },
+              "Archive driver": {
+                "start_ms": 52,
+                "end_ms": 77,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 77,
+                "end_ms": 166,
+                "command_hash": "8351eaa236f12f6c"
+              },
+              "Link Carbon": {
+                "start_ms": 166,
+                "end_ms": 192,
+                "command_hash": "cc7bcce45f02699a"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 191,
+              "sum_action_ms": 191,
+              "any_action_active_ms": 191,
+              "dependency_path_ms": 191,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2329104,
+            "validated_ctests": 2
+          }
+        }
+      }
+    },
+    {
+      "order": [
+        "mixed",
+        "cpp"
+      ],
+      "arms": {
+        "mixed": {
+          "clean": {
+            "wall_ns": 207110871,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 50,
+                "command_hash": "c374c76a02b95c41"
+              },
+              "Archive driver": {
+                "start_ms": 51,
+                "end_ms": 82,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 82,
+                "end_ms": 175,
+                "command_hash": "8351eaa236f12f6c"
+              },
+              "Link Carbon": {
+                "start_ms": 175,
+                "end_ms": 205,
+                "command_hash": "cc7bcce45f02699a"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 204,
+              "sum_action_ms": 203,
+              "any_action_active_ms": 203,
+              "dependency_path_ms": 203,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2402398,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 128343302,
+            "events": {
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 1,
+                "end_ms": 97,
+                "command_hash": "8351eaa236f12f6c"
+              },
+              "Link Carbon": {
+                "start_ms": 97,
+                "end_ms": 126,
+                "command_hash": "cc7bcce45f02699a"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 125,
+              "sum_action_ms": 125,
+              "any_action_active_ms": 125,
+              "dependency_path_ms": 125,
+              "dependency_path": [
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2403943,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 189190903,
+            "events": {
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 47,
+                "command_hash": "c374c76a02b95c41"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 74,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Carbon mandelbrot.carbon": {
+                "start_ms": 74,
+                "end_ms": 160,
+                "command_hash": "8351eaa236f12f6c"
+              },
+              "Link Carbon": {
+                "start_ms": 161,
+                "end_ms": 187,
+                "command_hash": "cc7bcce45f02699a"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 186,
+              "sum_action_ms": 185,
+              "any_action_active_ms": 185,
+              "dependency_path_ms": 185,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Carbon mandelbrot.carbon",
+                "Link Carbon"
+              ],
+              "scheduling_and_gaps_ms": 1
+            },
+            "noop_ns": 2305429,
+            "validated_ctests": 2
+          }
+        },
+        "cpp": {
+          "clean": {
+            "wall_ns": 102208233,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 0,
+                "end_ms": 19,
+                "command_hash": "2168aef11606fdcb"
+              },
+              "C++ mandelbrot.cpp": {
+                "start_ms": 19,
+                "end_ms": 46,
+                "command_hash": "4b03f7f514afef4b"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 0,
+                "end_ms": 47,
+                "command_hash": "b48d00a6b4469bb8"
+              },
+              "Archive driver": {
+                "start_ms": 47,
+                "end_ms": 75,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 75,
+                "end_ms": 101,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 101,
+              "sum_action_ms": 147,
+              "any_action_active_ms": 101,
+              "dependency_path_ms": 101,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2599451,
+            "validated_ctests": 2
+          },
+          "incremental_kernel": {
+            "wall_ns": 56873351,
+            "events": {
+              "C++ mandelbrot.cpp": {
+                "start_ms": 1,
+                "end_ms": 29,
+                "command_hash": "4b03f7f514afef4b"
+              },
+              "Link C++": {
+                "start_ms": 29,
+                "end_ms": 55,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 54,
+              "sum_action_ms": 54,
+              "any_action_active_ms": 54,
+              "dependency_path_ms": 54,
+              "dependency_path": [
+                "C++ mandelbrot.cpp",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 2430523,
+            "validated_ctests": 2
+          },
+          "incremental_header": {
+            "wall_ns": 111026041,
+            "events": {
+              "C++ main.cpp": {
+                "start_ms": 1,
+                "end_ms": 24,
+                "command_hash": "2168aef11606fdcb"
+              },
+              "C++ suite.cpp": {
+                "start_ms": 1,
+                "end_ms": 53,
+                "command_hash": "b48d00a6b4469bb8"
+              },
+              "Archive driver": {
+                "start_ms": 53,
+                "end_ms": 82,
+                "command_hash": "955b00bfcf8bd819"
+              },
+              "Link C++": {
+                "start_ms": 82,
+                "end_ms": 109,
+                "command_hash": "be8ef1f9928cb602"
+              }
+            },
+            "summary": {
+              "ninja_span_ms": 108,
+              "sum_action_ms": 131,
+              "any_action_active_ms": 108,
+              "dependency_path_ms": 108,
+              "dependency_path": [
+                "C++ suite.cpp",
+                "Archive driver",
+                "Link C++"
+              ],
+              "scheduling_and_gaps_ms": 0
+            },
+            "noop_ns": 3164758,
+            "validated_ctests": 2
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -31,6 +31,8 @@
+     VERBATIM
+   )
+ 
++  add_custom_target(carbon_kernel DEPENDS "${carbon_object}")
++
+   add_custom_command(
+     OUTPUT "${benchmark_program}"
+     COMMAND "${CARBON_EXECUTABLE}" link "--output=${benchmark_program}"
+@@ -41,6 +43,7 @@
+   )
+ 
+   add_custom_target(benchmark_build ALL DEPENDS "${benchmark_program}")
++  add_dependencies(benchmark_build carbon_kernel)
+ else()
+   message(FATAL_ERROR "VARIANT must be cpp or mixed")
+ endif()

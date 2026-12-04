@@ -1,0 +1,83 @@
+{
+  "before": {
+    "mandelbrot_bench": "9735aaaf22b9a25522d83d4a93759d164825d80b0f84dd38589dedf8c26f1b6d",
+    "libbenchmark_driver.a": "3569c1e8cafd29b9493189114ce583b710c75a6641c716bb972a696c4248d72d",
+    "mandelbrot.carbon.o": "d877a07b54505bcf862a892c74f9a9e72ce8dc5504a25f4e4386a6870595b04c"
+  },
+  "after": {
+    "mandelbrot_bench": "00435f0be2d92e988db2f154e3da8279fb25f2b82257a8493cf2d04a7cc547bc",
+    "libbenchmark_driver.a": "c0056b40e8753de691f685844ce23d1d4cdc4cffb0fbb378e39dc4d187cc0452",
+    "mandelbrot.carbon.o": "d877a07b54505bcf862a892c74f9a9e72ce8dc5504a25f4e4386a6870595b04c"
+  },
+  "edit": {
+    "wall_ns": 98220018,
+    "events": {
+      "C++ suite.cpp": {
+        "start_ms": 1,
+        "end_ms": 47,
+        "command_hash": "5703eaa7f85bc155"
+      },
+      "Archive driver": {
+        "start_ms": 47,
+        "end_ms": 72,
+        "command_hash": "955b00bfcf8bd819"
+      },
+      "Link Carbon": {
+        "start_ms": 72,
+        "end_ms": 97,
+        "command_hash": "debcfb2f6f09c7dc"
+      }
+    },
+    "summary": {
+      "ninja_span_ms": 96,
+      "sum_action_ms": 96,
+      "any_action_active_ms": 96,
+      "dependency_path_ms": 96,
+      "dependency_path": [
+        "C++ suite.cpp",
+        "Archive driver",
+        "Link Carbon"
+      ],
+      "scheduling_and_gaps_ms": 0
+    }
+  },
+  "restore": {
+    "wall_ns": 98603207,
+    "events": {
+      "C++ suite.cpp": {
+        "start_ms": 1,
+        "end_ms": 47,
+        "command_hash": "5703eaa7f85bc155"
+      },
+      "Archive driver": {
+        "start_ms": 47,
+        "end_ms": 72,
+        "command_hash": "955b00bfcf8bd819"
+      },
+      "Link Carbon": {
+        "start_ms": 72,
+        "end_ms": 97,
+        "command_hash": "debcfb2f6f09c7dc"
+      }
+    },
+    "summary": {
+      "ninja_span_ms": 96,
+      "sum_action_ms": 96,
+      "any_action_active_ms": 96,
+      "dependency_path_ms": 96,
+      "dependency_path": [
+        "C++ suite.cpp",
+        "Archive driver",
+        "Link Carbon"
+      ],
+      "scheduling_and_gaps_ms": 0
+    }
+  },
+  "noop": {
+    "wall_ns": 2607225,
+    "events": {},
+    "summary": {}
+  },
+  "runtime_stdout_marker_confirmed_in_both_modes": "driver-only edit reached the linked executable",
+  "restored_ctests": 2
+}

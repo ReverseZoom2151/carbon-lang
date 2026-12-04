@@ -1,0 +1,16 @@
+{
+  "cpu_model": "znver3",
+  "iterations": 1000,
+  "carbon": "Carbon Language toolchain version: 0.0.0-0.nightly.2026.12.03+94e8bc6",
+  "mca": "Ubuntu LLVM version 22.1.8",
+  "kernels": {
+    "cpp": {
+      "assembly": ".intel_syntax noprefix\nagain:\n  mov r13d,r12d\n  imul r13d,r13d\n  mov ebx,ebp\n  imul ebx,ebx\n  lea esi,[rbx+r13*1]\n  cmp esi,0x4000000\n  ja escaped\n  sub r13d,ebx\n  lea esi,[r13+0xfff]\n  test r13d,r13d\n  cmovns esi,r13d\n  sar esi,0xc\n  add esi,eax\n  imul r12d,ebp\n  lea ebp,[r12*2+0xfff]\n  mov ebx,r12d\n  add ebx,r12d\n  cmovns ebp,ebx\n  sar ebp,0xc\n  add ebp,r11d\n  inc edx\n  mov r12d,esi\n  cmp r9d,edx\n  jne again\nescaped:\n",
+      "model": "Iterations:        1000\nInstructions:      24000\nTotal Cycles:      15997\nTotal uOps:        25000\n\nDispatch Width:    6\nuOps Per Cycle:    1.56\nIPC:               1.50\nBlock RThroughput: 4.2\n"
+    },
+    "mixed": {
+      "assembly": ".intel_syntax noprefix\nagain:\n  mov r13d,r12d\n  imul r13d,r13d\n  mov ebx,r15d\n  imul ebx,ebx\n  lea esi,[rbx+r13*1]\n  cmp esi,0x4000000\n  jg escaped\n  sub r13d,ebx\n  lea esi,[r13+0xfff]\n  test r13d,r13d\n  cmovns esi,r13d\n  sar esi,0xc\n  add esi,eax\n  imul r15d,r12d\n  mov ebx,r15d\n  add ebx,r15d\n  lea r15d,[r15+r15*1+0xfff]\n  cmovns r15d,ebx\n  sar r15d,0xc\n  add r15d,r11d\n  inc edx\n  mov r12d,esi\n  cmp r9d,edx\n  jne again\nescaped:\n",
+      "model": "Iterations:        1000\nInstructions:      24000\nTotal Cycles:      15997\nTotal uOps:        25000\n\nDispatch Width:    6\nuOps Per Cycle:    1.56\nIPC:               1.50\nBlock RThroughput: 4.2\n"
+    }
+  }
+}
