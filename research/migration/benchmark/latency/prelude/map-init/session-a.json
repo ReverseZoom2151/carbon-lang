@@ -1,0 +1,2248 @@
+{
+  "system": {
+    "system": "Linux",
+    "node": "WORKSTATION1",
+    "release": "5.15.167.4-microsoft-standard-WSL2",
+    "version": "#1 SMP Tue Nov 5 00:21:55 UTC 2024",
+    "machine": "x86_64",
+    "processor": "x86_64"
+  },
+  "cpu": 8,
+  "seed": 421961,
+  "compilers": {
+    "baseline": {
+      "version": "Carbon Language toolchain version: 0.0.0-0.dev+unknown",
+      "sha256": "3a5ce9c7cb11302371ed30d8fdbb578208fec030e28b7a5b8898d3901a5d7e77"
+    },
+    "candidate": {
+      "version": "Carbon Language toolchain version: 0.0.0-0.dev+unknown",
+      "sha256": "4b96659a4023c5c1598271ac1ec7f36c6a57b09770f78e1481477bb541134181"
+    }
+  },
+  "source_sha256": {
+    "CMakeLists.txt": "91a1767e03d093608a35e4b777aeb8917a144c8ac448da5f4cb35ab2f525683d",
+    "CheckOutput.cmake": "80b92f42fab48e83776d5bacd69cf484f01c841248e053fd2709665ed9895a12",
+    "expected.txt": "1811a3ba32db84c1ebc4ddc4c3409e6074d6bb9ad98b931c1504e9e3baf69135",
+    "main.cpp": "9b16d7a2e63fbf9fb05d67c35a2414daeb48e7e5019a52b0d5a048ba6e3bca1f",
+    "mandelbrot.cpp": "09e7990e3dbebc8e7fd2f5e83b287c441a33020f5524888e8624cb9c0582e445",
+    "mandelbrot.carbon": "b34d5fe2557a6db7396177a92caf0eaa9c42a6ec34bc70b9c6d971717fd792c8",
+    "suite.cpp": "1c787999147651d662fd7cc202d7c80d7ac491b443b70dea18a69f02b35d387b",
+    "suite.hpp": "d54eacedd79c35ac9afefbc1d95011957d581f5527432b5316f0a50c762e03de"
+  },
+  "rebuilds": [
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 122.753522,
+        "mandelbrot.carbon.o": 93,
+        "mandelbrot_bench": 26
+      },
+      "baseline": {
+        "wall_ms": 141.035137,
+        "mandelbrot.carbon.o": 108,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 123.167207,
+        "mandelbrot.carbon.o": 93,
+        "mandelbrot_bench": 28
+      },
+      "baseline": {
+        "wall_ms": 133.620748,
+        "mandelbrot.carbon.o": 100,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 124.418873,
+        "mandelbrot.carbon.o": 95,
+        "mandelbrot_bench": 27
+      },
+      "baseline": {
+        "wall_ms": 134.371558,
+        "mandelbrot.carbon.o": 101,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 122.578118,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 26
+      },
+      "baseline": {
+        "wall_ms": 133.233638,
+        "mandelbrot.carbon.o": 99,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 120.275191,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 24
+      },
+      "baseline": {
+        "wall_ms": 127.456979,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 119.071502,
+        "mandelbrot.carbon.o": 92,
+        "mandelbrot_bench": 25
+      },
+      "baseline": {
+        "wall_ms": 124.891689,
+        "mandelbrot.carbon.o": 95,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 114.326152,
+        "mandelbrot.carbon.o": 88,
+        "mandelbrot_bench": 25
+      },
+      "baseline": {
+        "wall_ms": 126.890633,
+        "mandelbrot.carbon.o": 96,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 118.361157,
+        "mandelbrot.carbon.o": 91,
+        "mandelbrot_bench": 25
+      },
+      "baseline": {
+        "wall_ms": 128.283281,
+        "mandelbrot.carbon.o": 98,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 125.377292,
+        "mandelbrot.carbon.o": 95,
+        "mandelbrot_bench": 28
+      },
+      "candidate": {
+        "wall_ms": 116.725032,
+        "mandelbrot.carbon.o": 89,
+        "mandelbrot_bench": 25
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 127.445655,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 28
+      },
+      "candidate": {
+        "wall_ms": 117.930296,
+        "mandelbrot.carbon.o": 92,
+        "mandelbrot_bench": 24
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 117.660611,
+        "mandelbrot.carbon.o": 90,
+        "mandelbrot_bench": 26
+      },
+      "baseline": {
+        "wall_ms": 128.348014,
+        "mandelbrot.carbon.o": 98,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 118.144235,
+        "mandelbrot.carbon.o": 90,
+        "mandelbrot_bench": 26
+      },
+      "baseline": {
+        "wall_ms": 127.809816,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 128.511534,
+        "mandelbrot.carbon.o": 98,
+        "mandelbrot_bench": 29
+      },
+      "candidate": {
+        "wall_ms": 119.896335,
+        "mandelbrot.carbon.o": 91,
+        "mandelbrot_bench": 27
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 138.174959,
+        "mandelbrot.carbon.o": 103,
+        "mandelbrot_bench": 32
+      },
+      "candidate": {
+        "wall_ms": 130.549462,
+        "mandelbrot.carbon.o": 102,
+        "mandelbrot_bench": 26
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 119.27364,
+        "mandelbrot.carbon.o": 92,
+        "mandelbrot_bench": 25
+      },
+      "baseline": {
+        "wall_ms": 129.792637,
+        "mandelbrot.carbon.o": 98,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 119.231639,
+        "mandelbrot.carbon.o": 89,
+        "mandelbrot_bench": 27
+      },
+      "baseline": {
+        "wall_ms": 132.657901,
+        "mandelbrot.carbon.o": 102,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 115.730354,
+        "mandelbrot.carbon.o": 89,
+        "mandelbrot_bench": 25
+      },
+      "baseline": {
+        "wall_ms": 129.062214,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 119.56005,
+        "mandelbrot.carbon.o": 88,
+        "mandelbrot_bench": 30
+      },
+      "baseline": {
+        "wall_ms": 133.338542,
+        "mandelbrot.carbon.o": 98,
+        "mandelbrot_bench": 33
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 120.092217,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 24
+      },
+      "baseline": {
+        "wall_ms": 126.375633,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 108.979844,
+        "mandelbrot.carbon.o": 83,
+        "mandelbrot_bench": 24
+      },
+      "baseline": {
+        "wall_ms": 122.777111,
+        "mandelbrot.carbon.o": 92,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 131.764584,
+        "mandelbrot.carbon.o": 98,
+        "mandelbrot_bench": 32
+      },
+      "candidate": {
+        "wall_ms": 118.388929,
+        "mandelbrot.carbon.o": 90,
+        "mandelbrot_bench": 26
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 127.783951,
+        "mandelbrot.carbon.o": 96,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 149.103402,
+        "mandelbrot.carbon.o": 121,
+        "mandelbrot_bench": 25
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 129.074373,
+        "mandelbrot.carbon.o": 96,
+        "mandelbrot_bench": 31
+      },
+      "candidate": {
+        "wall_ms": 119.890195,
+        "mandelbrot.carbon.o": 91,
+        "mandelbrot_bench": 27
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 119.13982,
+        "mandelbrot.carbon.o": 92,
+        "mandelbrot_bench": 24
+      },
+      "baseline": {
+        "wall_ms": 125.529799,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 119.875629,
+        "mandelbrot.carbon.o": 92,
+        "mandelbrot_bench": 26
+      },
+      "baseline": {
+        "wall_ms": 127.315719,
+        "mandelbrot.carbon.o": 96,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 117.592524,
+        "mandelbrot.carbon.o": 89,
+        "mandelbrot_bench": 26
+      },
+      "baseline": {
+        "wall_ms": 124.549533,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 123.454465,
+        "mandelbrot.carbon.o": 93,
+        "mandelbrot_bench": 29
+      },
+      "candidate": {
+        "wall_ms": 111.940713,
+        "mandelbrot.carbon.o": 85,
+        "mandelbrot_bench": 25
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 124.377098,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 29
+      },
+      "candidate": {
+        "wall_ms": 114.459861,
+        "mandelbrot.carbon.o": 87,
+        "mandelbrot_bench": 26
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 123.039867,
+        "mandelbrot.carbon.o": 92,
+        "mandelbrot_bench": 29
+      },
+      "candidate": {
+        "wall_ms": 114.699359,
+        "mandelbrot.carbon.o": 87,
+        "mandelbrot_bench": 25
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 123.361976,
+        "mandelbrot.carbon.o": 93,
+        "mandelbrot_bench": 28
+      },
+      "candidate": {
+        "wall_ms": 116.593319,
+        "mandelbrot.carbon.o": 90,
+        "mandelbrot_bench": 25
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 123.333222,
+        "mandelbrot.carbon.o": 95,
+        "mandelbrot_bench": 25
+      },
+      "baseline": {
+        "wall_ms": 127.513108,
+        "mandelbrot.carbon.o": 95,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 129.365385,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 112.582961,
+        "mandelbrot.carbon.o": 86,
+        "mandelbrot_bench": 24
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 111.79266,
+        "mandelbrot.carbon.o": 84,
+        "mandelbrot_bench": 26
+      },
+      "baseline": {
+        "wall_ms": 133.302624,
+        "mandelbrot.carbon.o": 101,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 120.790976,
+        "mandelbrot.carbon.o": 92,
+        "mandelbrot_bench": 27
+      },
+      "baseline": {
+        "wall_ms": 131.110291,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 118.620343,
+        "mandelbrot.carbon.o": 90,
+        "mandelbrot_bench": 26
+      },
+      "baseline": {
+        "wall_ms": 128.488826,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 127.027659,
+        "mandelbrot.carbon.o": 95,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 114.953584,
+        "mandelbrot.carbon.o": 88,
+        "mandelbrot_bench": 25
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 127.078085,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 28
+      },
+      "candidate": {
+        "wall_ms": 117.877488,
+        "mandelbrot.carbon.o": 89,
+        "mandelbrot_bench": 27
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 119.465122,
+        "mandelbrot.carbon.o": 91,
+        "mandelbrot_bench": 26
+      },
+      "baseline": {
+        "wall_ms": 127.359653,
+        "mandelbrot.carbon.o": 96,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 153.571111,
+        "mandelbrot.carbon.o": 122,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 116.063543,
+        "mandelbrot.carbon.o": 88,
+        "mandelbrot_bench": 24
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 117.121728,
+        "mandelbrot.carbon.o": 89,
+        "mandelbrot_bench": 26
+      },
+      "baseline": {
+        "wall_ms": 132.06804,
+        "mandelbrot.carbon.o": 99,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 115.466303,
+        "mandelbrot.carbon.o": 87,
+        "mandelbrot_bench": 26
+      },
+      "baseline": {
+        "wall_ms": 129.074749,
+        "mandelbrot.carbon.o": 98,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 134.570797,
+        "mandelbrot.carbon.o": 102,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 119.914945,
+        "mandelbrot.carbon.o": 91,
+        "mandelbrot_bench": 27
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 130.209536,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 31
+      },
+      "candidate": {
+        "wall_ms": 117.593915,
+        "mandelbrot.carbon.o": 90,
+        "mandelbrot_bench": 26
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 130.629056,
+        "mandelbrot.carbon.o": 98,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 124.147626,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 128.08125,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 28
+      },
+      "candidate": {
+        "wall_ms": 116.404029,
+        "mandelbrot.carbon.o": 89,
+        "mandelbrot_bench": 26
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 123.693875,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 27
+      },
+      "candidate": {
+        "wall_ms": 110.2244,
+        "mandelbrot.carbon.o": 83,
+        "mandelbrot_bench": 25
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 135.267837,
+        "mandelbrot.carbon.o": 109,
+        "mandelbrot_bench": 24
+      },
+      "candidate": {
+        "wall_ms": 119.441822,
+        "mandelbrot.carbon.o": 91,
+        "mandelbrot_bench": 26
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 132.382477,
+        "mandelbrot.carbon.o": 100,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 117.495638,
+        "mandelbrot.carbon.o": 89,
+        "mandelbrot_bench": 26
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 127.335667,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 28
+      },
+      "candidate": {
+        "wall_ms": 115.440843,
+        "mandelbrot.carbon.o": 88,
+        "mandelbrot_bench": 25
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 114.849199,
+        "mandelbrot.carbon.o": 87,
+        "mandelbrot_bench": 26
+      },
+      "baseline": {
+        "wall_ms": 130.166367,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 125.179403,
+        "mandelbrot.carbon.o": 96,
+        "mandelbrot_bench": 27
+      },
+      "candidate": {
+        "wall_ms": 113.336822,
+        "mandelbrot.carbon.o": 87,
+        "mandelbrot_bench": 25
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 122.965235,
+        "mandelbrot.carbon.o": 92,
+        "mandelbrot_bench": 29
+      },
+      "candidate": {
+        "wall_ms": 112.461109,
+        "mandelbrot.carbon.o": 85,
+        "mandelbrot_bench": 25
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 112.852027,
+        "mandelbrot.carbon.o": 85,
+        "mandelbrot_bench": 25
+      },
+      "baseline": {
+        "wall_ms": 120.228025,
+        "mandelbrot.carbon.o": 90,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 122.729771,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 27
+      },
+      "candidate": {
+        "wall_ms": 111.058571,
+        "mandelbrot.carbon.o": 84,
+        "mandelbrot_bench": 26
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 121.452732,
+        "mandelbrot.carbon.o": 91,
+        "mandelbrot_bench": 28
+      },
+      "candidate": {
+        "wall_ms": 131.710965,
+        "mandelbrot.carbon.o": 104,
+        "mandelbrot_bench": 25
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 125.49185,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 29
+      },
+      "candidate": {
+        "wall_ms": 115.170478,
+        "mandelbrot.carbon.o": 88,
+        "mandelbrot_bench": 25
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 122.418799,
+        "mandelbrot.carbon.o": 91,
+        "mandelbrot_bench": 29
+      },
+      "candidate": {
+        "wall_ms": 112.873613,
+        "mandelbrot.carbon.o": 85,
+        "mandelbrot_bench": 26
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 127.095179,
+        "mandelbrot.carbon.o": 95,
+        "mandelbrot_bench": 29
+      },
+      "candidate": {
+        "wall_ms": 112.961869,
+        "mandelbrot.carbon.o": 87,
+        "mandelbrot_bench": 24
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 128.373426,
+        "mandelbrot.carbon.o": 96,
+        "mandelbrot_bench": 31
+      },
+      "candidate": {
+        "wall_ms": 123.456327,
+        "mandelbrot.carbon.o": 95,
+        "mandelbrot_bench": 26
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 117.058975,
+        "mandelbrot.carbon.o": 88,
+        "mandelbrot_bench": 27
+      },
+      "baseline": {
+        "wall_ms": 126.914324,
+        "mandelbrot.carbon.o": 96,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 113.322222,
+        "mandelbrot.carbon.o": 87,
+        "mandelbrot_bench": 24
+      },
+      "baseline": {
+        "wall_ms": 127.743043,
+        "mandelbrot.carbon.o": 95,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 114.345799,
+        "mandelbrot.carbon.o": 86,
+        "mandelbrot_bench": 26
+      },
+      "baseline": {
+        "wall_ms": 123.643124,
+        "mandelbrot.carbon.o": 93,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "wall_ms": 119.304171,
+        "mandelbrot.carbon.o": 89,
+        "mandelbrot_bench": 28
+      },
+      "candidate": {
+        "wall_ms": 112.361187,
+        "mandelbrot.carbon.o": 84,
+        "mandelbrot_bench": 26
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "wall_ms": 131.153981,
+        "mandelbrot.carbon.o": 105,
+        "mandelbrot_bench": 24
+      },
+      "baseline": {
+        "wall_ms": 118.845776,
+        "mandelbrot.carbon.o": 90,
+        "mandelbrot_bench": 27
+      }
+    }
+  ],
+  "prelude": [
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 50433824.33359512,
+          "cpu_time": 52434633.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 50175716.66697525,
+          "cpu_time": 52168866.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 52966000.33337503,
+          "cpu_time": 55069799.99999998,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 53859846.66645527,
+          "cpu_time": 55999033.333333336,
+          "time_unit": "ns"
+        }
+      },
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 51793298.999958396,
+          "cpu_time": 53844400.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 50268709.66685238,
+          "cpu_time": 52263000.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 58165342.99992782,
+          "cpu_time": 55259466.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 53332424.66682956,
+          "cpu_time": 55450733.33333331,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 51464936.33340773,
+          "cpu_time": 53509200.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 51045936.33344242,
+          "cpu_time": 53071233.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 53465155.99982619,
+          "cpu_time": 55588866.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 54458899.000261836,
+          "cpu_time": 56621866.66666669,
+          "time_unit": "ns"
+        }
+      },
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 50705839.99986411,
+          "cpu_time": 52716500.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 50595435.333283,
+          "cpu_time": 52604966.66666666,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 51932117.00013005,
+          "cpu_time": 53955833.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 54896331.66689601,
+          "cpu_time": 57072399.99999999,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 50550822.00002896,
+          "cpu_time": 52627333.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 49789678.66615373,
+          "cpu_time": 52109433.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 51651823.33318323,
+          "cpu_time": 54058133.33333335,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 50611273.99979644,
+          "cpu_time": 52969333.33333335,
+          "time_unit": "ns"
+        }
+      },
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 45664846.333238535,
+          "cpu_time": 47780500.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 49427574.666575916,
+          "cpu_time": 51730633.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 49606605.333489515,
+          "cpu_time": 51917766.66666666,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 47210707.333457924,
+          "cpu_time": 49410366.66666669,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 47555194.333350904,
+          "cpu_time": 49768066.66666668,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 48000405.66685008,
+          "cpu_time": 50236900.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 48171922.00001349,
+          "cpu_time": 49430666.66666668,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 46784281.33350584,
+          "cpu_time": 48964233.333333336,
+          "time_unit": "ns"
+        }
+      },
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 45751642.33331937,
+          "cpu_time": 47883333.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 46675702.333838366,
+          "cpu_time": 48846800.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 50878311.66626226,
+          "cpu_time": 53248800.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 47529077.66669523,
+          "cpu_time": 49743466.666666664,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 50887246.99999148,
+          "cpu_time": 53258100.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 49231016.99993519,
+          "cpu_time": 51524800.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 50443541.33315209,
+          "cpu_time": 52783666.66666668,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 50546476.33369314,
+          "cpu_time": 52901766.66666669,
+          "time_unit": "ns"
+        }
+      },
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 48650126.666567914,
+          "cpu_time": 50913566.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 50351405.33315522,
+          "cpu_time": 52697533.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 52066209.667221606,
+          "cpu_time": 54489200.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 51052852.66654391,
+          "cpu_time": 53431600.00000002,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 50018656.33372897,
+          "cpu_time": 52337933.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 47829853.66667465,
+          "cpu_time": 50058433.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 53542854.33350015,
+          "cpu_time": 56037800.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 52438412.99973913,
+          "cpu_time": 54873666.666666634,
+          "time_unit": "ns"
+        }
+      },
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 51322724.66653376,
+          "cpu_time": 53709266.66666668,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 50887930.00019602,
+          "cpu_time": 53259000.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 53586486.66697264,
+          "cpu_time": 56082999.99999999,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 53064731.999863096,
+          "cpu_time": 55536999.99999998,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 50734313.9997829,
+          "cpu_time": 53087366.66666668,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 52364918.33359954,
+          "cpu_time": 54805100.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 53881391.00008023,
+          "cpu_time": 56392033.33333335,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 55585052.33299608,
+          "cpu_time": 58174400.00000003,
+          "time_unit": "ns"
+        }
+      },
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 50613790.99970508,
+          "cpu_time": 52964133.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 49723796.99999389,
+          "cpu_time": 52040433.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 51693617.66638758,
+          "cpu_time": 54102066.66666669,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 53202812.33313533,
+          "cpu_time": 55738833.333333366,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 47223981.6669268,
+          "cpu_time": 49465133.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 46295832.33327139,
+          "cpu_time": 48494100.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 51726977.333601095,
+          "cpu_time": 54194866.66666668,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 53257144.66683469,
+          "cpu_time": 55797266.66666666,
+          "time_unit": "ns"
+        }
+      },
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 50261247.666639976,
+          "cpu_time": 52659200.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 50790677.0005017,
+          "cpu_time": 53214200.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 53310840.33362761,
+          "cpu_time": 55851300.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 52418875.66626247,
+          "cpu_time": 54919266.66666665,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 48523497.999970764,
+          "cpu_time": 50838266.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 48822800.6670397,
+          "cpu_time": 51151999.99999999,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 49650563.66684925,
+          "cpu_time": 52019400.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 48143377.99992549,
+          "cpu_time": 50440100.00000002,
+          "time_unit": "ns"
+        }
+      },
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 47272055.33345113,
+          "cpu_time": 49523800.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 45667953.9996306,
+          "cpu_time": 47846500.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 48719510.00010692,
+          "cpu_time": 51043900.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 49402809.66669282,
+          "cpu_time": 51759700.0,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 47340697.66648948,
+          "cpu_time": 49599200.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 51465462.99996165,
+          "cpu_time": 53921000.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 51687567.0000445,
+          "cpu_time": 54153433.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 53339066.33313745,
+          "cpu_time": 55884066.66666668,
+          "time_unit": "ns"
+        }
+      },
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 47134811.333307885,
+          "cpu_time": 49361933.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 48267759.33361205,
+          "cpu_time": 50570433.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 50856322.99960708,
+          "cpu_time": 53278733.33333332,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 48186042.33332735,
+          "cpu_time": 50484833.33333335,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 46685840.66651723,
+          "cpu_time": 48909966.66666668,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 45860217.66651053,
+          "cpu_time": 48047966.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 49825732.66655284,
+          "cpu_time": 52202633.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 49015503.33306659,
+          "cpu_time": 51353633.33333335,
+          "time_unit": "ns"
+        }
+      },
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 47426316.99991762,
+          "cpu_time": 49688666.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 46342688.333121866,
+          "cpu_time": 48553466.66666668,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 47461561.000091024,
+          "cpu_time": 49723600.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 47606537.33319486,
+          "cpu_time": 49877733.33333334,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 45562585.3331488,
+          "cpu_time": 47736066.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 44803166.66619425,
+          "cpu_time": 46940600.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 47619061.66701617,
+          "cpu_time": 49890766.66666666,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 46420523.66640807,
+          "cpu_time": 48635066.66666669,
+          "time_unit": "ns"
+        }
+      },
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 45523962.66626602,
+          "cpu_time": 47685433.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 46520371.66670197,
+          "cpu_time": 48739633.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 47842394.6666832,
+          "cpu_time": 50047166.66666666,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 50409497.999983914,
+          "cpu_time": 52404000.00000001,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 47761949.999767244,
+          "cpu_time": 49651866.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 46413736.999966204,
+          "cpu_time": 48250266.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 48463341.333748154,
+          "cpu_time": 50380899.99999999,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 47152788.66691127,
+          "cpu_time": 49018600.00000002,
+          "time_unit": "ns"
+        }
+      },
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 49807562.66680449,
+          "cpu_time": 51775633.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 46636632.666680574,
+          "cpu_time": 48481933.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 49418448.999858804,
+          "cpu_time": 50325600.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 49613851.66643595,
+          "cpu_time": 51576966.666666664,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 46755910.33386203,
+          "cpu_time": 48606133.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 47600269.333391525,
+          "cpu_time": 49483733.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 48441001.666409045,
+          "cpu_time": 50357633.33333335,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 47678276.999552816,
+          "cpu_time": 49564866.666666664,
+          "time_unit": "ns"
+        }
+      },
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 45937558.99986718,
+          "cpu_time": 47755333.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 45456011.000472546,
+          "cpu_time": 47254666.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 48139426.66684549,
+          "cpu_time": 50044133.33333331,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 47682132.667129435,
+          "cpu_time": 49568866.666666634,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 48399323.66667199,
+          "cpu_time": 50312200.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 46216434.66634851,
+          "cpu_time": 48045033.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 50376354.33351776,
+          "cpu_time": 51310233.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 48933090.333472736,
+          "cpu_time": 50869266.66666666,
+          "time_unit": "ns"
+        }
+      },
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 50012420.33298088,
+          "cpu_time": 51991266.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 52359037.33349308,
+          "cpu_time": 54409633.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 52415377.3336972,
+          "cpu_time": 54488866.66666669,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 51981591.33336351,
+          "cpu_time": 54038233.33333335,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 49684815.66659951,
+          "cpu_time": 51647800.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 49307960.33295337,
+          "cpu_time": 51259033.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 52456705.3331945,
+          "cpu_time": 54532166.66666668,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 51470472.00019491,
+          "cpu_time": 53506933.333333306,
+          "time_unit": "ns"
+        }
+      },
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 49196041.33344061,
+          "cpu_time": 51142700.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 51097012.33353311,
+          "cpu_time": 51982733.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 51976360.66623091,
+          "cpu_time": 54030466.66666669,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 52181867.66675595,
+          "cpu_time": 54246600.0,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 49665199.99955684,
+          "cpu_time": 51630266.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 49799919.66683883,
+          "cpu_time": 51766033.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 51563455.666837394,
+          "cpu_time": 53603400.00000002,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 51307009.99992162,
+          "cpu_time": 53333333.33333334,
+          "time_unit": "ns"
+        }
+      },
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 48795441.99987625,
+          "cpu_time": 50726266.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 49427074.33292526,
+          "cpu_time": 51382700.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 51321412.332981706,
+          "cpu_time": 53217166.66666669,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 51038184.3335684,
+          "cpu_time": 52923399.99999999,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 49540818.6664766,
+          "cpu_time": 51370700.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 52737957.99985237,
+          "cpu_time": 53478266.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 51808527.33307499,
+          "cpu_time": 53722400.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 51898436.33343116,
+          "cpu_time": 53815466.666666694,
+          "time_unit": "ns"
+        }
+      },
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 49938752.00004065,
+          "cpu_time": 51783466.66666668,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 49885032.33350154,
+          "cpu_time": 51723500.0,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 51967586.000197716,
+          "cpu_time": 53887200.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 51532963.00037861,
+          "cpu_time": 53436433.333333336,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 49783957.33329914,
+          "cpu_time": 51622933.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 49614644.3329053,
+          "cpu_time": 51444300.00000002,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 51061108.66654489,
+          "cpu_time": 52947133.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 50919885.66709915,
+          "cpu_time": 52800866.66666665,
+          "time_unit": "ns"
+        }
+      },
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 50154608.66646511,
+          "cpu_time": 52007200.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 52001141.00019467,
+          "cpu_time": 52865133.33333335,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 52983122.33329246,
+          "cpu_time": 54917600.00000001,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 53777850.66654421,
+          "cpu_time": 55764533.33333334,
+          "time_unit": "ns"
+        }
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "candidate": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 50242829.333001286,
+          "cpu_time": 52091166.666666664,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 50642132.33345071,
+          "cpu_time": 52512733.33333334,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 51963286.00019721,
+          "cpu_time": 53879233.33333335,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 51346491.666360326,
+          "cpu_time": 53243066.66666668,
+          "time_unit": "ns"
+        }
+      },
+      "baseline": {
+        "BM_PreludeCompile/Nothing": {
+          "iterations": 3,
+          "real_time": 49718373.33323493,
+          "cpu_time": 51550966.66666666,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/SingleType": {
+          "iterations": 3,
+          "real_time": 49812801.000371106,
+          "cpu_time": 51652833.333333336,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/ManyTypesManyImpls": {
+          "iterations": 3,
+          "real_time": 52526790.33340731,
+          "cpu_time": 54466666.66666669,
+          "time_unit": "ns"
+        },
+        "BM_PreludeCompile/NonTrivialAmount": {
+          "iterations": 3,
+          "real_time": 52119926.33303452,
+          "cpu_time": 54042799.99999998,
+          "time_unit": "ns"
+        }
+      }
+    }
+  ],
+  "callgrind": {
+    "baseline": {
+      "instructions": 407657301,
+      "import_calls_from_candidate_lookup": 4547,
+      "constant_store_resize_calls": 102494
+    },
+    "candidate": {
+      "instructions": 392175526,
+      "import_calls_from_candidate_lookup": 4547,
+      "constant_store_resize_calls": 102494
+    }
+  },
+  "correctness": {
+    "baseline": {
+      "object_sha256": "e874ac078e6987a329f2f9cc4ba40f96e72b9403976972d03ba50d2236219dc0",
+      "ctest": [
+        "known_checksums_tile",
+        "known_checksums_row"
+      ]
+    },
+    "candidate": {
+      "object_sha256": "e874ac078e6987a329f2f9cc4ba40f96e72b9403976972d03ba50d2236219dc0",
+      "ctest": [
+        "known_checksums_tile",
+        "known_checksums_row"
+      ]
+    }
+  }
+}

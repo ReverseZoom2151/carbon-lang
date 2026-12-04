@@ -2,6 +2,12 @@
 
 Research and local checks from December 4, 2026. The runtime target is a repeatable reduction in time to compute all four Mandelbrot checksums on one core. Build latency is the time from invoking Ninja until the executable is ready.
 
+## Compiler and interop follow-ups
+
+- Appending known constants directly saved a paired median of 2.24 ms on a kernel rebuild with the same linker. The optimized compiler produced the same kernel object, and the longer in-process check also got faster. [Measurements and patch](benchmark/latency/prelude/append/README.md) · [Cross-package checks](benchmark/latency/prelude/equivalence/README.md)
+- A change to a Carbon library now triggers the affected C++ caller in Ninja and GNU Make. The tests cover default arguments, record layout, and paths with spaces and a literal `#`. [Driver fix](driver/cpp-host-dependencies/README.md) · [GNU Make reproduction](driver/cpp-host-make/README.md)
+- On baseline x86-64, switching off Clang's SLP vectorizer cut two-pixel C++ kernel time by roughly a quarter. Moving the finishing loop into the Carbon caller also changed the generated instructions and timing. [Controlled experiments on two x86 targets](benchmark/latency/pixels/codegen/README.md)
+
 ## What the measurements narrow down
 
 The existing paired benchmark found a 4.25 ms runtime gap with four callbacks and 4.11 ms with 1,478. Changing the callback frequency produced a median change of −0.26 ms in the gap, with individual changes from −5.40 to +5.46 ms. This gives little reason to prioritize callback dispatch on this particular workload. The clean-build gap was 115.25 ms. [Benchmark and methodology](benchmark/README.md)

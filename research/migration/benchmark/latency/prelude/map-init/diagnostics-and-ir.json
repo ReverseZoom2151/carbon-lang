@@ -1,0 +1,15 @@
+{
+  "valid_exit_code": 42,
+  "ir_bytes": 4725,
+  "ir_sha256": "89d0684226b7f2b053e1c8555cd10fee4b3308d59107fd31ff36ec7865fa644b",
+  "diagnostics": {
+    "bad_argument": {
+      "sha256": "5e27bd666d7ae0acf4ac49418aecc3dadf2e4c2b19796b5c50461d1ebe1879be",
+      "text": "       ╭─┤ main.carbon:18:27\n->  18 │   return Left(13) + Right(false);\n       ·                           ┳━━━━\n       ·                           ┗━━┫ error: cannot implicitly convert expression of\n       ·                              ┃        type `bool` to `i32`\n       ┆\n       ├─┤ right.carbon:3:10\n     3 │ fn Right(x: i32) -> i32 { return Identity(x) * 2; }\n       ·          ───┬──\n       ·             ╰──┤ initializing function parameter\n       ╰────\n"
+    },
+    "missing_impl": {
+      "sha256": "94db31670ed97f85c6467865dacd51217f3ca4e215afd0603a9072d62f386bb3",
+      "text": "       ╭─┤ main.carbon:7:43\n->   7 │   return x.(Measures.Score(i32).Read)() + x.(Measures.Score(i64).Read)()\n       ·                                           ┳━━━━━━━━━━━━━━━━━━━━━━━━━━━\n       ·                                           ┗━━┫ error: cannot access member of\n       ·                                              ┃        interface\n       ·                                              ┃        `Measures.Score(i64)` in\n       ·                                              ┃        type `Measures.Item` that\n       ·                                              ┃        does not implement that\n       ·                                              ┃        interface\n       ╰────\n"
+    }
+  }
+}

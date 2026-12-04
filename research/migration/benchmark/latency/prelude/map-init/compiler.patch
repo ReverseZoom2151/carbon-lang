@@ -1,0 +1,30 @@
+diff --git a/common/map.h b/common/map.h
+index 82c7758ea..8af15fb25 100644
+--- a/common/map.h
++++ b/common/map.h
+@@ -396,7 +396,9 @@ class Map : public RawHashtable::TableImpl<
+   using KeyT = BaseT::KeyT;
+   using ValueT = BaseT::ValueT;
+ 
+-  Map() = default;
++  // A user-provided constructor prevents value-initialization from zeroing
++  // all the inline slots. The base initializes the occupancy metadata.
++  Map() : ImplT() {}
+   Map(const Map& arg) = default;
+   Map(Map&& arg) noexcept = default;
+   auto operator=(const Map& arg) -> Map& = default;
+diff --git a/common/set.h b/common/set.h
+index f10379bf4..3bc012aba 100644
+--- a/common/set.h
++++ b/common/set.h
+@@ -305,7 +305,9 @@ class Set : public RawHashtable::TableImpl<SetBase<InputKeyT, InputKeyContextT>,
+  public:
+   using KeyT = BaseT::KeyT;
+ 
+-  Set() = default;
++  // A user-provided constructor prevents value-initialization from zeroing
++  // all the inline slots. The base initializes the occupancy metadata.
++  Set() : ImplT() {}
+   Set(const Set& arg) = default;
+   Set(Set&& arg) noexcept = default;
+   auto operator=(const Set& arg) -> Set& = default;
