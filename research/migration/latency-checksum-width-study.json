@@ -72,12 +72,7 @@
   },
   "trials": [
     {
-      "order": [
-        "cpp_wide",
-        "mixed_wide",
-        "mixed_original",
-        "cpp_original"
-      ],
+      "order": ["cpp_wide", "mixed_wide", "mixed_original", "cpp_original"],
       "ns": {
         "cpp_wide": 85681342,
         "mixed_wide": 89827236,
@@ -86,12 +81,7 @@
       }
     },
     {
-      "order": [
-        "cpp_original",
-        "mixed_original",
-        "mixed_wide",
-        "cpp_wide"
-      ],
+      "order": ["cpp_original", "mixed_original", "mixed_wide", "cpp_wide"],
       "ns": {
         "cpp_original": 85737586,
         "mixed_original": 89590150,
@@ -100,12 +90,7 @@
       }
     },
     {
-      "order": [
-        "mixed_wide",
-        "cpp_original",
-        "cpp_wide",
-        "mixed_original"
-      ],
+      "order": ["mixed_wide", "cpp_original", "cpp_wide", "mixed_original"],
       "ns": {
         "mixed_wide": 90176826,
         "cpp_original": 85820701,
@@ -114,12 +99,7 @@
       }
     },
     {
-      "order": [
-        "mixed_original",
-        "cpp_wide",
-        "cpp_original",
-        "mixed_wide"
-      ],
+      "order": ["mixed_original", "cpp_wide", "cpp_original", "mixed_wide"],
       "ns": {
         "mixed_original": 89952621,
         "cpp_wide": 89168820,
@@ -128,12 +108,7 @@
       }
     },
     {
-      "order": [
-        "mixed_wide",
-        "cpp_original",
-        "cpp_wide",
-        "mixed_original"
-      ],
+      "order": ["mixed_wide", "cpp_original", "cpp_wide", "mixed_original"],
       "ns": {
         "mixed_wide": 93469103,
         "cpp_original": 89180989,
@@ -142,12 +117,7 @@
       }
     },
     {
-      "order": [
-        "cpp_original",
-        "mixed_original",
-        "mixed_wide",
-        "cpp_wide"
-      ],
+      "order": ["cpp_original", "mixed_original", "mixed_wide", "cpp_wide"],
       "ns": {
         "cpp_original": 89032157,
         "mixed_original": 93106363,
@@ -156,12 +126,7 @@
       }
     },
     {
-      "order": [
-        "mixed_original",
-        "cpp_wide",
-        "cpp_original",
-        "mixed_wide"
-      ],
+      "order": ["mixed_original", "cpp_wide", "cpp_original", "mixed_wide"],
       "ns": {
         "mixed_original": 93115761,
         "cpp_wide": 89020261,
@@ -170,12 +135,7 @@
       }
     },
     {
-      "order": [
-        "cpp_wide",
-        "mixed_wide",
-        "mixed_original",
-        "cpp_original"
-      ],
+      "order": ["cpp_wide", "mixed_wide", "mixed_original", "cpp_original"],
       "ns": {
         "cpp_wide": 89065411,
         "mixed_wide": 93399023,
@@ -184,12 +144,7 @@
       }
     },
     {
-      "order": [
-        "mixed_wide",
-        "cpp_original",
-        "cpp_wide",
-        "mixed_original"
-      ],
+      "order": ["mixed_wide", "cpp_original", "cpp_wide", "mixed_original"],
       "ns": {
         "mixed_wide": 93339176,
         "cpp_original": 89109527,
@@ -198,12 +153,7 @@
       }
     },
     {
-      "order": [
-        "mixed_original",
-        "cpp_wide",
-        "cpp_original",
-        "mixed_wide"
-      ],
+      "order": ["mixed_original", "cpp_wide", "cpp_original", "mixed_wide"],
       "ns": {
         "mixed_original": 93053844,
         "cpp_wide": 89247042,
@@ -212,12 +162,7 @@
       }
     },
     {
-      "order": [
-        "cpp_original",
-        "mixed_original",
-        "mixed_wide",
-        "cpp_wide"
-      ],
+      "order": ["cpp_original", "mixed_original", "mixed_wide", "cpp_wide"],
       "ns": {
         "cpp_original": 89173809,
         "mixed_original": 93176803,
@@ -226,12 +171,7 @@
       }
     },
     {
-      "order": [
-        "cpp_wide",
-        "mixed_wide",
-        "mixed_original",
-        "cpp_original"
-      ],
+      "order": ["cpp_wide", "mixed_wide", "mixed_original", "cpp_original"],
       "ns": {
         "cpp_wide": 89224376,
         "mixed_wide": 93618431,
@@ -240,12 +180,7 @@
       }
     },
     {
-      "order": [
-        "cpp_original",
-        "mixed_original",
-        "mixed_wide",
-        "cpp_wide"
-      ],
+      "order": ["cpp_original", "mixed_original", "mixed_wide", "cpp_wide"],
       "ns": {
         "cpp_original": 89397577,
         "mixed_original": 93341583,
@@ -254,12 +189,7 @@
       }
     },
     {
-      "order": [
-        "mixed_original",
-        "cpp_wide",
-        "cpp_original",
-        "mixed_wide"
-      ],
+      "order": ["mixed_original", "cpp_wide", "cpp_original", "mixed_wide"],
       "ns": {
         "mixed_original": 92879534,
         "cpp_wide": 89101632,
@@ -268,12 +198,7 @@
       }
     },
     {
-      "order": [
-        "mixed_wide",
-        "cpp_original",
-        "cpp_wide",
-        "mixed_original"
-      ],
+      "order": ["mixed_wide", "cpp_original", "cpp_wide", "mixed_original"],
       "ns": {
         "mixed_wide": 89701196,
         "cpp_original": 85513620,
@@ -282,12 +207,7 @@
       }
     },
     {
-      "order": [
-        "cpp_wide",
-        "mixed_wide",
-        "mixed_original",
-        "cpp_original"
-      ],
+      "order": ["cpp_wide", "mixed_wide", "mixed_original", "cpp_original"],
       "ns": {
         "cpp_wide": 87718157,
         "mixed_wide": 93021843,
@@ -296,12 +216,7 @@
       }
     },
     {
-      "order": [
-        "mixed_original",
-        "cpp_wide",
-        "cpp_original",
-        "mixed_wide"
-      ],
+      "order": ["mixed_original", "cpp_wide", "cpp_original", "mixed_wide"],
       "ns": {
         "mixed_original": 93113380,
         "cpp_wide": 89218809,
@@ -310,12 +225,7 @@
       }
     },
     {
-      "order": [
-        "mixed_wide",
-        "cpp_original",
-        "cpp_wide",
-        "mixed_original"
-      ],
+      "order": ["mixed_wide", "cpp_original", "cpp_wide", "mixed_original"],
       "ns": {
         "mixed_wide": 93500219,
         "cpp_original": 89230232,
@@ -324,12 +234,7 @@
       }
     },
     {
-      "order": [
-        "cpp_original",
-        "mixed_original",
-        "mixed_wide",
-        "cpp_wide"
-      ],
+      "order": ["cpp_original", "mixed_original", "mixed_wide", "cpp_wide"],
       "ns": {
         "cpp_original": 89382484,
         "mixed_original": 93453029,
@@ -338,12 +243,7 @@
       }
     },
     {
-      "order": [
-        "cpp_wide",
-        "mixed_wide",
-        "mixed_original",
-        "cpp_original"
-      ],
+      "order": ["cpp_wide", "mixed_wide", "mixed_original", "cpp_original"],
       "ns": {
         "cpp_wide": 89209731,
         "mixed_wide": 93399857,
@@ -352,12 +252,7 @@
       }
     },
     {
-      "order": [
-        "mixed_wide",
-        "cpp_original",
-        "cpp_wide",
-        "mixed_original"
-      ],
+      "order": ["mixed_wide", "cpp_original", "cpp_wide", "mixed_original"],
       "ns": {
         "mixed_wide": 93344269,
         "cpp_original": 89331657,
@@ -366,12 +261,7 @@
       }
     },
     {
-      "order": [
-        "mixed_original",
-        "cpp_wide",
-        "cpp_original",
-        "mixed_wide"
-      ],
+      "order": ["mixed_original", "cpp_wide", "cpp_original", "mixed_wide"],
       "ns": {
         "mixed_original": 93510211,
         "cpp_wide": 89213527,
@@ -380,12 +270,7 @@
       }
     },
     {
-      "order": [
-        "cpp_wide",
-        "mixed_wide",
-        "mixed_original",
-        "cpp_original"
-      ],
+      "order": ["cpp_wide", "mixed_wide", "mixed_original", "cpp_original"],
       "ns": {
         "cpp_wide": 89188081,
         "mixed_wide": 93617474,
@@ -394,12 +279,7 @@
       }
     },
     {
-      "order": [
-        "cpp_original",
-        "mixed_original",
-        "mixed_wide",
-        "cpp_wide"
-      ],
+      "order": ["cpp_original", "mixed_original", "mixed_wide", "cpp_wide"],
       "ns": {
         "cpp_original": 89206978,
         "mixed_original": 93292819,
@@ -408,12 +288,7 @@
       }
     },
     {
-      "order": [
-        "cpp_wide",
-        "mixed_wide",
-        "mixed_original",
-        "cpp_original"
-      ],
+      "order": ["cpp_wide", "mixed_wide", "mixed_original", "cpp_original"],
       "ns": {
         "cpp_wide": 89373319,
         "mixed_wide": 93781163,
@@ -422,12 +297,7 @@
       }
     },
     {
-      "order": [
-        "cpp_original",
-        "mixed_original",
-        "mixed_wide",
-        "cpp_wide"
-      ],
+      "order": ["cpp_original", "mixed_original", "mixed_wide", "cpp_wide"],
       "ns": {
         "cpp_original": 89229901,
         "mixed_original": 93132332,
@@ -436,12 +306,7 @@
       }
     },
     {
-      "order": [
-        "mixed_wide",
-        "cpp_original",
-        "cpp_wide",
-        "mixed_original"
-      ],
+      "order": ["mixed_wide", "cpp_original", "cpp_wide", "mixed_original"],
       "ns": {
         "mixed_wide": 93441880,
         "cpp_original": 89559226,
@@ -450,12 +315,7 @@
       }
     },
     {
-      "order": [
-        "mixed_original",
-        "cpp_wide",
-        "cpp_original",
-        "mixed_wide"
-      ],
+      "order": ["mixed_original", "cpp_wide", "cpp_original", "mixed_wide"],
       "ns": {
         "mixed_original": 93217139,
         "cpp_wide": 89300025,
@@ -464,12 +324,7 @@
       }
     },
     {
-      "order": [
-        "cpp_wide",
-        "mixed_wide",
-        "mixed_original",
-        "cpp_original"
-      ],
+      "order": ["cpp_wide", "mixed_wide", "mixed_original", "cpp_original"],
       "ns": {
         "cpp_wide": 89529852,
         "mixed_wide": 93671300,
@@ -478,12 +333,7 @@
       }
     },
     {
-      "order": [
-        "cpp_original",
-        "mixed_original",
-        "mixed_wide",
-        "cpp_wide"
-      ],
+      "order": ["cpp_original", "mixed_original", "mixed_wide", "cpp_wide"],
       "ns": {
         "cpp_original": 90030150,
         "mixed_original": 93217013,
@@ -492,12 +342,7 @@
       }
     },
     {
-      "order": [
-        "mixed_wide",
-        "cpp_original",
-        "cpp_wide",
-        "mixed_original"
-      ],
+      "order": ["mixed_wide", "cpp_original", "cpp_wide", "mixed_original"],
       "ns": {
         "mixed_wide": 93542718,
         "cpp_original": 89065341,
@@ -506,12 +351,7 @@
       }
     },
     {
-      "order": [
-        "mixed_original",
-        "cpp_wide",
-        "cpp_original",
-        "mixed_wide"
-      ],
+      "order": ["mixed_original", "cpp_wide", "cpp_original", "mixed_wide"],
       "ns": {
         "mixed_original": 93162135,
         "cpp_wide": 89189057,
@@ -530,13 +370,7 @@
   "tools": {
     "carbon": "Carbon Language toolchain version: 0.0.0-0.nightly.2026.12.03+94e8bc6",
     "clang": "clang version 24.0.0git",
-    "cpp_flags": [
-      "-std=c++17",
-      "-DNDEBUG",
-      "-O3"
-    ],
-    "carbon_flags": [
-      "--optimize=speed"
-    ]
+    "cpp_flags": ["-std=c++17", "-DNDEBUG", "-O3"],
+    "carbon_flags": ["--optimize=speed"]
   }
 }

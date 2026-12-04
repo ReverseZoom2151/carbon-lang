@@ -1,0 +1,10 @@
+none expanded passed
+none packed-pointer passed
+none parallel-aggregate-layout-runtime passed
+none issue8148-aggregate-runtime passed
+none shared-layout passed
+speed expanded passed
+speed packed-pointer passed
+speed parallel-aggregate-layout-runtime passed
+speed issue8148-aggregate-runtime passed
+speed shared-layout passed

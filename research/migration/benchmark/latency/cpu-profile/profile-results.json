@@ -7,18 +7,8 @@
   "cpu": 12,
   "thread_siblings": "12-13",
   "sample_options": {
-    "cycles": [
-      "-e",
-      "cycles:u",
-      "-c",
-      "400009"
-    ],
-    "clock": [
-      "-e",
-      "cpu-clock:u",
-      "-F",
-      "1997"
-    ]
+    "cycles": ["-e", "cycles:u", "-c", "400009"],
+    "clock": ["-e", "cpu-clock:u", "-F", "1997"]
   },
   "sources_sha256": {
     "CMakeLists.txt": "91a1767e03d093608a35e4b777aeb8917a144c8ac448da5f4cb35ab2f525683d",
@@ -1706,10 +1696,7 @@
     {
       "pair": 1,
       "mode": "cycles",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 91704646,
@@ -1745,10 +1732,7 @@
     {
       "pair": 1,
       "mode": "clock",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 91880176,
@@ -1774,10 +1758,7 @@
     {
       "pair": 1,
       "mode": "stat",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "kernel_elapsed_ns": 90564054,
         "process_counters": {
@@ -1800,10 +1781,7 @@
     {
       "pair": 2,
       "mode": "cycles",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 99394407,
@@ -1833,10 +1811,7 @@
     {
       "pair": 2,
       "mode": "clock",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 95433383,
@@ -1860,10 +1835,7 @@
     {
       "pair": 2,
       "mode": "stat",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "kernel_elapsed_ns": 94725402,
         "process_counters": {
@@ -1886,10 +1858,7 @@
     {
       "pair": 3,
       "mode": "cycles",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 93446978,
@@ -1919,10 +1888,7 @@
     {
       "pair": 3,
       "mode": "clock",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 91606235,
@@ -1947,10 +1913,7 @@
     {
       "pair": 3,
       "mode": "stat",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "kernel_elapsed_ns": 90237609,
         "process_counters": {
@@ -1973,10 +1936,7 @@
     {
       "pair": 4,
       "mode": "cycles",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 95258831,
@@ -2007,10 +1967,7 @@
     {
       "pair": 4,
       "mode": "clock",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 95540968,
@@ -2034,10 +1991,7 @@
     {
       "pair": 4,
       "mode": "stat",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "kernel_elapsed_ns": 95062231,
         "process_counters": {
@@ -2060,10 +2014,7 @@
     {
       "pair": 5,
       "mode": "cycles",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 94939272,
@@ -2097,10 +2048,7 @@
     {
       "pair": 5,
       "mode": "clock",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 90400009,
@@ -2125,10 +2073,7 @@
     {
       "pair": 5,
       "mode": "stat",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "kernel_elapsed_ns": 91122597,
         "process_counters": {
@@ -2151,10 +2096,7 @@
     {
       "pair": 6,
       "mode": "cycles",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 99588662,
@@ -2186,10 +2128,7 @@
     {
       "pair": 6,
       "mode": "clock",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 95660684,
@@ -2218,10 +2157,7 @@
     {
       "pair": 6,
       "mode": "stat",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "kernel_elapsed_ns": 94462616,
         "process_counters": {
@@ -2244,10 +2180,7 @@
     {
       "pair": 7,
       "mode": "cycles",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 92927853,
@@ -2282,10 +2215,7 @@
     {
       "pair": 7,
       "mode": "clock",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 90753976,
@@ -2314,10 +2244,7 @@
     {
       "pair": 7,
       "mode": "stat",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "kernel_elapsed_ns": 90798779,
         "process_counters": {
@@ -2340,10 +2267,7 @@
     {
       "pair": 8,
       "mode": "cycles",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 99277708,
@@ -2375,10 +2299,7 @@
     {
       "pair": 8,
       "mode": "clock",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 95586815,
@@ -2403,10 +2324,7 @@
     {
       "pair": 8,
       "mode": "stat",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "kernel_elapsed_ns": 94545446,
         "process_counters": {
@@ -2429,10 +2347,7 @@
     {
       "pair": 9,
       "mode": "cycles",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 95087692,
@@ -2463,10 +2378,7 @@
     {
       "pair": 9,
       "mode": "clock",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 91352324,
@@ -2491,10 +2403,7 @@
     {
       "pair": 9,
       "mode": "stat",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "kernel_elapsed_ns": 90678047,
         "process_counters": {
@@ -2517,10 +2426,7 @@
     {
       "pair": 10,
       "mode": "cycles",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 98955857,
@@ -2553,10 +2459,7 @@
     {
       "pair": 10,
       "mode": "clock",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 95859726,
@@ -2582,10 +2485,7 @@
     {
       "pair": 10,
       "mode": "stat",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "kernel_elapsed_ns": 94895670,
         "process_counters": {
@@ -2608,10 +2508,7 @@
     {
       "pair": 11,
       "mode": "cycles",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 94886382,
@@ -2646,10 +2543,7 @@
     {
       "pair": 11,
       "mode": "clock",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 91647545,
@@ -2675,10 +2569,7 @@
     {
       "pair": 11,
       "mode": "stat",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "kernel_elapsed_ns": 90597394,
         "process_counters": {
@@ -2701,10 +2592,7 @@
     {
       "pair": 12,
       "mode": "cycles",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 99702960,
@@ -2738,10 +2626,7 @@
     {
       "pair": 12,
       "mode": "clock",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 95804168,
@@ -2764,10 +2649,7 @@
     {
       "pair": 12,
       "mode": "stat",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "kernel_elapsed_ns": 93789847,
         "process_counters": {
@@ -2790,10 +2672,7 @@
     {
       "pair": 13,
       "mode": "cycles",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 91764654,
@@ -2823,10 +2702,7 @@
     {
       "pair": 13,
       "mode": "clock",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 91899921,
@@ -2853,10 +2729,7 @@
     {
       "pair": 13,
       "mode": "stat",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "kernel_elapsed_ns": 90401538,
         "process_counters": {
@@ -2879,10 +2752,7 @@
     {
       "pair": 14,
       "mode": "cycles",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 99340408,
@@ -2916,10 +2786,7 @@
     {
       "pair": 14,
       "mode": "clock",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 94473065,
@@ -2945,10 +2812,7 @@
     {
       "pair": 14,
       "mode": "stat",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "kernel_elapsed_ns": 95319745,
         "process_counters": {
@@ -2971,10 +2835,7 @@
     {
       "pair": 15,
       "mode": "cycles",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 95521039,
@@ -3009,10 +2870,7 @@
     {
       "pair": 15,
       "mode": "clock",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 91651298,
@@ -3041,10 +2899,7 @@
     {
       "pair": 15,
       "mode": "stat",
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "cpp": {
         "kernel_elapsed_ns": 90698877,
         "process_counters": {
@@ -3067,10 +2922,7 @@
     {
       "pair": 16,
       "mode": "cycles",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cycles:u",
         "kernel_elapsed_ns": 99674652,
@@ -3102,10 +2954,7 @@
     {
       "pair": 16,
       "mode": "clock",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "event": "cpu-clock:u",
         "kernel_elapsed_ns": 89751371,
@@ -3129,10 +2978,7 @@
     {
       "pair": 16,
       "mode": "stat",
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "mixed": {
         "kernel_elapsed_ns": 95023040,
         "process_counters": {

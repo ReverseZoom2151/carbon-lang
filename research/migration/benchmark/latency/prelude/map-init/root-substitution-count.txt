@@ -1,0 +1,6 @@
+Breakpoint 1 at 0x276346b
+Breakpoint 2 at 0x27e347d
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[Inferior 1 (process 525803) exited normally]
+roots=28625 first_call_fully_substituted=5477 left_armed=0

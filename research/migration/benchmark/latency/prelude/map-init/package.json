@@ -1,0 +1,9 @@
+{
+  "commit": "9e029f59553f54da9baa155af9e9ecc8d9e48b40",
+  "file": "carbon-hashtable-init-linux-x86_64-9e029f595.tar",
+  "archive_bytes": 204318720,
+  "archive_sha256": "7ed12b5f3a8a561fec84392dbb727d2a7bdac588dd4f0e2a5d3f349cfc4ebe2b",
+  "extracted_compiler_sha256": "4b96659a4023c5c1598271ac1ec7f36c6a57b09770f78e1481477bb541134181",
+  "version": "Carbon Language toolchain version: 0.0.0-0.dev+unknown",
+  "built_program_exit": 42
+}

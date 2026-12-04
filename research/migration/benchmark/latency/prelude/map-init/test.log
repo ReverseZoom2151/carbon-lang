@@ -1,0 +1,33 @@
+Another command (pid=514350) is running. Waiting for it to complete on the server (server_pid=514354)...
+INFO: Invocation ID: 25b2d6ef-66f4-4531-a2ca-cb48b44be96e
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: 4 targets (1 packages loaded, 0 targets configured)
+Analyzing: 4 targets (1 packages loaded, 0 targets configured)
+
+Analyzing: 4 targets (42 packages loaded, 2261 targets configured)
+
+Analyzing: 4 targets (42 packages loaded, 2261 targets configured)
+[1 / 1] no actions running
+INFO: Analyzed 4 targets (46 packages loaded, 2446 targets configured).
+[7,661 / 7,672] 1 / 4 tests; Compiling common/map_test.cpp; 0s disk-cache, linux-sandbox ... (7 actions running)
+[7,662 / 7,672] 1 / 4 tests; Compiling common/map_test.cpp; 2s disk-cache, linux-sandbox ... (6 actions running)
+[7,666 / 7,672] 1 / 4 tests; Compiling common/map_test.cpp; 7s disk-cache, linux-sandbox ... (3 actions, 2 running)
+[7,667 / 7,672] 1 / 4 tests; Compiling common/map_test.cpp; 8s disk-cache, linux-sandbox ... (3 actions running)
+[7,668 / 7,673] 1 / 4 tests; Compiling common/map_test.cpp; 10s disk-cache, linux-sandbox ... (3 actions running)
+[7,669 / 7,673] 1 / 4 tests; Compiling common/map_test.cpp; 11s disk-cache, linux-sandbox ... (3 actions running)
+[7,672 / 7,674] 3 / 4 tests; Compiling common/map_test.cpp; 13s disk-cache, linux-sandbox
+[7,672 / 7,674] 3 / 4 tests; Compiling common/map_test.cpp; 23s disk-cache, linux-sandbox
+[7,673 / 7,674] 3 / 4 tests; [Prepa] Linking common/map_test
+INFO: Found 4 test targets...
+INFO: Elapsed time: 262.383s, Critical Path: 30.05s
+INFO: 87 processes: 3837 action cache hit, 57 disk cache hit, 15 internal, 15 linux-sandbox.
+INFO: Build completed successfully, 87 total actions
+//common:map_test                                                        PASSED in 0.1s
+//common:set_test                                                        PASSED in 0.0s
+//toolchain/benchmarking:prelude_benchmark_test                          PASSED in 0.5s
+//toolchain/testing:file_test                                            PASSED in 2.5s
+
+Executed 4 out of 4 tests: 4 tests pass.
+There were tests whose specified size is too big. Use the --test_verbose_timeout_warnings command line option to see which ones these are.

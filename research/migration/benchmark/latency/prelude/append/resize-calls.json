@@ -1,0 +1,16 @@
+{
+  "baseline": {
+    "guest_instructions": 407606123,
+    "resize_calls": 102494,
+    "symbols": {
+      "_ZN6Carbon10ValueStoreINS_5SemIR6InstIdENS1_10ConstantIdENS_3TagINS1_9CheckIRIdEEEE6ResizeEiRKS3_Qsr3stdE23is_copy_constructible_vIT0_E": 102494
+    }
+  },
+  "append": {
+    "guest_instructions": 402735214,
+    "resize_calls": 7360,
+    "symbols": {
+      "_ZN6Carbon10ValueStoreINS_5SemIR6InstIdENS1_10ConstantIdENS_3TagINS1_9CheckIRIdEEEE6ResizeEiRKS3_Qsr3stdE23is_copy_constructible_vIT0_E": 7360
+    }
+  }
+}

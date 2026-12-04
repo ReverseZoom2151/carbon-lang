@@ -1,0 +1,36 @@
+From 9bfd3ed2fdbf9261f51b3a064fc8cdc83ad456d9 Mon Sep 17 00:00:00 2001
+From: Tiberiu Toca <tibi.toca@gmail.com>
+Date: Fri, 4 Dec 2026 17:44:54 +0200
+Subject: [PATCH] Append known instruction constants without filling them first
+
+Most first writes to the constant value store arrive in instruction order. Append their final value directly and fill only the gaps left by out-of-order writes. Existing entries continue to be overwritten in place.
+---
+ toolchain/sem_ir/constant.h | 11 ++++++++---
+ 1 file changed, 8 insertions(+), 3 deletions(-)
+
+diff --git a/toolchain/sem_ir/constant.h b/toolchain/sem_ir/constant.h
+index d5702c0c6..276d54888 100644
+--- a/toolchain/sem_ir/constant.h
++++ b/toolchain/sem_ir/constant.h
+@@ -157,10 +157,15 @@ class ConstantValueStore {
+     CARBON_CHECK(insts_,
+                  "Used ConstantValueStores must have an associated InstStore.");
+     auto index = insts_->GetRawIndex(inst_id);
+-    if (static_cast<size_t>(index) >= values_.size()) {
+-      values_.Resize(index + 1, default_);
++    if (static_cast<size_t>(index) < values_.size()) {
++      values_.Get(inst_id) = const_id;
++      return;
+     }
+-    values_.Get(inst_id) = const_id;
++    // Append the constant directly. Only gaps before it need the default.
++    if (static_cast<size_t>(index) > values_.size()) {
++      values_.Resize(index, default_);
++    }
++    values_.Add(const_id);
+   }
+ 
+   // Gets the ID of the underlying constant inst for the given constant. Returns
+-- 
+2.43.0
+

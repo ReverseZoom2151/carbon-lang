@@ -1,0 +1,882 @@
+{
+  "system": {
+    "system": "Linux",
+    "node": "WORKSTATION1",
+    "release": "5.15.167.4-microsoft-standard-WSL2",
+    "version": "#1 SMP Tue Nov 5 00:21:55 UTC 2024",
+    "machine": "x86_64",
+    "processor": "x86_64"
+  },
+  "cpu": 24,
+  "seed": 287531,
+  "compilers": {
+    "baseline": {
+      "version": "Carbon Language toolchain version: 0.0.0-0.dev+unknown",
+      "sha256": "3a5ce9c7cb11302371ed30d8fdbb578208fec030e28b7a5b8898d3901a5d7e77"
+    },
+    "candidate": {
+      "version": "Carbon Language toolchain version: 0.0.0-0.dev+unknown",
+      "sha256": "2ffff62c2636e3d05fdd6f59d075db299e568c37d410bda3c6d5bb33a56b64e3"
+    }
+  },
+  "source_sha256": {
+    "CMakeLists.txt": "91a1767e03d093608a35e4b777aeb8917a144c8ac448da5f4cb35ab2f525683d",
+    "CheckOutput.cmake": "80b92f42fab48e83776d5bacd69cf484f01c841248e053fd2709665ed9895a12",
+    "expected.txt": "1811a3ba32db84c1ebc4ddc4c3409e6074d6bb9ad98b931c1504e9e3baf69135",
+    "main.cpp": "9b16d7a2e63fbf9fb05d67c35a2414daeb48e7e5019a52b0d5a048ba6e3bca1f",
+    "mandelbrot.cpp": "09e7990e3dbebc8e7fd2f5e83b287c441a33020f5524888e8624cb9c0582e445",
+    "mandelbrot.carbon": "b34d5fe2557a6db7396177a92caf0eaa9c42a6ec34bc70b9c6d971717fd792c8",
+    "suite.cpp": "1c787999147651d662fd7cc202d7c80d7ac491b443b70dea18a69f02b35d387b",
+    "suite.hpp": "d54eacedd79c35ac9afefbc1d95011957d581f5527432b5316f0a50c762e03de"
+  },
+  "rebuilds": [
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 133.953187,
+        "mandelbrot.carbon.o": 101,
+        "mandelbrot_bench": 31
+      },
+      "candidate": {
+        "wall_ms": 133.153781,
+        "mandelbrot.carbon.o": 100,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 131.403552,
+        "mandelbrot.carbon.o": 100,
+        "mandelbrot_bench": 29
+      },
+      "baseline": {
+        "wall_ms": 129.679211,
+        "mandelbrot.carbon.o": 99,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 124.124304,
+        "mandelbrot.carbon.o": 93,
+        "mandelbrot_bench": 29
+      },
+      "baseline": {
+        "wall_ms": 123.455842,
+        "mandelbrot.carbon.o": 92,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 124.553212,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 28
+      },
+      "candidate": {
+        "wall_ms": 123.545177,
+        "mandelbrot.carbon.o": 93,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 128.054137,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 29
+      },
+      "candidate": {
+        "wall_ms": 125.469656,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 121.916887,
+        "mandelbrot.carbon.o": 92,
+        "mandelbrot_bench": 28
+      },
+      "candidate": {
+        "wall_ms": 120.631692,
+        "mandelbrot.carbon.o": 91,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 125.175852,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 29
+      },
+      "baseline": {
+        "wall_ms": 123.743136,
+        "mandelbrot.carbon.o": 93,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 188.17902,
+        "mandelbrot.carbon.o": 156,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 127.767793,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 32
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 129.120108,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 30
+      },
+      "baseline": {
+        "wall_ms": 124.451258,
+        "mandelbrot.carbon.o": 94,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 127.035702,
+        "mandelbrot.carbon.o": 96,
+        "mandelbrot_bench": 29
+      },
+      "baseline": {
+        "wall_ms": 126.682778,
+        "mandelbrot.carbon.o": 95,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 138.279102,
+        "mandelbrot.carbon.o": 106,
+        "mandelbrot_bench": 30
+      },
+      "baseline": {
+        "wall_ms": 129.124405,
+        "mandelbrot.carbon.o": 96,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 130.257084,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 31
+      },
+      "baseline": {
+        "wall_ms": 139.749153,
+        "mandelbrot.carbon.o": 108,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 129.595524,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 139.269508,
+        "mandelbrot.carbon.o": 107,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 134.156288,
+        "mandelbrot.carbon.o": 103,
+        "mandelbrot_bench": 29
+      },
+      "candidate": {
+        "wall_ms": 132.44946,
+        "mandelbrot.carbon.o": 100,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 134.392812,
+        "mandelbrot.carbon.o": 102,
+        "mandelbrot_bench": 30
+      },
+      "baseline": {
+        "wall_ms": 137.134272,
+        "mandelbrot.carbon.o": 101,
+        "mandelbrot_bench": 34
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 133.147706,
+        "mandelbrot.carbon.o": 101,
+        "mandelbrot_bench": 30
+      },
+      "baseline": {
+        "wall_ms": 127.556495,
+        "mandelbrot.carbon.o": 96,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 129.827922,
+        "mandelbrot.carbon.o": 98,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 129.824757,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 130.424383,
+        "mandelbrot.carbon.o": 98,
+        "mandelbrot_bench": 30
+      },
+      "baseline": {
+        "wall_ms": 138.400518,
+        "mandelbrot.carbon.o": 104,
+        "mandelbrot_bench": 32
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 150.97174,
+        "mandelbrot.carbon.o": 116,
+        "mandelbrot_bench": 33
+      },
+      "baseline": {
+        "wall_ms": 137.895312,
+        "mandelbrot.carbon.o": 104,
+        "mandelbrot_bench": 32
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 135.968954,
+        "mandelbrot.carbon.o": 103,
+        "mandelbrot_bench": 30
+      },
+      "baseline": {
+        "wall_ms": 135.511361,
+        "mandelbrot.carbon.o": 103,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 142.832705,
+        "mandelbrot.carbon.o": 104,
+        "mandelbrot_bench": 36
+      },
+      "candidate": {
+        "wall_ms": 139.488183,
+        "mandelbrot.carbon.o": 107,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 135.983419,
+        "mandelbrot.carbon.o": 101,
+        "mandelbrot_bench": 33
+      },
+      "baseline": {
+        "wall_ms": 128.796273,
+        "mandelbrot.carbon.o": 99,
+        "mandelbrot_bench": 27
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 130.467733,
+        "mandelbrot.carbon.o": 99,
+        "mandelbrot_bench": 29
+      },
+      "baseline": {
+        "wall_ms": 138.638201,
+        "mandelbrot.carbon.o": 108,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 130.863659,
+        "mandelbrot.carbon.o": 99,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 129.80683,
+        "mandelbrot.carbon.o": 100,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 134.425553,
+        "mandelbrot.carbon.o": 102,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 139.592745,
+        "mandelbrot.carbon.o": 107,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 128.461969,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 29
+      },
+      "baseline": {
+        "wall_ms": 128.748839,
+        "mandelbrot.carbon.o": 98,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 128.559522,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 29
+      },
+      "candidate": {
+        "wall_ms": 130.163256,
+        "mandelbrot.carbon.o": 99,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 127.599962,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 28
+      },
+      "candidate": {
+        "wall_ms": 133.463941,
+        "mandelbrot.carbon.o": 101,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 129.076961,
+        "mandelbrot.carbon.o": 100,
+        "mandelbrot_bench": 27
+      },
+      "baseline": {
+        "wall_ms": 119.976771,
+        "mandelbrot.carbon.o": 92,
+        "mandelbrot_bench": 26
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 123.544412,
+        "mandelbrot.carbon.o": 93,
+        "mandelbrot_bench": 28
+      },
+      "baseline": {
+        "wall_ms": 124.354958,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 25
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 127.716175,
+        "mandelbrot.carbon.o": 91,
+        "mandelbrot_bench": 35
+      },
+      "candidate": {
+        "wall_ms": 127.800566,
+        "mandelbrot.carbon.o": 98,
+        "mandelbrot_bench": 27
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 131.555917,
+        "mandelbrot.carbon.o": 99,
+        "mandelbrot_bench": 30
+      },
+      "baseline": {
+        "wall_ms": 135.147155,
+        "mandelbrot.carbon.o": 102,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 141.453796,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 42
+      },
+      "baseline": {
+        "wall_ms": 160.390328,
+        "mandelbrot.carbon.o": 125,
+        "mandelbrot_bench": 32
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 140.197406,
+        "mandelbrot.carbon.o": 104,
+        "mandelbrot_bench": 34
+      },
+      "baseline": {
+        "wall_ms": 187.234345,
+        "mandelbrot.carbon.o": 152,
+        "mandelbrot_bench": 32
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 156.942614,
+        "mandelbrot.carbon.o": 123,
+        "mandelbrot_bench": 32
+      },
+      "candidate": {
+        "wall_ms": 170.975577,
+        "mandelbrot.carbon.o": 126,
+        "mandelbrot_bench": 42
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 208.799053,
+        "mandelbrot.carbon.o": 167,
+        "mandelbrot_bench": 36
+      },
+      "candidate": {
+        "wall_ms": 174.063643,
+        "mandelbrot.carbon.o": 133,
+        "mandelbrot_bench": 36
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 152.287069,
+        "mandelbrot.carbon.o": 116,
+        "mandelbrot_bench": 33
+      },
+      "baseline": {
+        "wall_ms": 142.048645,
+        "mandelbrot.carbon.o": 107,
+        "mandelbrot_bench": 32
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 217.109126,
+        "mandelbrot.carbon.o": 182,
+        "mandelbrot_bench": 32
+      },
+      "baseline": {
+        "wall_ms": 144.661706,
+        "mandelbrot.carbon.o": 111,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 139.553475,
+        "mandelbrot.carbon.o": 105,
+        "mandelbrot_bench": 32
+      },
+      "candidate": {
+        "wall_ms": 148.682538,
+        "mandelbrot.carbon.o": 113,
+        "mandelbrot_bench": 33
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 150.545761,
+        "mandelbrot.carbon.o": 111,
+        "mandelbrot_bench": 38
+      },
+      "baseline": {
+        "wall_ms": 213.566298,
+        "mandelbrot.carbon.o": 174,
+        "mandelbrot_bench": 37
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 201.753956,
+        "mandelbrot.carbon.o": 158,
+        "mandelbrot_bench": 40
+      },
+      "candidate": {
+        "wall_ms": 214.55716,
+        "mandelbrot.carbon.o": 176,
+        "mandelbrot_bench": 36
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 141.204697,
+        "mandelbrot.carbon.o": 105,
+        "mandelbrot_bench": 33
+      },
+      "baseline": {
+        "wall_ms": 140.965022,
+        "mandelbrot.carbon.o": 105,
+        "mandelbrot_bench": 32
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 141.387736,
+        "mandelbrot.carbon.o": 105,
+        "mandelbrot_bench": 34
+      },
+      "baseline": {
+        "wall_ms": 160.719887,
+        "mandelbrot.carbon.o": 116,
+        "mandelbrot_bench": 41
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 171.511817,
+        "mandelbrot.carbon.o": 131,
+        "mandelbrot_bench": 37
+      },
+      "candidate": {
+        "wall_ms": 145.013851,
+        "mandelbrot.carbon.o": 109,
+        "mandelbrot_bench": 34
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 156.202387,
+        "mandelbrot.carbon.o": 121,
+        "mandelbrot_bench": 33
+      },
+      "baseline": {
+        "wall_ms": 140.877512,
+        "mandelbrot.carbon.o": 105,
+        "mandelbrot_bench": 33
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 198.065348,
+        "mandelbrot.carbon.o": 162,
+        "mandelbrot_bench": 33
+      },
+      "baseline": {
+        "wall_ms": 160.64615,
+        "mandelbrot.carbon.o": 123,
+        "mandelbrot_bench": 34
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 144.10248,
+        "mandelbrot.carbon.o": 110,
+        "mandelbrot_bench": 32
+      },
+      "candidate": {
+        "wall_ms": 143.278114,
+        "mandelbrot.carbon.o": 105,
+        "mandelbrot_bench": 36
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 133.335521,
+        "mandelbrot.carbon.o": 101,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 135.999032,
+        "mandelbrot.carbon.o": 102,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 150.859481,
+        "mandelbrot.carbon.o": 107,
+        "mandelbrot_bench": 42
+      },
+      "candidate": {
+        "wall_ms": 141.509246,
+        "mandelbrot.carbon.o": 108,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 152.473249,
+        "mandelbrot.carbon.o": 118,
+        "mandelbrot_bench": 31
+      },
+      "candidate": {
+        "wall_ms": 141.968957,
+        "mandelbrot.carbon.o": 110,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 140.0305,
+        "mandelbrot.carbon.o": 106,
+        "mandelbrot_bench": 32
+      },
+      "baseline": {
+        "wall_ms": 134.892506,
+        "mandelbrot.carbon.o": 104,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 130.218082,
+        "mandelbrot.carbon.o": 97,
+        "mandelbrot_bench": 31
+      },
+      "candidate": {
+        "wall_ms": 131.529906,
+        "mandelbrot.carbon.o": 99,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 134.377126,
+        "mandelbrot.carbon.o": 104,
+        "mandelbrot_bench": 28
+      },
+      "candidate": {
+        "wall_ms": 133.784981,
+        "mandelbrot.carbon.o": 102,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 140.124275,
+        "mandelbrot.carbon.o": 106,
+        "mandelbrot_bench": 32
+      },
+      "candidate": {
+        "wall_ms": 138.184015,
+        "mandelbrot.carbon.o": 105,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 135.071801,
+        "mandelbrot.carbon.o": 103,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 136.66532,
+        "mandelbrot.carbon.o": 105,
+        "mandelbrot_bench": 29
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 139.023791,
+        "mandelbrot.carbon.o": 102,
+        "mandelbrot_bench": 35
+      },
+      "baseline": {
+        "wall_ms": 142.825434,
+        "mandelbrot.carbon.o": 108,
+        "mandelbrot_bench": 32
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 138.395637,
+        "mandelbrot.carbon.o": 106,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 136.487527,
+        "mandelbrot.carbon.o": 104,
+        "mandelbrot_bench": 31
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 137.193076,
+        "mandelbrot.carbon.o": 105,
+        "mandelbrot_bench": 30
+      },
+      "baseline": {
+        "wall_ms": 133.820166,
+        "mandelbrot.carbon.o": 101,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 137.153972,
+        "mandelbrot.carbon.o": 104,
+        "mandelbrot_bench": 31
+      },
+      "candidate": {
+        "wall_ms": 138.014008,
+        "mandelbrot.carbon.o": 101,
+        "mandelbrot_bench": 34
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 133.322921,
+        "mandelbrot.carbon.o": 100,
+        "mandelbrot_bench": 30
+      },
+      "baseline": {
+        "wall_ms": 135.85868,
+        "mandelbrot.carbon.o": 103,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 134.223345,
+        "mandelbrot.carbon.o": 101,
+        "mandelbrot_bench": 31
+      },
+      "candidate": {
+        "wall_ms": 139.893949,
+        "mandelbrot.carbon.o": 105,
+        "mandelbrot_bench": 33
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 132.707613,
+        "mandelbrot.carbon.o": 101,
+        "mandelbrot_bench": 30
+      },
+      "candidate": {
+        "wall_ms": 131.472433,
+        "mandelbrot.carbon.o": 99,
+        "mandelbrot_bench": 30
+      }
+    },
+    {
+      "order": ["candidate", "baseline"],
+      "candidate": {
+        "wall_ms": 138.229083,
+        "mandelbrot.carbon.o": 104,
+        "mandelbrot_bench": 32
+      },
+      "baseline": {
+        "wall_ms": 129.14934,
+        "mandelbrot.carbon.o": 99,
+        "mandelbrot_bench": 28
+      }
+    },
+    {
+      "order": ["baseline", "candidate"],
+      "baseline": {
+        "wall_ms": 137.116533,
+        "mandelbrot.carbon.o": 102,
+        "mandelbrot_bench": 33
+      },
+      "candidate": {
+        "wall_ms": 131.144398,
+        "mandelbrot.carbon.o": 99,
+        "mandelbrot_bench": 29
+      }
+    }
+  ],
+  "prelude": [],
+  "callgrind": {},
+  "correctness": {
+    "baseline": {
+      "object_sha256": "d2f9908d17e0c7a5b5ad23b2f9b62415104b2c0b8b5c18c2e92a6cb980ad0258",
+      "ctest": ["known_checksums_tile", "known_checksums_row"]
+    },
+    "candidate": {
+      "object_sha256": "d2f9908d17e0c7a5b5ad23b2f9b62415104b2c0b8b5c18c2e92a6cb980ad0258",
+      "ctest": ["known_checksums_tile", "known_checksums_row"]
+    }
+  },
+  "common_linker": {
+    "path": "/mnt/carbon-depfiles-build/prelude-validation/opt-baseline/bin/carbon",
+    "sha256": "3a5ce9c7cb11302371ed30d8fdbb578208fec030e28b7a5b8898d3901a5d7e77"
+  }
+}

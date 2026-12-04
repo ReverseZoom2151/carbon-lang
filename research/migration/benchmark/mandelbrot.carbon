@@ -1,3 +1,7 @@
+// Part of the Carbon Language project, under the Apache License v2.0 with LLVM
+// Exceptions. See /LICENSE for license information.
+// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+
 import Cpp library "suite.hpp";
 
 fn MandelbrotRows(width: i32, height: i32, cap: i32, first_row: i32,

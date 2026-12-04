@@ -1,20 +1,53 @@
 # C++ → Carbon migration benchmark
 
-This experiment migrates a Mandelbrot kernel from C++ to Carbon. A shared C++ driver calls either implementation on four fixed images. Both binaries support one callback per image (4 calls) or one per row (1,478 calls). The driver covers the same 1,161,264 pixels, in the same order, in both modes.
+<!--
+Part of the Carbon Language project, under the Apache License v2.0 with LLVM
+Exceptions. See /LICENSE for license information.
+SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+-->
 
-On the December 3 Carbon nightly, the median paired mixed-minus-C++ difference was **4.25 ms with tile callbacks** and **4.11 ms with row callbacks**. Increasing the callback count produced a median **−0.26 ms** change in that gap across matched trials, with individual changes from **−5.40 to +5.46 ms**. This run cannot distinguish a small language-specific callback cost from timing variation. [Raw measurements](results-callbacks.json)
+This experiment migrates a Mandelbrot kernel from C++ to Carbon. A shared C++
+driver calls either implementation on four fixed images. Both binaries support
+one callback per image (4 calls) or one per row (1,478 calls). The driver covers
+the same 1,161,264 pixels, in the same order, in both modes.
+
+On the December 3 Carbon nightly, the median paired mixed-minus-C++ difference
+was **4.25 ms with tile callbacks** and **4.11 ms with row callbacks**.
+Increasing the callback count produced a median **−0.26 ms** change in that gap
+across matched trials, with individual changes from **−5.40 to +5.46 ms**. This
+run cannot distinguish a small language-specific callback cost from timing
+variation. [Raw measurements](results-callbacks.json)
 
 ## The workload
 
-The follow-up experiments profiled both original kernels, tested computing two and four pixels together, and traced the clean and incremental build paths. [Runtime and build latency results](latency/README.md)
+The follow-up experiments profiled both original kernels, tested computing two
+and four pixels together, and traced the clean and incremental build paths.
+[Runtime and build latency results](latency/README.md)
 
-[The C++ kernel](mandelbrot.cpp) and [the Carbon kernel](mandelbrot.carbon) each implement the recurrence and accept full image dimensions, an iteration cap, and a half-open range of absolute rows. Both compute coordinates against the full image and weight each iteration count by its absolute position. Each callback returns a signed 64-bit subtotal. The [shared C++ driver](suite.cpp) adds the subtotals and reduces modulo 2³¹ − 1 once per image. All recurrence intermediates fit signed 32-bit integers for these inputs, and all totals fit signed 64-bit integers.
+[The C++ kernel](mandelbrot.cpp) and [the Carbon kernel](mandelbrot.carbon) each
+implement the recurrence and accept full image dimensions, an iteration cap, and
+a half-open range of absolute rows. Both compute coordinates against the full
+image and weight each iteration count by its absolute position. Each callback
+returns a signed 64-bit subtotal. The [shared C++ driver](suite.cpp) adds the
+subtotals and reduces modulo 2³¹ − 1 once per image. All recurrence
+intermediates fit signed 32-bit integers for these inputs, and all totals fit
+signed 64-bit integers.
 
-The pure C++ entry point passes a pointer to the C++ kernel. The mixed binary starts in Carbon and uses an inline C++ adapter to pass the Carbon kernel into the same C++ driver. A callback invokes real Carbon arithmetic for the entire supplied range. Tile mode passes the full height. Row mode passes successive single-row ranges. Splitting the work adds indirect calls, subtotal returns and driver additions, and changes the loop bounds visible per call. The timing measures their combined effect. [Entry point](main.cpp) · [Carbon round-trip example](https://github.com/carbon-language/carbon-lang/blob/94e8bc612fc7263c8b0f17571c154bdca8566ffc/examples/interop/cpp/round_trip.carbon)
+The pure C++ entry point passes a pointer to the C++ kernel. The mixed binary
+starts in Carbon and uses an inline C++ adapter to pass the Carbon kernel into
+the same C++ driver. A callback invokes real Carbon arithmetic for the entire
+supplied range. Tile mode passes the full height. Row mode passes successive
+single-row ranges. Splitting the work adds indirect calls, subtotal returns and
+driver additions, and changes the loop bounds visible per call. The timing
+measures their combined effect. [Entry point](main.cpp) ·
+[Carbon round-trip example](https://github.com/carbon-language/carbon-lang/blob/94e8bc612fc7263c8b0f17571c154bdca8566ffc/examples/interop/cpp/round_trip.carbon)
 
 ## Reproduce the measurements
 
-Use Linux or WSL with Python 3.10+, CMake 3.20+, Ninja and the Carbon toolchain with bundled Clang/LLD. Point `CARBON` at its `bin/carbon` launcher. These commands reproduce the settings used for the callback experiment. Change CPU 8 to an allowed Linux CPU on other hosts.
+Use Linux or WSL with Python 3.10+, CMake 3.20+, Ninja and the Carbon toolchain
+with bundled Clang/LLD. Point `CARBON` at its `bin/carbon` launcher. These
+commands reproduce the settings used for the callback experiment. Change CPU 8
+to an allowed Linux CPU on other hosts.
 
 ```bash
 CARBON="$HOME/carbon-work/nightly-2026.12.03/carbon_toolchain-0.0.0-0.nightly.2026.12.03/bin/carbon"
@@ -24,7 +57,13 @@ python3 benchmark.py --carbon "$CARBON" --build-runs 8 --runtime-runs 32 \
 python3 report.py /tmp/carbon-migration-results.json
 ```
 
-The Python reference uses complex arithmetic to independently recompute all four values in [expected.txt](expected.txt). Each language passes CTest for both modes. The harness checks the full stdout and actual callback count on each measured execution. It also checks matching driver archive hashes in every build pair, exact rebuild actions, and zero commands for each no-op. The raw JSON includes both binaries’ metadata, complete Ninja commands, source hashes and trial orders.
+The Python reference uses complex arithmetic to independently recompute all four
+values in [expected.txt](expected.txt). Each language passes CTest for both
+modes. The harness checks the full stdout and actual callback count on each
+measured execution. It also checks matching driver archive hashes in every build
+pair, exact rebuild actions, and zero commands for each no-op. The raw JSON
+includes both binaries’ metadata, complete Ninja commands, source hashes and
+trial orders.
 
 To run just the correctness checks for both binaries:
 
@@ -43,7 +82,13 @@ ctest --test-dir /tmp/mandelbrot-mixed --output-on-failure
 
 ## Callback experiment
 
-Each cell gives the median and observed [minimum, maximum] in milliseconds. In the last column each observation is the mixed time minus C++ time **in the same trial**. For the row-minus-tile comparison, subtract the tile time from the row time within each language first, then compare those changes within the same four-process trial. Ranges describe the recorded observations. [Regenerate the table](report.py) with `python3 report.py results-callbacks.json`.
+Each cell gives the median and observed [minimum, maximum] in milliseconds. In
+the last column each observation is the mixed time minus C++ time **in the same
+trial**. For the row-minus-tile comparison, subtract the tile time from the row
+time within each language first, then compare those changes within the same
+four-process trial. Ranges describe the recorded observations.
+[Regenerate the table](report.py) with `python3 report.py
+results-callbacks.json`.
 
 | Metric (ms) | Trials | C++ | Mixed | Paired mixed minus C++ |
 | --- | ---: | ---: | ---: | ---: |
@@ -60,13 +105,29 @@ Each cell gives the median and observed [minimum, maximum] in milliseconds. In t
 | Row process wall | 32 | 91.33 [86.01, 102.82] | 95.36 [90.25, 107.47] | 4.08 [-1.51, 7.85] |
 | Row minus tile, process wall | 32 | 0.24 [-4.32, 12.56] | 0.19 [-3.38, 9.12] | -0.32 [-5.54, 5.69] |
 
-The unstripped ELF files were 8,296 B (C++) and 19,888 B (mixed). LLVM reported text/data/bss sizes of 3,321/608/3,737 B and 4,025/608/3,033 B respectively. Both executables dynamically depend on `libm.so.6` and `libc.so.6`. The file sizes include entry, driver, runtime, metadata and alignment as applicable. [Artifact details](results-callbacks.json)
+The unstripped ELF files were 8,296 B (C++) and 19,888 B (mixed). LLVM reported
+text/data/bss sizes of 3,321/608/3,737 B and 4,025/608/3,033 B respectively.
+Both executables dynamically depend on `libm.so.6` and `libc.so.6`. The file
+sizes include entry, driver, runtime, metadata and alignment as applicable.
+[Artifact details](results-callbacks.json)
 
 ### Timing conditions
 
-Both datasets were recorded December 4, 2026 on Ubuntu 24.04.2 under WSL2 x86-64 on a Threadripper PRO 5975WX. The toolchain was Carbon `0.0.0-0.nightly.2026.12.03+94e8bc6` with bundled Clang `24.0.0git` and LLD `24.0.0`, CMake 3.28.3 and Ninja 1.11.1. Both use the same LLVM toolchain suite. C++ uses `-std=c++17 -O3 -DNDEBUG`. Carbon uses `--optimize=speed`, which selects LLVM O3 at this revision. Both use the default target CPU and omit LTO. [Carbon optimization mapping](https://github.com/carbon-language/carbon-lang/blob/94e8bc612fc7263c8b0f17571c154bdca8566ffc/toolchain/driver/compile_options.cpp#L526-L539)
+Both datasets were recorded December 4, 2026 on Ubuntu 24.04.2 under WSL2 x86-64
+on a Threadripper PRO 5975WX. The toolchain was Carbon
+`0.0.0-0.nightly.2026.12.03+94e8bc6` with bundled Clang `24.0.0git` and LLD
+`24.0.0`, CMake 3.28.3 and Ninja 1.11.1. Both use the same LLVM toolchain suite.
+C++ uses `-std=c++17 -O3 -DNDEBUG`. Carbon uses `--optimize=speed`, which
+selects LLVM O3 at this revision. Both use the default target CPU and omit LTO.
+[Carbon optimization mapping](https://github.com/carbon-language/carbon-lang/blob/94e8bc612fc7263c8b0f17571c154bdca8566ffc/toolchain/driver/compile_options.cpp#L526-L539)
 
-Build trials alternate language order. Each trial cleans the configured Ninja trees and removes their dependency databases and logs. Ninja uses two jobs. Timings exclude CMake configuration, file edits, toolchain installation, cold runtime setup and correctness checks. Preflight warms the toolchain, Carbon runtime, and OS file caches. The build trees reside under WSL’s ext4 `/tmp`. Compiler cache launchers are disabled. Frontend, entry and linker-driver paths differ between the languages.
+Build trials alternate language order. Each trial cleans the configured Ninja
+trees and removes their dependency databases and logs. Ninja uses two jobs.
+Timings exclude CMake configuration, file edits, toolchain installation, cold
+runtime setup and correctness checks. Preflight warms the toolchain, Carbon
+runtime, and OS file caches. The build trees reside under WSL’s ext4 `/tmp`.
+Compiler cache launchers are disabled. Frontend, entry and linker-driver paths
+differ between the languages.
 
 | Build phase | Pure C++ actions | Mixed actions |
 | --- | --- | --- |
@@ -75,13 +136,31 @@ Build trials alternate language order. Each trial cleans the configured Ninja tr
 | Comment-only edit to driver header | Recompile driver and entry, archive and link. | Recompile driver and Carbon unit, archive and link. |
 | No-op after each phase | Zero commands | Zero commands |
 
-The mixed CMake target declares the imported header as a dependency. The Carbon kernel and its inline adapter share one translation unit. [CMake integration](CMakeLists.txt) · [Carbon CLI design](https://docs.carbon-lang.dev/proposals/p006333-cli-and-separate-compilation.html)
+The mixed CMake target declares the imported header as a dependency. The Carbon
+kernel and its inline adapter share one translation unit.
+[CMake integration](CMakeLists.txt) ·
+[Carbon CLI design](https://docs.carbon-lang.dev/proposals/p006333-cli-and-separate-compilation.html)
 
-Each runtime trial launches all four language/mode combinations as fresh processes on Linux CPU 8. A four-order rotation balances execution position and immediate predecessor within each block. There are 32 observations per combination, 128 timed processes total. The shared driver uses `CLOCK_MONOTONIC` around the work loop, including callback dispatch and checksum reduction. Process wall time also includes launch and output capture. Runtime affinity leaves the host scheduler and CPU frequency free to vary. Builds can share the machine with other processes. The one-minute Linux load average went from 0.46 before builds to 0.54 before runtime and 0.77 after runtime. These are descriptive results for this kernel, toolchain and machine.
+Each runtime trial launches all four language/mode combinations as fresh
+processes on Linux CPU 8. A four-order rotation balances execution position and
+immediate predecessor within each block. There are 32 observations per
+combination, 128 timed processes total. The shared driver uses `CLOCK_MONOTONIC`
+around the work loop, including callback dispatch and checksum reduction.
+Process wall time also includes launch and output capture. Runtime affinity
+leaves the host scheduler and CPU frequency free to vary. Builds can share the
+machine with other processes. The one-minute Linux load average went from 0.46
+before builds to 0.54 before runtime and 0.77 after runtime. These are
+descriptive results for this kernel, toolchain and machine.
 
 ## Original tile-only experiment
 
-The original run used seven build pairs and 15 alternating-order runtime pairs. Its callback returned one reduced 32-bit checksum per tile. The new experiment returns a 64-bit subtotal and performs the modular reduction in the shared driver. The measurements were taken at different times under shared host load. Analyze each dataset independently. The [original JSON](results.json) and [original measured sources and harness](original-sources.zip) preserve the earlier evidence. Recompute this table with `python3 report.py results.json`.
+The original run used seven build pairs and 15 alternating-order runtime pairs.
+Its callback returned one reduced 32-bit checksum per tile. The new experiment
+returns a 64-bit subtotal and performs the modular reduction in the shared
+driver. The measurements were taken at different times under shared host load.
+Analyze each dataset independently. The [original JSON](results.json) and
+[original measured sources and harness](original-sources.zip) preserve the
+earlier evidence. Recompute this table with `python3 report.py results.json`.
 
 | Metric (ms) | Trials | C++ | Mixed | Paired mixed minus C++ |
 | --- | ---: | ---: | ---: | ---: |
@@ -94,4 +173,8 @@ The original run used seven build pairs and 15 alternating-order runtime pairs. 
 | Tile timed loop | 15 | 91.39 [90.68, 95.95] | 99.39 [98.48, 106.92] | 8.10 [4.83, 14.63] |
 | Tile process wall | 15 | 92.51 [91.70, 96.94] | 100.48 [99.39, 108.14] | 8.02 [5.04, 14.66] |
 
-The original clean-build medians differ by 105.54 ms. Subtracting the two measurements **within each of the seven pairs** gives a median of **80.62 ms**. All seven paired kernel rebuilds also took longer in the mixed build, by 16.84–65.26 ms. The original unstripped ELF files were 7,368 B (C++) and 19,000 B (mixed). [Original raw measurements](results.json)
+The original clean-build medians differ by 105.54 ms. Subtracting the two
+measurements **within each of the seven pairs** gives a median of **80.62 ms**.
+All seven paired kernel rebuilds also took longer in the mixed build, by
+16.84–65.26 ms. The original unstripped ELF files were 7,368 B (C++) and 19,000
+B (mixed). [Original raw measurements](results.json)

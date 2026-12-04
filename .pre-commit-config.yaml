@@ -23,12 +23,12 @@ repos:
       - id: check-yaml
       - id: detect-private-key
       - id: end-of-file-fixer
-        exclude: '^(.*/fuzzer_corpus/.*|.*\.svg)$'
+        exclude: '^(.*/fuzzer_corpus/.*|research/migration/.*\.patch|.*\.svg)$'
       - id: mixed-line-ending
         args: ['--fix=lf']
         exclude: '^(.*/fuzzer_corpus/.*|.*\.svg)$'
       - id: trailing-whitespace
-        exclude: '^(.*/fuzzer_corpus/.*|.*/testdata/.*\.golden|.*\.svg)$'
+        exclude: '^(.*/fuzzer_corpus/.*|.*/testdata/.*\.golden|research/migration/(.*\.patch|benchmark/latency/prelude/map-init/test\.log)|.*\.svg)$'
 
   # Run markdown linting early so that doc style and table-of-contents see the
   # linted state.
@@ -222,7 +222,7 @@ repos:
             Exceptions. See /LICENSE for license information.
             SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
           - --custom_format
-          - '\.(carbon|c|json|scss|ypp)(\.tmpl)?$'
+          - '\.(carbon|c|json|scss|ypp)(\.tmpl)?$|^research/migration/.*(\.hpp|\.(cpp|carbon)\.in)$'
           - ''
           - '// '
           - ''
@@ -256,11 +256,20 @@ repos:
           - ''
           - '\-- '
           - ''
+          - --custom_format
+          - '^research/migration/lowering/array-stride/layout-probe\.ll$'
+          - ''
+          - '; '
+          - ''
         exclude: |
           (?x)^(
               .bazelversion|
               .github/pull_request_template.md|
               .python-version|
+              # Preserve measured compiler output, checksums and patch bytes.
+              research/migration/.*\.(s|log|patch)|
+              research/migration/.*(?<!layout-probe)\.ll|
+              research/migration/(benchmark/expected|.*/(archive-sha256|test-results|root-substitution-count|object-bytes|linked-controls))\.txt|
               LICENSE.*|
               compile_flags.txt|
               github_tools/requirements.txt|

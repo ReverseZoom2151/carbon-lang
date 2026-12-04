@@ -2,10 +2,7 @@
   "meta": {
     "utc": "2026-12-04T14:42:10.933385+00:00",
     "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
-    "cpus": [
-      24,
-      26
-    ],
+    "cpus": [24, 26],
     "ninja_jobs": 2,
     "cpu_model": "AMD Ryzen Threadripper PRO 5975WX 32-Cores",
     "smt_siblings": {
@@ -27,11 +24,7 @@
       "suite.cpp": "1c787999147651d662fd7cc202d7c80d7ac491b443b70dea18a69f02b35d387b",
       "suite.hpp": "d54eacedd79c35ac9afefbc1d95011957d581f5527432b5316f0a50c762e03de"
     },
-    "platform_load_after": [
-      0.7490234375,
-      0.55615234375,
-      1.0234375
-    ]
+    "platform_load_after": [0.7490234375, 0.55615234375, 1.0234375]
   },
   "ninja_rules": {
     "uninstrumented": {
@@ -77,11 +70,7 @@
   },
   "uninstrumented": [
     {
-      "order": [
-        "cpp",
-        "mixed",
-        "mixed_parallel"
-      ],
+      "order": ["cpp", "mixed", "mixed_parallel"],
       "arms": {
         "cpp": {
           "clean": {
@@ -147,10 +136,7 @@
               "sum_action_ms": 86,
               "any_action_active_ms": 86,
               "dependency_path_ms": 86,
-              "dependency_path": [
-                "C++ mandelbrot.cpp",
-                "Link C++"
-              ],
+              "dependency_path": ["C++ mandelbrot.cpp", "Link C++"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2550580,
@@ -256,10 +242,7 @@
               "sum_action_ms": 143,
               "any_action_active_ms": 143,
               "dependency_path_ms": 143,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 1
             },
             "noop_ns": 2815287,
@@ -336,10 +319,7 @@
               "sum_action_ms": 217,
               "any_action_active_ms": 133,
               "dependency_path_ms": 133,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2588862,
@@ -364,10 +344,7 @@
               "sum_action_ms": 125,
               "any_action_active_ms": 125,
               "dependency_path_ms": 125,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2401938,
@@ -402,10 +379,7 @@
               "sum_action_ms": 202,
               "any_action_active_ms": 127,
               "dependency_path_ms": 127,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2450466,
@@ -415,11 +389,7 @@
       }
     },
     {
-      "order": [
-        "cpp",
-        "mixed_parallel",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed_parallel", "mixed"],
       "arms": {
         "cpp": {
           "clean": {
@@ -485,10 +455,7 @@
               "sum_action_ms": 52,
               "any_action_active_ms": 52,
               "dependency_path_ms": 52,
-              "dependency_path": [
-                "C++ mandelbrot.cpp",
-                "Link C++"
-              ],
+              "dependency_path": ["C++ mandelbrot.cpp", "Link C++"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2664043,
@@ -564,10 +531,7 @@
               "sum_action_ms": 197,
               "any_action_active_ms": 122,
               "dependency_path_ms": 121,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 1
             },
             "noop_ns": 2423703,
@@ -592,10 +556,7 @@
               "sum_action_ms": 142,
               "any_action_active_ms": 142,
               "dependency_path_ms": 142,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 3362523,
@@ -630,10 +591,7 @@
               "sum_action_ms": 246,
               "any_action_active_ms": 153,
               "dependency_path_ms": 152,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 1
             },
             "noop_ns": 2687857,
@@ -700,10 +658,7 @@
               "sum_action_ms": 138,
               "any_action_active_ms": 138,
               "dependency_path_ms": 138,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2370563,
@@ -753,11 +708,7 @@
       }
     },
     {
-      "order": [
-        "mixed",
-        "cpp",
-        "mixed_parallel"
-      ],
+      "order": ["mixed", "cpp", "mixed_parallel"],
       "arms": {
         "mixed": {
           "clean": {
@@ -819,10 +770,7 @@
               "sum_action_ms": 142,
               "any_action_active_ms": 142,
               "dependency_path_ms": 142,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2554469,
@@ -933,10 +881,7 @@
               "sum_action_ms": 57,
               "any_action_active_ms": 57,
               "dependency_path_ms": 57,
-              "dependency_path": [
-                "C++ mandelbrot.cpp",
-                "Link C++"
-              ],
+              "dependency_path": ["C++ mandelbrot.cpp", "Link C++"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2399047,
@@ -1012,10 +957,7 @@
               "sum_action_ms": 220,
               "any_action_active_ms": 135,
               "dependency_path_ms": 135,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 1
             },
             "noop_ns": 2651992,
@@ -1040,10 +982,7 @@
               "sum_action_ms": 160,
               "any_action_active_ms": 160,
               "dependency_path_ms": 160,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2466919,
@@ -1078,10 +1017,7 @@
               "sum_action_ms": 196,
               "any_action_active_ms": 121,
               "dependency_path_ms": 121,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2547918,
@@ -1091,11 +1027,7 @@
       }
     },
     {
-      "order": [
-        "mixed",
-        "mixed_parallel",
-        "cpp"
-      ],
+      "order": ["mixed", "mixed_parallel", "cpp"],
       "arms": {
         "mixed": {
           "clean": {
@@ -1157,10 +1089,7 @@
               "sum_action_ms": 117,
               "any_action_active_ms": 117,
               "dependency_path_ms": 117,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2369081,
@@ -1237,10 +1166,7 @@
               "sum_action_ms": 195,
               "any_action_active_ms": 122,
               "dependency_path_ms": 122,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2511046,
@@ -1265,10 +1191,7 @@
               "sum_action_ms": 128,
               "any_action_active_ms": 128,
               "dependency_path_ms": 128,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 1
             },
             "noop_ns": 2427129,
@@ -1303,10 +1226,7 @@
               "sum_action_ms": 220,
               "any_action_active_ms": 133,
               "dependency_path_ms": 133,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2392296,
@@ -1377,10 +1297,7 @@
               "sum_action_ms": 54,
               "any_action_active_ms": 54,
               "dependency_path_ms": 54,
-              "dependency_path": [
-                "C++ mandelbrot.cpp",
-                "Link C++"
-              ],
+              "dependency_path": ["C++ mandelbrot.cpp", "Link C++"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2354735,
@@ -1429,11 +1346,7 @@
       }
     },
     {
-      "order": [
-        "mixed_parallel",
-        "cpp",
-        "mixed"
-      ],
+      "order": ["mixed_parallel", "cpp", "mixed"],
       "arms": {
         "mixed_parallel": {
           "clean": {
@@ -1465,10 +1378,7 @@
               "sum_action_ms": 194,
               "any_action_active_ms": 119,
               "dependency_path_ms": 119,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 1
             },
             "noop_ns": 2541813,
@@ -1493,10 +1403,7 @@
               "sum_action_ms": 127,
               "any_action_active_ms": 127,
               "dependency_path_ms": 127,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2390143,
@@ -1531,10 +1438,7 @@
               "sum_action_ms": 201,
               "any_action_active_ms": 126,
               "dependency_path_ms": 126,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2598462,
@@ -1605,10 +1509,7 @@
               "sum_action_ms": 56,
               "any_action_active_ms": 56,
               "dependency_path_ms": 56,
-              "dependency_path": [
-                "C++ mandelbrot.cpp",
-                "Link C++"
-              ],
+              "dependency_path": ["C++ mandelbrot.cpp", "Link C++"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2361265,
@@ -1714,10 +1615,7 @@
               "sum_action_ms": 145,
               "any_action_active_ms": 145,
               "dependency_path_ms": 145,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 1
             },
             "noop_ns": 2490472,
@@ -1767,11 +1665,7 @@
       }
     },
     {
-      "order": [
-        "mixed_parallel",
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed_parallel", "mixed", "cpp"],
       "arms": {
         "mixed_parallel": {
           "clean": {
@@ -1803,10 +1697,7 @@
               "sum_action_ms": 197,
               "any_action_active_ms": 124,
               "dependency_path_ms": 124,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2595975,
@@ -1831,10 +1722,7 @@
               "sum_action_ms": 117,
               "any_action_active_ms": 117,
               "dependency_path_ms": 117,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2476040,
@@ -1869,10 +1757,7 @@
               "sum_action_ms": 186,
               "any_action_active_ms": 115,
               "dependency_path_ms": 115,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2307359,
@@ -1939,10 +1824,7 @@
               "sum_action_ms": 125,
               "any_action_active_ms": 125,
               "dependency_path_ms": 125,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2365248,
@@ -2053,10 +1935,7 @@
               "sum_action_ms": 61,
               "any_action_active_ms": 61,
               "dependency_path_ms": 61,
-              "dependency_path": [
-                "C++ mandelbrot.cpp",
-                "Link C++"
-              ],
+              "dependency_path": ["C++ mandelbrot.cpp", "Link C++"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2438914,
@@ -2107,10 +1986,7 @@
   ],
   "instrumented": [
     {
-      "order": [
-        "cpp",
-        "mixed"
-      ],
+      "order": ["cpp", "mixed"],
       "arms": {
         "cpp": {
           "clean": {
@@ -2176,10 +2052,7 @@
               "sum_action_ms": 66,
               "any_action_active_ms": 66,
               "dependency_path_ms": 66,
-              "dependency_path": [
-                "C++ mandelbrot.cpp",
-                "Link C++"
-              ],
+              "dependency_path": ["C++ mandelbrot.cpp", "Link C++"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2768067,
@@ -2285,10 +2158,7 @@
               "sum_action_ms": 137,
               "any_action_active_ms": 137,
               "dependency_path_ms": 137,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2422117,
@@ -2338,10 +2208,7 @@
       }
     },
     {
-      "order": [
-        "mixed",
-        "cpp"
-      ],
+      "order": ["mixed", "cpp"],
       "arms": {
         "mixed": {
           "clean": {
@@ -2403,10 +2270,7 @@
               "sum_action_ms": 124,
               "any_action_active_ms": 124,
               "dependency_path_ms": 124,
-              "dependency_path": [
-                "Carbon mandelbrot.carbon",
-                "Link Carbon"
-              ],
+              "dependency_path": ["Carbon mandelbrot.carbon", "Link Carbon"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2366671,
@@ -2517,10 +2381,7 @@
               "sum_action_ms": 57,
               "any_action_active_ms": 57,
               "dependency_path_ms": 57,
-              "dependency_path": [
-                "C++ mandelbrot.cpp",
-                "Link C++"
-              ],
+              "dependency_path": ["C++ mandelbrot.cpp", "Link C++"],
               "scheduling_and_gaps_ms": 0
             },
             "noop_ns": 2475234,

@@ -1,28 +1,34 @@
 #!/usr/bin/env python3
 """Reproduce the two-job build timelines and compiler traces from Linux."""
 
+__copyright__ = """
+Part of the Carbon Language project, under the Apache License v2.0 with LLVM
+Exceptions. See /LICENSE for license information.
+SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+"""
+
+
 import argparse
-from collections import Counter
-from datetime import datetime, timezone
 import gzip
 import itertools
 import json
 import os
-from pathlib import Path
 import platform
 import re
 import shutil
 import statistics
 import sys
 import tempfile
-
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, TypedDict
 
 HERE = Path(__file__).resolve().parent
 SOURCE = HERE.parents[1]
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(SOURCE))
-import benchmark as bench
-
+import benchmark as bench  # noqa: E402 (benchmark directory added above)
 
 PHASES = ("clean", "incremental_kernel", "incremental_header")
 ARMS = ("cpp", "mixed", "mixed_parallel")
@@ -35,7 +41,9 @@ OUTPUTS = {
 }
 
 
-def configure(parent, arm, carbon, clang, traced):
+def configure(
+    parent: Path, arm: str, carbon: str | Path, clang: str | Path, traced: bool
+) -> tuple[Path, Path, list[str]]:
     source, tree = parent / arm / "src", parent / arm / "build"
     source.mkdir(parents=True)
     for name in bench.SOURCES:
@@ -58,7 +66,9 @@ def configure(parent, arm, carbon, clang, traced):
             "add_compile_options(-ftime-trace)\n\nadd_library(benchmark_driver",
         )
         config.write_text(
-            contents.replace("--optimize=speed ", "--optimize=speed --dump-timings ")
+            contents.replace(
+                "--optimize=speed ", "--optimize=speed --dump-timings "
+            )
         )
     language = "cpp" if arm == "cpp" else "mixed"
     bench.measure(
@@ -74,7 +84,11 @@ def configure(parent, arm, carbon, clang, traced):
             "-DCMAKE_CXX_FLAGS_RELEASE=-O3 -DNDEBUG",
             f"-DCMAKE_CXX_COMPILER={clang}",
             f"-DVARIANT={language}",
-            *((f"-DCARBON_EXECUTABLE={carbon}",) if language == "mixed" else ()),
+            *(
+                (f"-DCARBON_EXECUTABLE={carbon}",)
+                if language == "mixed"
+                else ()
+            ),
         )
     )
     rules = [
@@ -99,21 +113,33 @@ def configure(parent, arm, carbon, clang, traced):
         kernel_rule = next(
             r for r in rules if r.startswith("build mandelbrot.carbon.o ")
         )
-        depends_on_archive = "libbenchmark_driver.a" in kernel_rule.partition(" || ")[2]
+        depends_on_archive = (
+            "libbenchmark_driver.a" in kernel_rule.partition(" || ")[2]
+        )
         assert depends_on_archive == (arm == "mixed"), kernel_rule
-        link_rule = next(r for r in rules if r.startswith("build mandelbrot_bench "))
+        link_rule = next(
+            r for r in rules if r.startswith("build mandelbrot_bench ")
+        )
         assert "mandelbrot.carbon.o libbenchmark_driver.a" in link_rule
     bench.measure(("ninja", "-C", tree, "-j2"))
     return source, tree, rules
 
 
-def log_lines(tree):
+def log_lines(tree: Path) -> list[str]:
     log = tree / ".ninja_log"
     return log.read_text().splitlines() if log.exists() else []
 
 
-def timeline(lines, arm):
-    events = {}
+class BuildEvent(TypedDict):
+    start_ms: int
+    end_ms: int
+    command_hash: str
+
+
+def timeline(
+    lines: list[str], arm: str
+) -> tuple[dict[str, BuildEvent], dict[str, Any]]:
+    events: dict[str, BuildEvent] = {}
     link = "Link C++" if arm == "cpp" else "Link Carbon"
     for line in lines:
         if line.startswith("#"):
@@ -121,8 +147,13 @@ def timeline(lines, arm):
         start, end, _, output, signature = line.split("\t")
         name = Path(output).name
         action = link if name == "mandelbrot_bench" else OUTPUTS[name]
-        entry = {"start_ms": int(start), "end_ms": int(end), "command_hash": signature}
-        # CMake custom commands log the relative and absolute alias of each output.
+        entry: BuildEvent = {
+            "start_ms": int(start),
+            "end_ms": int(end),
+            "command_hash": signature,
+        }
+        # CMake custom commands log the relative and absolute alias of each
+        # output.
         if action in events:
             assert events[action] == entry
         else:
@@ -131,7 +162,9 @@ def timeline(lines, arm):
         return events, {}
     deps = {
         "Archive driver": ["C++ suite.cpp"],
-        "Carbon mandelbrot.carbon": ["Archive driver"] if arm == "mixed" else [],
+        "Carbon mandelbrot.carbon": ["Archive driver"]
+        if arm == "mixed"
+        else [],
         link: [
             "Archive driver",
             "C++ main.cpp",
@@ -140,7 +173,7 @@ def timeline(lines, arm):
         ],
     }
 
-    def path(action):
+    def path(action: str) -> tuple[int, list[str]]:
         parents = [p for p in deps.get(action, []) if p in events]
         event = events[action]
         assert all(events[p]["end_ms"] <= event["start_ms"] for p in parents)
@@ -166,7 +199,7 @@ def timeline(lines, arm):
     }
 
 
-def traces(tree, stdout, events):
+def traces(tree: Path, stdout: str, events: dict[str, Any]) -> dict[str, Any]:
     clang = {}
     for action in events:
         if action.startswith("C++ "):
@@ -181,13 +214,17 @@ def traces(tree, stdout, events):
             re.MULTILINE,
         ):
             unit = unit.strip("'")
-            phases = dict(re.findall(r"^  (\w+):\s*(\d+)$", fields, re.MULTILINE))
+            phases = dict(
+                re.findall(r"^  (\w+):\s*(\d+)$", fields, re.MULTILINE)
+            )
             carbon[unit] = {k: int(v) for k, v in phases.items()}
         assert any(p.endswith("/mandelbrot.carbon") for p in carbon)
     return {"clang_time_traces": clang, "carbon_unit_phases_ns": carbon}
 
 
-def build(tree, arm, phase, traced):
+def build(
+    tree: Path, arm: str, phase: str, traced: bool
+) -> tuple[dict[str, Any], dict[str, Any] | None]:
     old = log_lines(tree)
     ns, stdout, stderr = bench.measure(("ninja", "-C", tree, "-j2", "-v"))
     now = log_lines(tree)
@@ -211,7 +248,9 @@ def build(tree, arm, phase, traced):
     return record, None
 
 
-def triplet(source, tree, arm, traced):
+def triplet(
+    source: Path, tree: Path, arm: str, traced: bool
+) -> tuple[dict[str, Any], dict[str, Any]]:
     kernel = bench.KERNEL["cpp" if arm == "cpp" else "mixed"]
     for name in (kernel, "suite.hpp"):
         shutil.copyfile(SOURCE / name, source / name)
@@ -237,7 +276,9 @@ def triplet(source, tree, arm, traced):
     return records, captures
 
 
-def check_driver_relink(parent, carbon, clang):
+def check_driver_relink(
+    parent: Path, carbon: str | Path, clang: str | Path
+) -> dict[str, Any]:
     source, tree, _ = configure(parent, "mixed_parallel", carbon, clang, False)
     binary, archive = tree / "mandelbrot_bench", tree / "libbenchmark_driver.a"
     kernel = tree / "mandelbrot.carbon.o"
@@ -247,7 +288,9 @@ def check_driver_relink(parent, carbon, clang):
     marker = "driver-only edit reached the linked executable"
     assert original.count("  return 0;") == 1
     driver.write_text(
-        original.replace("  return 0;", f'  std::puts("{marker}");\n  return 0;')
+        original.replace(
+            "  return 0;", f'  std::puts("{marker}");\n  return 0;'
+        )
     )
     edit, _ = build(tree, "mixed_parallel", "driver_edit", False)
     after = {p.name: bench.sha256(p) for p in (binary, archive, kernel)}
@@ -261,7 +304,9 @@ def check_driver_relink(parent, carbon, clang):
         assert stdout == expected + marker + "\n"
     driver.write_text(original)
     restored, _ = build(tree, "mixed_parallel", "driver_edit", False)
-    _, tests, _ = bench.measure(("ctest", "--test-dir", tree, "--output-on-failure"))
+    _, tests, _ = bench.measure(
+        ("ctest", "--test-dir", tree, "--output-on-failure")
+    )
     assert "100% tests passed, 0 tests failed out of 2" in tests
     noop, _ = build(tree, "mixed_parallel", "noop", False)
     return {
@@ -275,7 +320,7 @@ def check_driver_relink(parent, carbon, clang):
     }
 
 
-def main():
+def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--carbon", required=True, type=Path)
     parser.add_argument(
@@ -283,7 +328,10 @@ def main():
     )
     parser.add_argument("--scratch", type=Path, default=Path("/tmp"))
     parser.add_argument(
-        "--blocks", type=int, default=2, help="Six uninstrumented trials per block"
+        "--blocks",
+        type=int,
+        default=2,
+        help="Six uninstrumented trials per block",
     )
     parser.add_argument("--trace-pairs", type=int, default=4)
     parser.add_argument(
@@ -293,24 +341,33 @@ def main():
     cpus = {int(s) for s in args.cpus.split(",")}
     if len(cpus) != 2 or args.blocks < 1 or args.trace_pairs < 2:
         parser.error(
-            "Use two CPU IDs, at least one full block, and at least two trace pairs."
+            "Use two CPU IDs, one full block, and at least two trace pairs."
         )
     os.sched_setaffinity(0, cpus)
     args.output.mkdir(parents=True, exist_ok=False)
     carbon = args.carbon.expanduser().absolute()
     clang = (
-        Path(json.loads(bench.output(carbon, "config", "--json"))["LLVM_BINDIR"])
+        Path(
+            json.loads(bench.output(carbon, "config", "--json"))["LLVM_BINDIR"]
+        )
         / "clang++"
     )
-    data = {
+    data: dict[str, Any] = {
         "meta": {
             "utc": datetime.now(timezone.utc).isoformat(),
             "platform": platform.platform(),
             "cpus": sorted(cpus),
             "ninja_jobs": 2,
-            "cpu_model": re.search(
-                r"^model name\s*:\s*(.+)$", Path("/proc/cpuinfo").read_text(), re.M
-            )[1],
+            "cpu_model": next(
+                iter(
+                    re.findall(
+                        r"^model name\s*:\s*(.+)$",
+                        Path("/proc/cpuinfo").read_text(),
+                        re.M,
+                    )
+                ),
+                "unknown",
+            ),
             "smt_siblings": {
                 c: (
                     Path(
@@ -321,12 +378,16 @@ def main():
                 )
                 for c in sorted(cpus)
             },
-            "filesystem": bench.output("findmnt", "-no", "FSTYPE", "-T", args.scratch),
+            "filesystem": bench.output(
+                "findmnt", "-no", "FSTYPE", "-T", args.scratch
+            ),
             "carbon": bench.output(carbon, "version"),
             "clang": bench.output(clang, "--version"),
             "ninja": bench.output("ninja", "--version"),
             "cmake": bench.output("cmake", "--version"),
-            "source_hashes": {s: bench.sha256(SOURCE / s) for s in bench.SOURCES},
+            "source_hashes": {
+                s: bench.sha256(SOURCE / s) for s in bench.SOURCES
+            },
         },
         "ninja_rules": {},
         "uninstrumented": [],
@@ -346,7 +407,8 @@ def main():
             data["ninja_rules"][label] = {a: v[2] for a, v in setups.items()}
             if traced:
                 orders = [
-                    arms if n % 2 == 0 else arms[::-1] for n in range(args.trace_pairs)
+                    arms if n % 2 == 0 else arms[::-1]
+                    for n in range(args.trace_pairs)
                 ]
             else:
                 orders = list(itertools.permutations(arms)) * args.blocks
@@ -354,17 +416,23 @@ def main():
                 samples, trial_traces = {}, {}
                 for arm in order:
                     source, tree, _ = setups[arm]
-                    samples[arm], trial_traces[arm] = triplet(source, tree, arm, traced)
+                    samples[arm], trial_traces[arm] = triplet(
+                        source, tree, arm, traced
+                    )
                 data[label].append({"order": order, "arms": samples})
                 if traced:
                     captured.append(trial_traces)
                 print(f"{label} {idx + 1}/{len(orders)}", flush=True)
-        edge_check = check_driver_relink(Path(root) / "driver_only", carbon, clang)
+        edge_check = check_driver_relink(
+            Path(root) / "driver_only", carbon, clang
+        )
         (args.output / "driver-relink.json").write_text(
             json.dumps(edge_check, indent=2) + "\n"
         )
     data["meta"]["platform_load_after"] = os.getloadavg()
-    (args.output / "timelines.json").write_text(json.dumps(data, indent=2) + "\n")
+    (args.output / "timelines.json").write_text(
+        json.dumps(data, indent=2) + "\n"
+    )
     with gzip.open(
         args.output / "compiler-traces.json.gz", "wt", encoding="utf-8"
     ) as file:

@@ -1,0 +1,196 @@
+From bf36df71e2b578192b404f87b478403fd06d6e55 Mon Sep 17 00:00:00 2001
+From: Tiberiu Toca <tibi.toca@gmail.com>
+Date: Fri, 4 Dec 2026 17:32:42 +0200
+Subject: [PATCH] Reuse completed imported impl scans during lookup
+
+Once an imported file has been scanned for an interface, all matching impls are in the local impl store. Record that file and interface after the scan completes so that later queries can search the store directly. Continue to consider local impls added during checking.
+---
+ toolchain/check/context.h                     |  12 ++
+ toolchain/check/impl_lookup.cpp               |   9 ++
+ .../testdata/impl/import_lookup_reuse.carbon  | 107 ++++++++++++++++++
+ 3 files changed, 128 insertions(+)
+ create mode 100644 toolchain/check/testdata/impl/import_lookup_reuse.carbon
+
+diff --git a/toolchain/check/context.h b/toolchain/check/context.h
+index 0689aa1b0..c215ca9da 100644
+--- a/toolchain/check/context.h
++++ b/toolchain/check/context.h
+@@ -6,9 +6,11 @@
+ #define CARBON_TOOLCHAIN_CHECK_CONTEXT_H_
+ 
+ #include <string>
++#include <utility>
+ 
+ #include "common/map.h"
+ #include "common/ostream.h"
++#include "common/set.h"
+ #include "llvm/ADT/SmallVector.h"
+ #include "toolchain/base/canonical_value_store.h"
+ #include "toolchain/base/stable_stack.h"
+@@ -268,6 +270,12 @@ class Context {
+   using ImplLookupCacheMap = Map<ImplLookupCacheKey, SemIR::ConstantId>;
+   auto impl_lookup_cache() -> ImplLookupCacheMap& { return impl_lookup_cache_; }
+ 
++  using ImportedImplInterfaces =
++      Set<std::pair<SemIR::ImportIRId, SemIR::InterfaceId>>;
++  auto imported_impl_interfaces() -> ImportedImplInterfaces& {
++    return imported_impl_interfaces_;
++  }
++
+   auto impl_lookup_no_symbolic_final_lookups() -> int32_t& {
+     return impl_lookup_no_symbolic_final_lookups_;
+   }
+@@ -650,6 +658,10 @@ class Context {
+   // final results.
+   ImplLookupCacheMap impl_lookup_cache_;
+ 
++  // Completed scans of an imported file for implementations of an interface.
++  // Local impls can still be added while this file is being checked.
++  ImportedImplInterfaces imported_impl_interfaces_;
++
+   // While non-zero, symbolic lookups for final impls are prevented in order to
+   // prevent cycles. This is incremented while replacing `.Self` in a facet type
+   // from an impl lookup query that we are searching for a witness for the
+diff --git a/toolchain/check/impl_lookup.cpp b/toolchain/check/impl_lookup.cpp
+index 960babd53..9be7dfe79 100644
+--- a/toolchain/check/impl_lookup.cpp
++++ b/toolchain/check/impl_lookup.cpp
+@@ -671,6 +671,13 @@ static auto CollectCandidateImplsForQuery(
+       continue;
+     }
+ 
++    // The imported file has finished checking. Once its impls for this
++    // interface are loaded, later queries can use the local impl store.
++    auto key = std::pair(import_ir_id, query_specific_interface.interface_id);
++    if (context.imported_impl_interfaces().Contains(key)) {
++      continue;
++    }
++
+     // Instead of importing all impls, only import ones that are in some way
+     // connected to this query.
+     ImportImplFilter filter(context, import_ir_id, query_specific_interface);
+@@ -682,6 +689,8 @@ static auto CollectCandidateImplsForQuery(
+         ImportImpl(context, import_ir_id, import_impl_id);
+       }
+     }
++    // A nested lookup during import must still see the full set of impls.
++    context.imported_impl_interfaces().Insert(key);
+   }
+ 
+   // For each `match_first` block, track the position of the first impl that is
+diff --git a/toolchain/check/testdata/impl/import_lookup_reuse.carbon b/toolchain/check/testdata/impl/import_lookup_reuse.carbon
+new file mode 100644
+index 000000000..97ded38dc
+--- /dev/null
++++ b/toolchain/check/testdata/impl/import_lookup_reuse.carbon
+@@ -0,0 +1,107 @@
++// Part of the Carbon Language project, under the Apache License v2.0 with LLVM
++// Exceptions. See /LICENSE for license information.
++// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
++//
++// INCLUDE-FILE: toolchain/testing/testdata/min_prelude/none.carbon
++//
++// AUTOUPDATE
++// TIP: To test this file alone, run:
++// TIP:   bazel test //toolchain/testing:file_test --test_arg=--file_tests=toolchain/check/testdata/impl/import_lookup_reuse.carbon
++// TIP: To dump output, run:
++// TIP:   bazel run //toolchain/testing:file_test -- --dump_output --file_tests=toolchain/check/testdata/impl/import_lookup_reuse.carbon
++
++// --- interfaces.carbon
++library "[[@TEST_NAME]]";
++
++interface FirstInterface { fn Run(); }
++interface SecondInterface { fn Run(); }
++class Imported {}
++impl Imported as FirstInterface { fn Run() {} }
++impl Imported as SecondInterface { fn Run() {} }
++
++// --- consumer.carbon
++library "[[@TEST_NAME]]";
++import library "interfaces";
++
++// Resolve an imported witness before introducing a local impl.
++let Early: FirstInterface = Imported;
++
++class Local {}
++impl Local as FirstInterface { fn Run() {} }
++
++fn Late() {
++  //@dump-sem-ir-begin
++  Imported.(SecondInterface.Run)();
++  Local.(FirstInterface.Run)();
++  //@dump-sem-ir-end
++}
++
++// CHECK:STDOUT: --- consumer.carbon = $consumer
++// CHECK:STDOUT:
++// CHECK:STDOUT: constants {
++// CHECK:STDOUT:   type: type = facet_type <type> [concrete]
++// CHECK:STDOUT:   %FirstInterface.type: type = facet_type <@FirstInterface> [concrete]
++// CHECK:STDOUT:   %Self.13d: %FirstInterface.type = symbolic_binding Self, 0 [symbolic]
++// CHECK:STDOUT:   %FirstInterface.WithSelf.Run.type.7d0: type = fn_type @FirstInterface.WithSelf.Run, @FirstInterface.WithSelf(%Self.13d) [symbolic]
++// CHECK:STDOUT:   %FirstInterface.WithSelf.Run.1e7: %FirstInterface.WithSelf.Run.type.7d0 = struct_value () [symbolic]
++// CHECK:STDOUT:   %Imported: type = class_type @Imported [concrete]
++// CHECK:STDOUT:   %Local: type = class_type @Local [concrete]
++// CHECK:STDOUT:   %FirstInterface.impl_witness.a1b: <witness> = impl_witness @Local.as.FirstInterface.impl.%FirstInterface.impl_witness_table [concrete]
++// CHECK:STDOUT:   %Local.as.FirstInterface.impl.Run.type: type = fn_type @Local.as.FirstInterface.impl.Run [concrete]
++// CHECK:STDOUT:   %empty_tuple.type: type = tuple_type () [concrete]
++// CHECK:STDOUT:   %Local.as.FirstInterface.impl.Run: %Local.as.FirstInterface.impl.Run.type = struct_value () [concrete]
++// CHECK:STDOUT:   %FirstInterface.facet.27d: %FirstInterface.type = facet_value %Local, (%FirstInterface.impl_witness.a1b) [concrete]
++// CHECK:STDOUT:   %FirstInterface.WithSelf.Run.type.fb5: type = fn_type @FirstInterface.WithSelf.Run, @FirstInterface.WithSelf(%FirstInterface.facet.27d) [concrete]
++// CHECK:STDOUT:   %SecondInterface.type: type = facet_type <@SecondInterface> [concrete]
++// CHECK:STDOUT:   %Self.8c0: %SecondInterface.type = symbolic_binding Self, 0 [symbolic]
++// CHECK:STDOUT:   %SecondInterface.WithSelf.Run.type.f41: type = fn_type @SecondInterface.WithSelf.Run, @SecondInterface.WithSelf(%Self.8c0) [symbolic]
++// CHECK:STDOUT:   %SecondInterface.WithSelf.Run.46a: %SecondInterface.WithSelf.Run.type.f41 = struct_value () [symbolic]
++// CHECK:STDOUT:   %SecondInterface.assoc_type: type = assoc_entity_type @SecondInterface [concrete]
++// CHECK:STDOUT:   %assoc0.c33: %SecondInterface.assoc_type = assoc_entity element0, imports.%Main.import_ref.9fa9 [concrete]
++// CHECK:STDOUT:   %SecondInterface.impl_witness: <witness> = impl_witness imports.%SecondInterface.impl_witness_table [concrete]
++// CHECK:STDOUT:   %SecondInterface.facet: %SecondInterface.type = facet_value %Imported, (%SecondInterface.impl_witness) [concrete]
++// CHECK:STDOUT:   %SecondInterface.WithSelf.Run.type.522: type = fn_type @SecondInterface.WithSelf.Run, @SecondInterface.WithSelf(%SecondInterface.facet) [concrete]
++// CHECK:STDOUT:   %.01f: type = fn_type_with_self_type %SecondInterface.WithSelf.Run.type.522, %SecondInterface.facet [concrete]
++// CHECK:STDOUT:   %Imported.as.SecondInterface.impl.Run.type: type = fn_type @Imported.as.SecondInterface.impl.Run [concrete]
++// CHECK:STDOUT:   %Imported.as.SecondInterface.impl.Run: %Imported.as.SecondInterface.impl.Run.type = struct_value () [concrete]
++// CHECK:STDOUT:   %FirstInterface.assoc_type: type = assoc_entity_type @FirstInterface [concrete]
++// CHECK:STDOUT:   %assoc0.489: %FirstInterface.assoc_type = assoc_entity element0, imports.%Main.import_ref.9fa7 [concrete]
++// CHECK:STDOUT:   %.df3: type = fn_type_with_self_type %FirstInterface.WithSelf.Run.type.fb5, %FirstInterface.facet.27d [concrete]
++// CHECK:STDOUT: }
++// CHECK:STDOUT:
++// CHECK:STDOUT: imports {
++// CHECK:STDOUT:   %Main.FirstInterface: type = import_ref Main//interfaces, FirstInterface, loaded [concrete = constants.%FirstInterface.type]
++// CHECK:STDOUT:   %Main.SecondInterface: type = import_ref Main//interfaces, SecondInterface, loaded [concrete = constants.%SecondInterface.type]
++// CHECK:STDOUT:   %Main.Imported: type = import_ref Main//interfaces, Imported, loaded [concrete = constants.%Imported]
++// CHECK:STDOUT:   %Main.import_ref.18c: %FirstInterface.assoc_type = import_ref Main//interfaces, loc3_36, loaded [concrete = constants.%assoc0.489]
++// CHECK:STDOUT:   %Main.import_ref.d35: %SecondInterface.assoc_type = import_ref Main//interfaces, loc4_37, loaded [concrete = constants.%assoc0.c33]
++// CHECK:STDOUT:   %Main.import_ref.9fa9: @SecondInterface.WithSelf.%SecondInterface.WithSelf.Run.type (%SecondInterface.WithSelf.Run.type.f41) = import_ref Main//interfaces, loc4_37, loaded [symbolic = @SecondInterface.WithSelf.%SecondInterface.WithSelf.Run (constants.%SecondInterface.WithSelf.Run.46a)]
++// CHECK:STDOUT:   %Main.import_ref.ee8: %Imported.as.SecondInterface.impl.Run.type = import_ref Main//interfaces, loc7_45, loaded [concrete = constants.%Imported.as.SecondInterface.impl.Run]
++// CHECK:STDOUT:   %SecondInterface.impl_witness_table = impl_witness_table (%Main.import_ref.ee8), @Imported.as.SecondInterface.impl [concrete]
++// CHECK:STDOUT:   %Main.import_ref.9fa7: @FirstInterface.WithSelf.%FirstInterface.WithSelf.Run.type (%FirstInterface.WithSelf.Run.type.7d0) = import_ref Main//interfaces, loc3_36, loaded [symbolic = @FirstInterface.WithSelf.%FirstInterface.WithSelf.Run (constants.%FirstInterface.WithSelf.Run.1e7)]
++// CHECK:STDOUT: }
++// CHECK:STDOUT:
++// CHECK:STDOUT: fn @Late() {
++// CHECK:STDOUT: !entry:
++// CHECK:STDOUT:   %Imported.ref: type = name_ref Imported, imports.%Main.Imported [concrete = constants.%Imported]
++// CHECK:STDOUT:   %SecondInterface.ref: type = name_ref SecondInterface, imports.%Main.SecondInterface [concrete = constants.%SecondInterface.type]
++// CHECK:STDOUT:   %Run.ref.loc12: %SecondInterface.assoc_type = name_ref Run, imports.%Main.import_ref.d35 [concrete = constants.%assoc0.c33]
++// CHECK:STDOUT:   %SecondInterface.facet: %SecondInterface.type = facet_value %Imported.ref, (constants.%SecondInterface.impl_witness) [concrete = constants.%SecondInterface.facet]
++// CHECK:STDOUT:   %.loc12: %SecondInterface.type = converted %Imported.ref, %SecondInterface.facet [concrete = constants.%SecondInterface.facet]
++// CHECK:STDOUT:   %impl.elem0.loc12: %.01f = impl_witness_access constants.%SecondInterface.impl_witness, element0 [concrete = constants.%Imported.as.SecondInterface.impl.Run]
++// CHECK:STDOUT:   %Imported.as.SecondInterface.impl.Run.call: init %empty_tuple.type = call %impl.elem0.loc12()
++// CHECK:STDOUT:   %Local.ref: type = name_ref Local, file.%Local.decl [concrete = constants.%Local]
++// CHECK:STDOUT:   %FirstInterface.ref: type = name_ref FirstInterface, imports.%Main.FirstInterface [concrete = constants.%FirstInterface.type]
++// CHECK:STDOUT:   %Run.ref.loc13: %FirstInterface.assoc_type = name_ref Run, imports.%Main.import_ref.18c [concrete = constants.%assoc0.489]
++// CHECK:STDOUT:   %FirstInterface.facet: %FirstInterface.type = facet_value %Local.ref, (constants.%FirstInterface.impl_witness.a1b) [concrete = constants.%FirstInterface.facet.27d]
++// CHECK:STDOUT:   %.loc13: %FirstInterface.type = converted %Local.ref, %FirstInterface.facet [concrete = constants.%FirstInterface.facet.27d]
++// CHECK:STDOUT:   %impl.elem0.loc13: %.df3 = impl_witness_access constants.%FirstInterface.impl_witness.a1b, element0 [concrete = constants.%Local.as.FirstInterface.impl.Run]
++// CHECK:STDOUT:   %Local.as.FirstInterface.impl.Run.call: init %empty_tuple.type = call %impl.elem0.loc13()
++// CHECK:STDOUT:   <elided>
++// CHECK:STDOUT: }
++// CHECK:STDOUT:
++// CHECK:STDOUT: fn @__global_init() {
++// CHECK:STDOUT: !entry:
++// CHECK:STDOUT:   <elided>
++// CHECK:STDOUT: }
++// CHECK:STDOUT:
+-- 
+2.43.0
+

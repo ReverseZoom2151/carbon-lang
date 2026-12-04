@@ -1,0 +1,87 @@
+{
+  "callgrind": {
+    "baseline": {
+      "instructions": 407612031,
+      "import_calls_from_candidate_lookup": 4547
+    },
+    "candidate": {
+      "instructions": 405162018,
+      "import_calls_from_candidate_lookup": 474
+    }
+  },
+  "rebuild": {
+    "wall_ms": {
+      "pairs": 64,
+      "baseline_ms": 140.125339,
+      "candidate_ms": 142.594266,
+      "paired_delta_ms": 3.229287999999997,
+      "bootstrap_95_percent_interval_ms": [
+        1.800138000000004, 4.100792000000013
+      ],
+      "improved_pairs": 20,
+      "tied_pairs": 0
+    },
+    "mandelbrot.carbon.o": {
+      "pairs": 64,
+      "baseline_ms": 104.0,
+      "candidate_ms": 106.0,
+      "paired_delta_ms": 1.5,
+      "bootstrap_95_percent_interval_ms": [-1.0, 3.0],
+      "improved_pairs": 25,
+      "tied_pairs": 2
+    },
+    "mandelbrot_bench": {
+      "pairs": 64,
+      "baseline_ms": 32.0,
+      "candidate_ms": 34.0,
+      "paired_delta_ms": 2.0,
+      "bootstrap_95_percent_interval_ms": [1.0, 2.0],
+      "improved_pairs": 13,
+      "tied_pairs": 5
+    }
+  },
+  "prelude_cpu": {
+    "BM_PreludeCompile/Nothing": {
+      "pairs": 24,
+      "baseline_ms": 55.01193333333333,
+      "candidate_ms": 55.04201666666667,
+      "paired_delta_ms": 0.3597833333333327,
+      "bootstrap_95_percent_interval_ms": [
+        -0.1749166666666646, 1.717166666666678
+      ],
+      "improved_pairs": 8,
+      "tied_pairs": 0
+    },
+    "BM_PreludeCompile/SingleType": {
+      "pairs": 24,
+      "baseline_ms": 54.554199999999994,
+      "candidate_ms": 55.237416666666675,
+      "paired_delta_ms": 0.9869333333333294,
+      "bootstrap_95_percent_interval_ms": [0.19616666666665594, 1.5],
+      "improved_pairs": 7,
+      "tied_pairs": 0
+    },
+    "BM_PreludeCompile/ManyTypesManyImpls": {
+      "pairs": 24,
+      "baseline_ms": 57.445216666666674,
+      "candidate_ms": 57.75861666666667,
+      "paired_delta_ms": 0.4381833333333418,
+      "bootstrap_95_percent_interval_ms": [
+        -1.1269666666666893, 1.1827333333333314
+      ],
+      "improved_pairs": 11,
+      "tied_pairs": 0
+    },
+    "BM_PreludeCompile/NonTrivialAmount": {
+      "pairs": 24,
+      "baseline_ms": 57.684716666666674,
+      "candidate_ms": 57.097966666666665,
+      "paired_delta_ms": -0.09396666666667386,
+      "bootstrap_95_percent_interval_ms": [
+        -1.6166666666666814, 0.5317000000000149
+      ],
+      "improved_pairs": 13,
+      "tied_pairs": 0
+    }
+  }
+}
