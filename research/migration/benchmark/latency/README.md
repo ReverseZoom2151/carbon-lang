@@ -13,6 +13,8 @@ an unnecessary build dependency saved about **70 ms** on a clean mixed build
 with two Ninja jobs. All measurements used Ubuntu under WSL and the December 3,
 2026 Carbon nightly.
 
+The [rebuild-scaling study](rebuild-scaling/README.md) measures clean builds, shared API edits, private implementation edits and idle builds with 1 to 32 consumers.
+
 ## What occupies the CPU
 
 Hardware cycle sampling placed 99.05% of C++ samples and 98.92% of mixed samples
