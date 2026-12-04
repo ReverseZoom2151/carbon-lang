@@ -6,9 +6,11 @@
 #define CARBON_TOOLCHAIN_CHECK_CONTEXT_H_
 
 #include <string>
+#include <utility>
 
 #include "common/map.h"
 #include "common/ostream.h"
+#include "common/set.h"
 #include "llvm/ADT/SmallVector.h"
 #include "toolchain/base/canonical_value_store.h"
 #include "toolchain/base/stable_stack.h"
@@ -267,6 +269,12 @@ class Context {
       std::pair<SemIR::ConstantId, SemIR::SpecificInterfaceId>;
   using ImplLookupCacheMap = Map<ImplLookupCacheKey, SemIR::ConstantId>;
   auto impl_lookup_cache() -> ImplLookupCacheMap& { return impl_lookup_cache_; }
+
+  using ImportedImplInterfaces =
+      Set<std::pair<SemIR::ImportIRId, SemIR::InterfaceId>>;
+  auto imported_impl_interfaces() -> ImportedImplInterfaces& {
+    return imported_impl_interfaces_;
+  }
 
   auto impl_lookup_no_symbolic_final_lookups() -> int32_t& {
     return impl_lookup_no_symbolic_final_lookups_;
@@ -649,6 +657,10 @@ class Context {
   // Tracks a mapping from (self, interface) to witness, for queries that had
   // final results.
   ImplLookupCacheMap impl_lookup_cache_;
+
+  // Completed scans of an imported file for implementations of an interface.
+  // Local impls can still be added while this file is being checked.
+  ImportedImplInterfaces imported_impl_interfaces_;
 
   // While non-zero, symbolic lookups for final impls are prevented in order to
   // prevent cycles. This is incremented while replacing `.Self` in a facet type

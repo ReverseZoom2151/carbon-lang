@@ -671,6 +671,13 @@ static auto CollectCandidateImplsForQuery(
       continue;
     }
 
+    // The imported file has finished checking. Once its impls for this
+    // interface are loaded, later queries can use the local impl store.
+    auto key = std::pair(import_ir_id, query_specific_interface.interface_id);
+    if (context.imported_impl_interfaces().Contains(key)) {
+      continue;
+    }
+
     // Instead of importing all impls, only import ones that are in some way
     // connected to this query.
     ImportImplFilter filter(context, import_ir_id, query_specific_interface);
@@ -682,6 +689,8 @@ static auto CollectCandidateImplsForQuery(
         ImportImpl(context, import_ir_id, import_impl_id);
       }
     }
+    // A nested lookup during import must still see the full set of impls.
+    context.imported_impl_interfaces().Insert(key);
   }
 
   // For each `match_first` block, track the position of the first impl that is
